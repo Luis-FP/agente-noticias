@@ -1,5 +1,13 @@
+# Claves y secretos: NUNCA al repositorio
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.*
+
+# Archivos generados
 salida/
 __pycache__/
-.env
 .venv/
 .vercel
