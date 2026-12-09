@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resumen diario de noticias</title>
+  <meta name="description" content="Las noticias importantes del día: mundo, Latinoamérica, tecnología y bolsa de EE.UU.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📰</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor">
+      <div class="fila-titulo">
+        <h1>Resumen diario</h1>
+        <nav class="fecha" aria-label="Cambiar de día">
+          <button id="anterior" aria-label="Día anterior">‹</button>
+          <select id="selector-dia" aria-label="Elegir día"></select>
+          <button id="siguiente" aria-label="Día siguiente">›</button>
+        </nav>
+      </div>
+      <div class="buscador">
+        <input id="busqueda" type="search" placeholder="Buscar: país, empresa, tema…" autocomplete="off" aria-label="Buscar noticias">
+        <label class="todos-dias"><input id="todos-dias" type="checkbox"> en todos los días</label>
+      </div>
+      <div class="chips" id="chips" role="tablist" aria-label="Secciones"></div>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <p id="panorama" class="panorama"></p>
+    <p id="estado" class="estado" aria-live="polite"></p>
+    <div id="lista"></div>
+  </main>
+
+  <footer class="contenedor pie">
+    <span id="actualizado"></span>
+    <span>Resúmenes generados automáticamente con IA a partir de fuentes RSS. Verifica en la fuente original.</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

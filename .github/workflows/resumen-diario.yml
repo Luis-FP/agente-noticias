@@ -1,0 +1,51 @@
+name: Resumen diario de noticias
+
+on:
+  schedule:
+    - cron: "0 11 * * *"   # 11:00 UTC = 6:00 en Bogotá/Lima/Panamá. Ajusta a tu zona.
+  workflow_dispatch:        # botón "Run workflow" para correrlo a mano
+
+permissions:
+  contents: write
+
+concurrency:
+  group: resumen-diario
+  cancel-in-progress: false
+
+jobs:
+  resumen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Recolectar titulares (0 tokens)
+        run: python recolectar.py
+
+      - name: Resumir con Gemini Flash-Lite (1 llamada)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ZONA_HORARIA: America/Bogota
+        run: python resumir.py
+
+      - name: Publicar (commit → Vercel despliega)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add web/data estado
+          git diff --cached --quiet && { echo "Sin cambios"; exit 0; }
+          git commit -m "Resumen $(TZ=America/Bogota date +%F)"
+          git push
+
+      - name: Avisar a Vercel (opcional, si configuraste un Deploy Hook)
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        if: env.HOOK != ''
+        run: curl -fsS -X POST "$HOOK" > /dev/null

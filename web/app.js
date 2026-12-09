@@ -1,0 +1,145 @@
+const SECCIONES = [
+  { id: "todas", nombre: "Todas" },
+  { id: "mundo", nombre: "Mundo" },
+  { id: "latam", nombre: "Latinoamérica" },
+  { id: "tecnologia", nombre: "Tecnología" },
+  { id: "bolsa", nombre: "Bolsa EE.UU." },
+];
+
+const $ = (id) => document.getElementById(id);
+const cache = new Map();
+const estado = { dias: [], dia: null, seccion: "todas", q: "", todos: false };
+
+const sinAcentos = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const escapar = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const fechaLarga = (iso) =>
+  new Date(iso + "T12:00:00").toLocaleDateString("es", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+const fechaCorta = (iso) => new Date(iso + "T12:00:00").toLocaleDateString("es", { day: "numeric", month: "short" });
+
+async function cargarDia(dia) {
+  if (!cache.has(dia)) {
+    cache.set(dia, fetch(`data/${dia}.json`, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null));
+  }
+  return cache.get(dia);
+}
+
+function terminos() {
+  return sinAcentos(estado.q).split(/\s+/).filter(Boolean);
+}
+
+function coincide(n, ts) {
+  if (!ts.length) return true;
+  const texto = sinAcentos([n.titulo, n.resumen, ...(n.etiquetas || []), ...n.fuentes.map((f) => f.nombre)].join(" "));
+  return ts.every((t) => texto.includes(t));
+}
+
+// Resalta los términos buscados sin romper el HTML (trabaja sobre texto ya escapado)
+function resaltar(texto, ts) {
+  let html = escapar(texto);
+  if (!ts.length) return html;
+  const plano = sinAcentos(html);
+  const marcas = [];
+  for (const t of ts) {
+    const tt = sinAcentos(escapar(t));
+    let i = plano.indexOf(tt);
+    while (i !== -1) { marcas.push([i, i + tt.length]); i = plano.indexOf(tt, i + tt.length); }
+  }
+  if (!marcas.length) return html;
+  marcas.sort((a, b) => a[0] - b[0]);
+  let out = "", pos = 0;
+  for (const [a, b] of marcas) {
+    if (a < pos) continue;
+    out += html.slice(pos, a) + "<mark>" + html.slice(a, b) + "</mark>";
+    pos = b;
+  }
+  return out + html.slice(pos);
+}
+
+function tarjeta(n, ts, mostrarDia) {
+  const fuentes = n.fuentes
+    .map((f) => `<a href="${escapar(f.enlace)}" target="_blank" rel="noopener">${escapar(f.nombre || "Fuente")}</a>`)
+    .join(" · ");
+  const etiquetas = (n.etiquetas || []).map((e) => `<span class="etiqueta">${resaltar(e, ts)}</span>`).join("");
+  return `<article>
+    <h3>${resaltar(n.titulo, ts)}</h3>
+    <p>${resaltar(n.resumen, ts)}</p>
+    <div class="meta">${mostrarDia ? `<span class="dia">${fechaCorta(n._dia)}</span>` : ""}${fuentes}${etiquetas}</div>
+  </article>`;
+}
+
+async function render() {
+  const ts = terminos();
+  const global = estado.todos && ts.length > 0;
+  const dias = global ? estado.dias : [estado.dia];
+  $("estado").textContent = global ? "Buscando en todos los días…" : "";
+
+  const datos = (await Promise.all(dias.map(cargarDia))).filter(Boolean);
+  const todas = datos.flatMap((d) => d.noticias.map((n) => ({ ...n, _dia: d.fecha })));
+  const filtradas = todas.filter((n) => coincide(n, ts));
+
+  // Chips con conteo
+  $("chips").innerHTML = SECCIONES.map((s) => {
+    const n = s.id === "todas" ? filtradas.length : filtradas.filter((x) => x.categoria === s.id).length;
+    return `<button role="tab" data-s="${s.id}" aria-selected="${s.id === estado.seccion}">${s.nombre}<span class="n">${n}</span></button>`;
+  }).join("");
+
+  const actual = datos.find((d) => d.fecha === estado.dia);
+  $("panorama").textContent = !global && !ts.length && estado.seccion === "todas" && actual ? actual.panorama : "";
+
+  const visibles = SECCIONES.slice(1).filter((s) => estado.seccion === "todas" || estado.seccion === s.id);
+  const html = visibles.map((s) => {
+    const items = filtradas.filter((n) => n.categoria === s.id);
+    if (!items.length) return "";
+    return `<section style="--c: var(--${s.id})"><h2>${s.nombre}</h2>${items.map((n) => tarjeta(n, ts, global)).join("")}</section>`;
+  }).join("");
+
+  $("lista").innerHTML = html;
+  if (!datos.length) $("estado").textContent = "Aún no hay resúmenes publicados.";
+  else if (!html) $("estado").textContent = ts.length ? `Sin resultados para “${estado.q}”.` : "No hay noticias en esta sección.";
+  else $("estado").textContent = global ? `${filtradas.length} resultados en ${datos.length} días` : "";
+
+  const i = estado.dias.indexOf(estado.dia);
+  $("anterior").disabled = i >= estado.dias.length - 1;
+  $("siguiente").disabled = i <= 0;
+  if (actual) $("actualizado").textContent = `Actualizado: ${new Date(actual.generado).toLocaleString("es")}`;
+}
+
+function irA(dia) {
+  estado.dia = dia;
+  $("selector-dia").value = dia;
+  history.replaceState(null, "", dia === estado.dias[0] ? location.pathname : `#${dia}`);
+  render();
+}
+
+async function iniciar() {
+  try {
+    const idx = await fetch("data/index.json", { cache: "no-cache" }).then((r) => r.json());
+    estado.dias = idx.dias || [];
+  } catch { estado.dias = []; }
+
+  $("selector-dia").innerHTML = estado.dias.map((d) => `<option value="${d}">${fechaLarga(d)}</option>`).join("");
+  const pedido = location.hash.slice(1);
+  estado.dia = estado.dias.includes(pedido) ? pedido : estado.dias[0];
+  if (estado.dia) $("selector-dia").value = estado.dia;
+
+  $("selector-dia").addEventListener("change", (e) => irA(e.target.value));
+  $("anterior").addEventListener("click", () => irA(estado.dias[estado.dias.indexOf(estado.dia) + 1]));
+  $("siguiente").addEventListener("click", () => irA(estado.dias[estado.dias.indexOf(estado.dia) - 1]));
+  $("chips").addEventListener("click", (e) => {
+    const b = e.target.closest("button");
+    if (b) { estado.seccion = b.dataset.s; render(); }
+  });
+  let t;
+  $("busqueda").addEventListener("input", (e) => {
+    clearTimeout(t);
+    t = setTimeout(() => { estado.q = e.target.value.trim(); render(); }, 150);
+  });
+  $("todos-dias").addEventListener("change", (e) => { estado.todos = e.target.checked; render(); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "/" && document.activeElement !== $("busqueda")) { e.preventDefault(); $("busqueda").focus(); }
+  });
+
+  render();
+}
+
+iniciar();

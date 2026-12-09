@@ -1,0 +1,27 @@
+# Una URL de feed RSS por línea, agrupadas por [categoria].
+# Formato: URL | Nombre de la fuente (el nombre es opcional)
+# Las líneas con # se ignoran. Categorías válidas: mundo, latam, tecnologia, bolsa
+
+[mundo]
+https://feeds.bbci.co.uk/mundo/rss.xml | BBC Mundo
+https://www.france24.com/es/rss | France 24
+https://rss.dw.com/rdf/rss-sp-all | DW
+https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada | El País
+
+[latam]
+https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada | El País América
+https://www.france24.com/es/am%C3%A9rica-latina/rss | France 24
+https://www.infobae.com/arc/outboundfeeds/rss/category/america/ | Infobae
+
+[tecnologia]
+https://feeds.arstechnica.com/arstechnica/index | Ars Technica
+https://www.theverge.com/rss/index.xml | The Verge
+https://techcrunch.com/feed/ | TechCrunch
+https://feeds.weblogssl.com/xataka2 | Xataka
+https://hnrss.org/frontpage?points=300 | Hacker News
+
+[bolsa]
+https://www.cnbc.com/id/20910258/device/rss/rss.html | CNBC Markets
+https://www.cnbc.com/id/100003114/device/rss/rss.html | CNBC
+https://feeds.content.dowjones.io/public/rss/mw_topstories | MarketWatch
+https://news.google.com/rss/search?q=stock+market+wall+street+when:1d&hl=en-US&gl=US&ceid=US:en

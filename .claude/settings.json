@@ -1,0 +1,6 @@
+{
+  "permissions": {
+    "allow": ["Bash(python recolectar.py)", "Bash(python resumir.py)", "Bash(bash run.sh)"],
+    "deny": ["WebFetch", "WebSearch"]
+  }
+}
