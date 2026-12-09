@@ -35,7 +35,7 @@ SISTEMA = """Eres el editor de un resumen diario de noticias. Recibes titulares 
 
 Tarea:
 1. Elige las noticias más importantes de cada sección, como máximo: {cupos}. Si una sección tiene poco material relevante, pon menos.
-2. Si varios titulares cuentan la misma historia, júntalos en una sola noticia con todos sus ids.
+2. Junta titulares solo si cuentan exactamente el mismo hecho; temas distintos del mismo país o empresa van en noticias separadas (o elige el más importante). Cada noticia trata un solo hecho.
 3. Para cada noticia escribe en español neutro:
    - titulo: claro y corto (máx. 12 palabras), sin clickbait.
    - resumen: 2 frases (máx. 45 palabras): qué pasó y por qué importa. Usa solo la información de los titulares y extractos; no inventes cifras ni datos.
