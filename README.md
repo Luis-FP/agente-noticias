@@ -43,4 +43,4 @@ Desde ahí corre solo todos los días a las 11:00 UTC (6:00 en Bogotá). Cada co
 
 ## Costo
 
-~120 titulares ≈ 9.000 tokens de entrada y ~3.000 de salida: una sola llamada al día, que cabe en el nivel gratuito de la API de Gemini (en ese nivel Google puede usar los datos para mejorar sus productos; aquí solo son titulares públicos). Modelo: `MODELO` en `resumir.py` (por defecto `gemini-flash-lite-latest`). El JSON de cada día guarda los tokens usados en `uso`.
+~120 titulares ≈ 9.000 tokens de entrada y ~3.000 de salida: una sola llamada al día, que cabe en el nivel gratuito de la API de Gemini (en ese nivel Google puede usar los datos para mejorar sus productos; aquí solo son titulares públicos). Modelo: `MODELO` en `resumir.py` (vacío = elige solo el Flash-Lite estable más reciente). El JSON de cada día guarda los tokens usados en `uso`.

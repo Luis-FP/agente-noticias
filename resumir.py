@@ -1,18 +1,18 @@
 """Una sola llamada a Gemini Flash-Lite: elige, agrupa y redacta. Publica el JSON para la web."""
-import json, pathlib, os, sys
+import json, pathlib, os, re, sys
 from datetime import datetime
 from typing import Literal
 from zoneinfo import ZoneInfo
 
 from google import genai
-from google.genai import types
+from google.genai import errors, types
 from pydantic import BaseModel
 
 BASE = pathlib.Path(__file__).parent
 DATOS = BASE / "web" / "data"
-# "gemini-flash-lite-latest" = siempre el Flash-Lite más reciente (la línea más barata de Gemini).
-# Para fijar una versión: MODELO=gemini-3.5-flash-lite
-MODELO = os.getenv("MODELO", "gemini-flash-lite-latest")
+# Vacío = elige solo el Flash-Lite estable más reciente (la línea más barata de Gemini).
+# Para fijar uno: variable de entorno MODELO=gemini-x.y-flash-lite
+MODELO = os.getenv("MODELO", "")
 ZONA = ZoneInfo(os.getenv("ZONA_HORARIA", "America/Bogota"))
 CUPOS = {"mundo": 8, "latam": 8, "tecnologia": 7, "bolsa": 7}
 DIAS_EN_INDICE = 90
@@ -49,6 +49,26 @@ Intereses del lector:
 {intereses}"""
 
 
+def elegir_flash_lite(client):
+    """Busca en la API el Flash-Lite de texto más reciente; evita depender de un nombre fijo."""
+    candidatos = []
+    for m in client.models.list():
+        nombre = m.name.removeprefix("models/")
+        if "flash-lite" not in nombre or "generateContent" not in (m.supported_actions or []):
+            continue
+        if re.search(r"tts|image|audio|live|embed", nombre):
+            continue
+        v = re.match(r"gemini-(\d+(?:\.\d+)?)", nombre)
+        if v:
+            inestable = bool(re.search(r"preview|exp|latest", nombre))
+            candidatos.append((not inestable, float(v.group(1)), -len(nombre), nombre))
+    if not candidatos:
+        sys.exit("No encontré ningún modelo Flash-Lite disponible para esta clave.")
+    elegido = max(candidatos)[3]
+    print("Flash-Lite disponibles:", ", ".join(sorted(c[3] for c in candidatos)))
+    return elegido
+
+
 def main():
     titulares = json.loads((BASE / "salida" / "titulares.json").read_text(encoding="utf-8"))
     if not titulares:
@@ -62,16 +82,22 @@ def main():
     cupos = ", ".join(f"{k} {v}" for k, v in CUPOS.items())
 
     client = genai.Client()   # lee la clave de la variable de entorno GEMINI_API_KEY
-    r = client.models.generate_content(
-        model=MODELO,
-        contents="Titulares de hoy:\n" + texto,
-        config=types.GenerateContentConfig(
-            system_instruction=SISTEMA.format(cupos=cupos, intereses=intereses),
-            response_mime_type="application/json",
-            response_schema=Resumen,
-            max_output_tokens=16000,
-        ),
+    config = types.GenerateContentConfig(
+        system_instruction=SISTEMA.format(cupos=cupos, intereses=intereses),
+        response_mime_type="application/json",
+        response_schema=Resumen,
+        max_output_tokens=16000,
     )
+    modelo = MODELO or elegir_flash_lite(client)
+    try:
+        r = client.models.generate_content(model=modelo, contents="Titulares de hoy:\n" + texto, config=config)
+    except errors.ClientError as e:
+        if e.code != 404 or not MODELO:
+            raise
+        print(f"El modelo {modelo} no existe; busco otro Flash-Lite.")
+        modelo = elegir_flash_lite(client)
+        r = client.models.generate_content(model=modelo, contents="Titulares de hoy:\n" + texto, config=config)
+    print("Modelo usado:", modelo)
     res = r.parsed
     if not isinstance(res, Resumen):
         fin = r.candidates[0].finish_reason if r.candidates else "sin respuesta"
@@ -99,7 +125,7 @@ def main():
         "generado": ahora.isoformat(timespec="minutes"),
         "panorama": res.panorama,
         "noticias": noticias,
-        "uso": {"modelo": MODELO, "entrada": tokens_in, "salida": tokens_out},
+        "uso": {"modelo": modelo, "entrada": tokens_in, "salida": tokens_out},
     }
     DATOS.mkdir(parents=True, exist_ok=True)
     previo_f = DATOS / f"{hoy}.json"
