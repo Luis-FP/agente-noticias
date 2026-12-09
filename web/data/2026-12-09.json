@@ -1,0 +1,432 @@
+{
+ "fecha": "2026-12-09",
+ "generado": "2026-12-09T18:58-05:00",
+ "panorama": "Los mercados bursátiles sufrieron volatilidad y la Reserva Federal elevó las tasas de interés pese a la presión de la administración Trump, mientras que en el plano geopolítico se intensificaron los ataques cruzados entre Rusia y Ucrania, y Broadcom destacó en la bolsa con previsiones optimistas impulsadas por los chips de inteligencia artificial.",
+ "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "Intensos bombardeos entre Rusia y Ucrania dejan muertos",
+   "resumen": "Un ataque ucraniano en la región rusa de Rostov dejó al menos ocho muertos y decenas de heridos, intensificando el cruce de bombardeos recientes. La escalada militar golpea la infraestructura y la estabilidad en ambas zonas.",
+   "etiquetas": [
+    "Rusia",
+    "Ucrania",
+    "Guerra"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/europa/20261209-putin-y-zelenski-arrecian-el-cruce-de-ataques-con-bombardeos-en-rostov-y-un-centro-comercial-ucraniano"
+    },
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/ocho-muertos-y-78-heridos-en-ataque-masivo-ucraniano-en-rusia/a-80185374?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Israel: Eisenkot logra pacto político para desbancar a Netanyahu",
+   "resumen": "El exjefe militar Gadi Eisenkot aseguró el respaldo de un partido ultraortodoxo para obtener la mayoría simple necesaria en el Parlamento. Este acuerdo acerca un cambio político clave en Israel tras años de conflicto.",
+   "etiquetas": [
+    "Israel",
+    "Netanyahu",
+    "Política"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261209-fin-de-la-era-netanyahu-eisenkot-sella-alianza-con-partido-ultraortodoxo"
+    },
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-09/el-parlamento-de-israel-votara-este-jueves-el-gobierno-de-eisenkot-que-desbancaria-a-netanyahu.html"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Irán afronta crisis energética y ciberataques contra la industria",
+   "resumen": "Irán decretó un cierre general de colegios y bancos debido a la escasez de combustible y su crisis energética. Paralelamente, el gobierno británico atribuyó a Teherán un ciberataque contra dispositivos industriales.",
+   "etiquetas": [
+    "Irán",
+    "Ciberseguridad",
+    "Energía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261209-ir%C3%A1n-la-crisis-energ%C3%A9tica-obliga-a-cerrar-bancos-colegios-y-empresas-en-d%C3%ADa-festivo"
+    },
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-09/el-gobierno-britanico-atribuye-por-primera-vez-a-iran-un-ciberataque-contra-dispositivos-industriales-en-julio.html"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "América Latina es la región más peligrosa del mundo para la prensa",
+   "resumen": "Reporteros Sin Fronteras alertó que América Latina concentró la mayor cantidad de homicidios de comunicadores en el último año. La situación de violencia sistémica pone en grave riesgo el ejercicio periodístico regional.",
+   "etiquetas": [
+    "América Latina",
+    "Periodismo",
+    "Seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261209-am%C3%A9rica-latina-es-la-regi%C3%B3n-m%C3%A1s-peligrosa-del-mundo-para-los-periodistas-seg%C3%BAn-rsf"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261209-35-muertes-474-detenciones-y-latam-como-la-regi%C3%B3n-m%C3%A1s-peligrosa-para-periodistas-en-2026-seg%C3%BAn-rsf"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261209-35-muertes-474-detenciones-y-latam-como-la-regi%C3%B3n-m%C3%A1s-peligrosa-para-periodistas-en-2026-seg%C3%BAn-rsf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Paraguay declara emergencia nacional tras temporal mortal",
+   "resumen": "Una severa tormenta con vientos huracanados causó al menos 11 muertes y graves destrozos en Asunción y otras regiones del país. El gobierno decretó un mes de emergencia nacional para atender los daños.",
+   "etiquetas": [
+    "Paraguay",
+    "Clima",
+    "Emergencia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261209-paraguay-declara-un-mes-de-emergencia-nacional-por-temporal-que-deja-al-menos-11-muertos"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261209-informe-desde-asunci%C3%B3n-temporal-en-paraguay-deja-al-menos-11-muertos-y-cortes-de-servicios-b%C3%A1sicos"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Australia multa a TikTok por incumplir ley de redes para menores",
+   "resumen": "El gobierno australiano sancionó a TikTok por vulnerar la normativa nacional sobre el uso de redes sociales en menores de edad. Australia se mantiene como pionera global en aplicar estas restricciones digitales.",
+   "etiquetas": [
+    "Australia",
+    "TikTok",
+    "Regulación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/australia-multa-a-tiktok-por-ley-de-uso-de-redes-sociales-por-menores/a-80184590?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Marco Rubio defiende política de EE.UU. hacia Cuba",
+   "resumen": "El secretario de Estado estadounidense afirmó que el embargo apunta al sector militar permitiendo el comercio privado, mientras evitó fijar plazos para un cambio de régimen. Las medidas buscan presionar a la isla sin cerrar canales particulares.",
+   "etiquetas": [
+    "Cuba",
+    "EE.UU.",
+    "Marco Rubio"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/cuba/2026/12/09/marco-rubio-afirma-que-el-embargo-a-cuba-apunta-al-sector-militar-y-permite-el-comercio-privado/"
+    },
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/cuba/2026/12/09/marco-rubio-sobre-cuba-no-voy-a-fijar-un-plazo-quiero-que-cuba-sea-libre-lo-antes-posible/"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Tensiones diplomáticas y migratorias afectan las relaciones con Venezuela y Cuba",
+   "resumen": "Washington advirtió sobre las graves consecuencias económicas de incumplir los acuerdos petroleros en Venezuela. En paralelo, migrantes cubanos detenidos en EE.UU. protagonizan protestas exigiendo su liberación.",
+   "etiquetas": [
+    "Venezuela",
+    "Cuba",
+    "Migración"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/us/2026-12-09/marco-rubio-seria-muy-destructivo-para-venezuela-no-respetar-los-acuerdos-petroleros-pactados-con-ee-uu.html"
+    },
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/us/migracion/2026-12-09/una-huelga-de-hambre-para-volver-a-casa-con-sus-hijas-la-batalla-de-henry-medina-tras-17-dias-sin-comer-en-un-centro-del-ice.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Gobierno de Guatemala destaca avances en su índice anticorrupción",
+   "resumen": "La administración de Bernardo Arévalo celebró una mejora de puestos en el ranking global de corrupción tras dos años consecutivos de progreso institucional. El mandatario advirtió que el voto futuro definirá la continuidad de estas políticas.",
+   "etiquetas": [
+    "Guatemala",
+    "Corrupción",
+    "Política"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/guatemala/2026/12/09/el-presidente-arevalo-advierte-que-el-voto-de-2027-definira-la-continuidad-de-la-estrategia-anticorrupcion/"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "La ONU denuncia falta de cooperación del régimen de Ortega en Nicaragua",
+   "resumen": "El alto comisionado de la ONU para los derechos humanos afirmó que el gobierno nicaragüense se niega a establecer canales de diálogo. Esta negativa dificulta la supervisión y discusión sobre la crisis humanitaria y social en el país.",
+   "etiquetas": [
+    "Nicaragua",
+    "ONU",
+    "Derechos Humanos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/america/2026-12-09/un-representante-de-la-onu-el-gobierno-de-ortega-no-colabora-con-nosotros.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Honduras ordena capturas por presunta corrupción en exfuncionarios",
+   "resumen": "El Ministerio Público ejecutó órdenes de arresto contra antiguos funcionarios estatales vinculados a irregularidades en contrataciones públicas. Las investigaciones buscan sancionar el manejo deshonesto de fondos estatales.",
+   "etiquetas": [
+    "Honduras",
+    "Corrupción",
+    "Justicia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/honduras/2026/12/09/ministerio-publico-ordena-capturas-contra-exfuncionarios-de-honduras-por-presunta-corrupcion-en-el-gramillazo-y-la-oabi/"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "EE.UU. destaca apoyo de El Salvador en la misión de seguridad en Haití",
+   "resumen": "Washington reconoció la mejora en la coordinación de los contingentes salvadoreños desplegados en territorio haitiano. La ofensiva busca contener la violencia generada por las pandillas locales.",
+   "etiquetas": [
+    "El Salvador",
+    "Haití",
+    "Seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/el-salvador/2026/12/09/secretario-marco-rubio-destaco-la-intervencion-de-el-salvador-en-haiti-y-pidio-sostener-la-ofensiva-contra-las-pandillas/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "OpenAI implementa nuevas medidas de seguridad en ChatGPT",
+   "resumen": "OpenAI introdujo salvaguardas avanzadas para interrumpir conversaciones que muestren riesgos persistentes de violencia. Esta herramienta busca prevenir el uso indebido de la inteligencia artificial en situaciones críticas.",
+   "etiquetas": [
+    "OpenAI",
+    "ChatGPT",
+    "Inteligencia Artificial"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+    },
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Startups de IA multiplican sus valoraciones en rondas millonarias",
+   "resumen": "Empresas emergentes enfocadas en el descubrimiento farmacéutico y búsquedas impulsadas por IA alcanzaron valoraciones multimillonarias respaldadas por fondos globales. El sector tecnológico mantiene altas inversiones en infraestructura avanzada.",
+   "etiquetas": [
+    "Inteligencia Artificial",
+    "Inversión",
+    "Startups"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+    },
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Investigan red de contrabando de chips de Nvidia hacia China",
+   "resumen": "Nuevos documentos judiciales revelaron presuntas operaciones de contrabando de semiconductores avanzados hacia el mercado chino. Las investigaciones generan escrutinio sobre el cumplimiento de los controles comerciales tecnológicos.",
+   "etiquetas": [
+    "Nvidia",
+    "China",
+    "Ciberseguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Ars Technica",
+     "enlace": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"
+    },
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Europa busca reducir su dependencia tecnológica de proveedores estadounidenses",
+   "resumen": "Ante las crecientes restricciones y el dominio de grandes tecnológicas en servicios en la nube, usuarios europeos aumentan el uso de alternativas abiertas. La Unión Europea continúa evaluando regulaciones estrictas para limitar el monopolio digital.",
+   "etiquetas": [
+    "Europa",
+    "Big Tech",
+    "Regulación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/empresas-y-economia/europa-lleva-anos-intentando-limitar-poder-big-tech-amazon-microsoft-se-han-hecho-llaves-su-nube"
+    },
+    {
+     "nombre": "Hacker News",
+     "enlace": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Impulsan proyecto en EE.UU. para frenar la expansión de centros de datos",
+   "resumen": "Un legislador estadounidense introdujo un proyecto de ley para establecer una moratoria a la construcción masiva de centros de datos. La medida responde al creciente descontento ciudadano por el alto consumo energético de estas instalaciones.",
+   "etiquetas": [
+    "EE.UU.",
+    "Centros de datos",
+    "Energía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Wall Street cierra estable tras una nueva subida de tasas de la Fed",
+   "resumen": "La Reserva Federal incrementó los tipos de interés y advirtió sobre futuros aumentos para controlar la inflación persistente. Pese a la volatilidad inicial, los principales índices bursátiles de EE.UU. cerraron la sesión con variaciones mínimas.",
+   "etiquetas": [
+    "Fed",
+    "Wall Street",
+    "Tasas de interés"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Bloomberg",
+     "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5"
+    },
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories"
+    },
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories"
+    },
+    {
+     "nombre": "Reuters",
+     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Broadcom dispara sus previsiones bursátiles gracias al auge de los chips de IA",
+   "resumen": "Las acciones de Broadcom repuntaron en el mercado tras reportar un crecimiento exponencial en sus ingresos por semiconductores de inteligencia artificial. La compañía proyecta duplicar sus ganancias impulsada por la fuerte demanda del sector.",
+   "etiquetas": [
+    "Broadcom",
+    "Acciones",
+    "Inteligencia Artificial"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories"
+    },
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Nvidia advierte sobre volatilidad bursátil tras presentar reporte financiero",
+   "resumen": "Nvidia completó la entrega demorada de su informe trimestral financiero, alertando a los inversores sobre posibles riesgos y fluctuaciones bursátiles. La empresa enfrenta escrutinio regulatorio mientras mantiene su liderazgo en el mercado de chips.",
+   "etiquetas": [
+    "Nvidia",
+    "Bolsa",
+    "Resultados financieros"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+    },
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Avanza en el Congreso de EE.UU. ley para prohibir vehículos chinos hasta 2042",
+   "resumen": "Los legisladores aprobaron el avance de una normativa para bloquear la comercialización de automóviles fabricados en China en el mercado estadounidense. La medida busca proteger la industria nacional y atender preocupaciones de seguridad nacional.",
+   "etiquetas": [
+    "EE.UU.",
+    "China",
+    "Automotriz"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "El impacto del alza de tasas de la Fed en créditos hipotecarios y tarjetas",
+   "resumen": "La reciente decisión de la Reserva Federal encarecerá de forma directa los costos de endeudamiento para los consumidores en préstamos y tarjetas. Los analistas recomiendan cautela en la gestión de deudas personales ante un escenario monetario más restrictivo.",
+   "etiquetas": [
+    "Economía",
+    "Créditos",
+    "Fed"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html"
+    }
+   ]
+  }
+ ],
+ "uso": {
+  "modelo": "gemini-3.5-flash-lite",
+  "entrada": 7872,
+  "salida": 3090
+ }
+}
