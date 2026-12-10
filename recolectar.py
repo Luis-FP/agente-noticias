@@ -5,7 +5,7 @@ from datetime import datetime, timedelta, timezone
 BASE = pathlib.Path(__file__).parent
 HORAS = int(os.getenv("HORAS", 26))          # ventana de noticias recientes (26 h da margen al cron)
 MAX_POR_FEED = 15                            # evita que un feed grande tape a los demás
-MAX_POR_CATEGORIA = 30                       # tope de titulares por sección que verá el modelo
+MAX_POR_CATEGORIA = {"mundo": 30, "latam": 50, "tecnologia": 30, "bolsa": 30}  # titulares que verá el modelo
 LARGO_EXTRACTO = 200
 CATEGORIAS = ("mundo", "latam", "tecnologia", "bolsa")
 EXCLUIR = [                                  # filtro barato por palabra (título en minúsculas)
@@ -47,7 +47,7 @@ def main():
     por_cat = {c: [] for c in CATEGORIAS}
     nuevos_hash = set()
 
-    for cat, url, nombre in leer_fuentes():
+    for n_feed, (cat, url, nombre) in enumerate(leer_fuentes()):
         feed = feedparser.parse(url, agent=AGENTE)
         if not feed.entries:
             print(f"  ! sin entradas: {url}")
@@ -85,12 +85,25 @@ def main():
                 "enlace": e.get("link", ""),
                 "fecha": fecha.isoformat() if fecha else None,
                 "hash": h,
+                "_feed": n_feed,
             })
             n += 1
 
     items = []
     for cat in CATEGORIAS:
-        lista = sorted(por_cat[cat], key=lambda x: x["fecha"] or "", reverse=True)[:MAX_POR_CATEGORIA]
+        # turnos entre feeds (lo más reciente de cada uno primero): todas las fuentes aportan
+        feeds = {}
+        for it in sorted(por_cat[cat], key=lambda x: x["fecha"] or "", reverse=True):
+            feeds.setdefault(it.pop("_feed"), []).append(it)
+        colas = list(feeds.values())
+        lista = []
+        while colas and len(lista) < MAX_POR_CATEGORIA[cat]:
+            for c in list(colas):
+                if len(lista) >= MAX_POR_CATEGORIA[cat]:
+                    break
+                lista.append(c.pop(0))
+                if not c:
+                    colas.remove(c)
         for i, it in enumerate(lista, 1):
             it["id"] = f"{cat[0]}{i}"          # m1, l1, t1, b1...
         items += lista

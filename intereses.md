@@ -1,6 +1,7 @@
 Me interesan, en este orden de secciones:
 - mundo: geopolítica, conflictos, elecciones, economía global, decisiones de gobiernos y organismos internacionales.
 - latam: política, economía y seguridad de América Latina; acuerdos y relaciones con EE.UU.
+  Prioridad especial: Venezuela y Panamá (política, economía, Canal de Panamá, migración). Incluye siempre sus noticias importantes del día.
 - tecnologia: IA, grandes empresas tecnológicas, ciberseguridad, regulación tecnológica, lanzamientos relevantes.
 - bolsa: mercado de valores de EE.UU. (S&P 500, Nasdaq, Dow), Reserva Federal, tasas, resultados de grandes empresas, movimientos fuertes de acciones.
 

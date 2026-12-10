@@ -12,6 +12,14 @@ https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/p
 https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada | El País América
 https://www.france24.com/es/am%C3%A9rica-latina/rss | France 24
 https://www.infobae.com/arc/outboundfeeds/rss/category/america/ | Infobae
+# Venezuela
+https://efectococuyo.com/feed/ | Efecto Cocuyo
+https://talcualdigital.com/feed/ | Tal Cual
+https://news.google.com/rss/search?q=Venezuela+when:1d&hl=es-419&gl=VE&ceid=VE:es-419
+# Panamá
+https://www.tvn-2.com/rss/ | TVN Panamá
+https://www.panamaamerica.com.pa/rss.xml | Panamá América
+https://news.google.com/rss/search?q=Panam%C3%A1+-f%C3%BAtbol+-b%C3%A9isbol+-deportes+when:1d&hl=es-419&gl=PA&ceid=PA:es-419
 
 [tecnologia]
 https://feeds.arstechnica.com/arstechnica/index | Ars Technica

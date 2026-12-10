@@ -14,7 +14,7 @@ DATOS = BASE / "web" / "data"
 # Para fijar uno: variable de entorno MODELO=gemini-x.y-flash-lite
 MODELO = os.getenv("MODELO", "")
 ZONA = ZoneInfo(os.getenv("ZONA_HORARIA", "America/Bogota"))
-CUPOS = {"mundo": 8, "latam": 8, "tecnologia": 7, "bolsa": 7}
+CUPOS = {"mundo": 8, "latam": 12, "tecnologia": 7, "bolsa": 7}
 DIAS_EN_INDICE = 90
 
 
