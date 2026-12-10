@@ -1,0 +1,316 @@
+{
+ "fecha": "2026-12-10",
+ "generado": "2026-12-10T09:22-05:00",
+ "panorama": "La jornada global estuvo marcada por las tensiones geopolíticas y económicas, destacando las advertencias nucleares de Rusia frente a la OTAN y las complejas transiciones políticas en América Latina, especialmente en Venezuela. En los mercados financieros, Wall Street operó con cautela ante la debilidad de las ventas minoristas en EE.UU., la moderación de la inflación anual al 3,7% y las advertencias de Nvidia sobre riesgos en su negocio.",
+ "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "Putin afirma que el arsenal nuclear ruso es superior al de la OTAN",
+   "resumen": "El presidente ruso, Vladimir Putin, anunció el despliegue de nuevos sistemas de defensa en Kaliningrado y aseguró que el potencial nuclear de su país supera al de la Alianza Atlántica. Esta demostración de fuerza busca influir en las negociaciones internacionales sobre el conflicto en Ucrania.",
+   "etiquetas": [
+    "Rusia",
+    "OTAN",
+    "armas nucleares"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/putin-se-jacta-del-arsenal-nuclear-ruso-superior-al-de-la-otan/a-80188833?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Acuerdo en la Unión Europea para avanzar en el euro digital",
+   "resumen": "La Unión Europea alcanzó un consenso sobre la legislación para crear el euro digital, diseñado para complementar el efectivo. La medida busca reducir la dependencia de los sistemas de pago extranjeros, como Visa y MasterCard.",
+   "etiquetas": [
+    "Unión Europea",
+    "euro digital",
+    "economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/acuerdo-en-la-ue-sobre-la-legislación-del-futuro-euro-digital/a-80189978?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "La UE aplaza hasta enero el debate presupuestario y la ayuda a Ucrania",
+   "resumen": "La Unión Europea decidió posponer hasta enero las negociaciones sobre su presupuesto y la asistencia financiera destinada a Ucrania. El retraso genera incertidumbre sobre el flujo de fondos de apoyo en medio del conflicto.",
+   "etiquetas": [
+    "Unión Europea",
+    "Ucrania",
+    "ayuda financiera"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/europa/20261210-en-directo-en-su-conferencia-de-prensa-anual-putin-promete-responder-a-los-ataques-contra-buques-rusos-en-el-b%C3%A1ltico"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "La UE acuerda acelerar la movilidad militar en su territorio",
+   "resumen": "El Consejo y el Parlamento Europeo lograron un pacto provisional para agilizar el transporte de tropas y material militar entre los países miembros. El objetivo es reforzar la capacidad de respuesta y defensa del bloque comunitario.",
+   "etiquetas": [
+    "Unión Europea",
+    "defensa",
+    "movilidad militar"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/la-ue-alcanza-acuerdo-para-acelerar-la-movilidad-de-sus-tropas/a-80187194?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "La transición en Venezuela afronta la renovación del Tribunal Supremo",
+   "resumen": "Más de 1.200 aspirantes compiten para integrar el nuevo Tribunal Supremo de Venezuela, excluyendo a los jueces vinculados al chavismo. Este proceso representa el primer gran examen institucional para la transición política del país.",
+   "etiquetas": [
+    "Venezuela",
+    "Tribunal Supremo",
+    "política"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/america/2026-12-10/elegir-un-tribunal-supremo-sin-los-jueces-del-chavismo-el-primer-examen-de-la-transicion-venezolana.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Panamá refuerza su vigilancia marítima con apoyo de EE.UU.",
+   "resumen": "Panamá incorporó vehículos de superficie no tripulados al Plan Firmeza para intensificar el control de sus aguas. La iniciativa cuenta con el respaldo estratégico de la Cuarta Flota de Estados Unidos.",
+   "etiquetas": [
+    "Panamá",
+    "seguridad",
+    "Estados Unidos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Defensa.com",
+     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNzItbDRkYTFHVXEzdC1hQXVaT29XdW4tZTBNS3k2R1dGdnBrWS1SYnVidnJCUlc1U1dFX013N1hMNks5VlhOWGNBR0RmM1huOXpSakdxNnBRc1lTbV9YdlRwQ3dnRUV3bEo3V2x3M1ZVV1dqdm0zWDAwWDhhdGV1dTA4U0NaV1dEOHl0Nk5tVWNSb3AzOUpkMnNNdF92QmxhY0lYT09n?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Venezuela rechaza los planes de exploración petrolera de ExxonMobil en Guyana",
+   "resumen": "El gobierno venezolano protestó formalmente contra la autorización de Guyana para que ExxonMobil realice exploraciones en el bloque Roraima, situado en un área marítima en disputa. Esta decisión reaviva las tensiones territoriales bilaterales.",
+   "etiquetas": [
+    "Venezuela",
+    "Guyana",
+    "ExxonMobil"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Descifrado",
+     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMENsaVpnZzlOdTVkN1pWZEo1ODMzYXdldGVsUl9ORllSdVpQQWgtQkJaSnhjV0lSMzN2RFVkem1LYk1SQkhRRmRXdWdocHhNamZsXzNMSFFxNXVDY3N6UF9iZ25TLWpVaEpSSjNzWE1fQ3I3OFd4UkJhOVBIc0JzSXcyNGdtS1Z5U3VOU1Uza3FoandqOFJWVEFJUUVxaGY0QTZtOEJzVDZnQW5fVUtuM0Z5Rll5eGo0SmNUQmtKTTZsNDJVVjNDMWdybFdfS2ls?oc=5"
+    },
+    {
+     "nombre": "Emisora Costa del Sol 93.1 FM",
+     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQ1JUZ3hSWEhjRllsTTN6UTQxVXZCVm9kdmlEUmhwQnhYRWkzNC0zQ2lxNy0zRnpLLU5PeTRmSlZrR1otUFZGa2pON0xsakExWDViSEk0a2l2Nm10QzNIMlJkejh4MjFTN1RIRXpGaHdtUzZ4aEZjNGZZUnVOb1FYazZoT081ZmFPSm4wZ0VlYU9PR2NfMkM0MkJETHNlcWt0eXFOSHRTLWJTYTBhZlBXNkNWRE50MGVrWjVCRGlWSnRGN1VVRXlXQ3V4eTNTdWYzbkUzVA?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "La Defensoría de Panamá advierte graves brechas sociales tras el terremoto",
+   "resumen": "Un informe de la Defensoría del Pueblo señaló que persisten serias desigualdades en salud, educación y servicios básicos en Panamá. El organismo destacó que las poblaciones más vulnerables siguen sufriendo los efectos del sismo.",
+   "etiquetas": [
+    "Panamá",
+    "derechos humanos",
+    "terremoto"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/derechos-humanos-panama-carencias-defensoria-del-pueblo-carceles_1_2274807.html"
+    },
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/derechos-humanos-terremoto-panama-profundiza-desigualdades-proteccion_1_2274773.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "El Ministerio de Salud de Panamá confirma una filtración de datos personales",
+   "resumen": "El Minsa alertó a la ciudadanía sobre la exposición pública de información confidencial, incluyendo cédulas y registros de vacunación. Las autoridades pidieron precaución ante posibles fraudes y estafas informáticas.",
+   "etiquetas": [
+    "Panamá",
+    "ciberseguridad",
+    "salud"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/minsa-confirma-filtracion-datos-personales-incidenteinformatico_1_2274800.html"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Exveteranos de Tesla recaudan 20 millones para impulsar infraestructura de IA",
+   "resumen": "Una startup fundada por antiguos empleados de Tesla obtuvo financiación para construir centros de recarga ultrarrápida destinados a vehículos eléctricos y centros de datos de inteligencia artificial. El proyecto busca solucionar la demanda energética del sector tecnológico.",
+   "etiquetas": [
+    "Tesla",
+    "inteligencia artificial",
+    "energía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Fallos de seguridad exponen millones de pasaportes y datos de migración",
+   "resumen": "Un investigador de ciberseguridad descubrió vulnerabilidades en los sistemas de inmigración de varios gobiernos que dejaron expuestos registros de viajes globales. Las fallas ya fueron solucionadas por las autoridades correspondientes.",
+   "etiquetas": [
+    "ciberseguridad",
+    "datos personales",
+    "migración"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Kodak revive la producción de microfilm como respaldo analógico",
+   "resumen": "La compañía reinició la fabricación de microfilm con una durabilidad estimada de 500 años para proteger información crítica. Esta alternativa física busca mitigar el riesgo de pérdida masiva de datos ante ciberataques.",
+   "etiquetas": [
+    "Kodak",
+    "almacenamiento de datos",
+    "ciberseguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Ars Technica",
+     "enlace": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Nvidia lanza la tecnología Reflex 2 para reducir la latencia en tarjetas gráficas",
+   "resumen": "Nvidia comercializa oficialmente Reflex 2, una actualización destinada a disminuir la latencia en todas las unidades de procesamiento gráfico de la serie GeForce RTX. La herramienta busca optimizar el rendimiento en aplicaciones y videojuegos compatibles.",
+   "etiquetas": [
+    "Nvidia",
+    "tarjetas gráficas",
+    "hardware"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/videojuegos/nvidia-reflex-2-esta-aqui-tecnologia-promete-reducir-latencia-todas-tarjetas-graficas-geforce-rtx"
+    },
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "La inflación anual en Estados Unidos se sitúa en el 3,7% en noviembre",
+   "resumen": "El índice de precios al consumidor mostró una ligera desaceleración mensual, aunque la tasa anual se mantuvo en el 3,7%. Este indicador clave de inflación es analizado de cerca por la Reserva Federal para definir su política de tasas.",
+   "etiquetas": [
+    "EE.UU.",
+    "inflación",
+    "Reserva Federal"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC Markets",
+     "enlace": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+    },
+    {
+     "nombre": "Seeking Alpha",
+     "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcXp4VkZtdGFsaWRRb1lNbGs1VHp3VmNpaXZHSm5Mb2pPMGJzVlZPenpocDVmdFkwbzFmekxqU1ZlWG5ScE9uZjJGaU9FazZ3cWFYc1NWMDdsNEFiQThEQUtvMFloTFBlWDJBRGo3UTVhU19felRhX2dnaWl0ZDk3OUVoZlB6ZjlsNkE?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Nasdaq planea lanzar un mercado de valores tokenizados en 2027",
+   "resumen": "El operador bursátil Nasdaq anunció el desarrollo de una plataforma de negociación basada en activos tokenizados para el segundo trimestre de 2027. La iniciativa responde a la creciente integración de la tecnología blockchain en Wall Street.",
+   "etiquetas": [
+    "Nasdaq",
+    "blockchain",
+    "Wall Street"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CoinDesk",
+     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT3hWR3N0WnBoWkFoNzA1ZmQySnNZWGIwRzlUSEJ4aWtDRW55Y1NTaHVYVlpycUJ1VldlSDFhWXNueVpUZlJrM194NmFTSGNJWnk1ZERqOGtZSTlqUnM5RE9NbHRSUnJmZVctam5ha1BWMG1lem9PLVNmaUhfUEZ0V0xLRkE1a0xaX05STFlpYjBjRERUcVdFTWFFbEVwbzN1Tm5Sb1NyZW9YclU0UE9scVFlWTJrcmQ2TnpWVUN2NmNGZTNVbTNpeERBcDV3SjdRU3c?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "El crecimiento de las ventas minoristas en EE.UU. cae a mínimos de 18 meses",
+   "resumen": "Las ventas al por menor aumentaron un 0,2% en noviembre, reflejando un incremento interanual del 3,4% al inicio de la temporada de compras navideñas. La ralentización muestra cautela en el gasto de los consumidores estadounidenses.",
+   "etiquetas": [
+    "consumo",
+    "ventas minoristas",
+    "economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC Markets",
+     "enlace": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Broadcom sube en bolsa tras proyectar un fuerte aumento en ingresos de chips",
+   "resumen": "Las acciones de Broadcom repuntaron luego de que el fabricante de semiconductores pronosticara duplicar sus ingresos impulsados por la demanda de hardware para inteligencia artificial. El optimismo contrasta con la cautela general del sector tecnológico.",
+   "etiquetas": [
+    "Broadcom",
+    "semiconductores",
+    "bolsa"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Las previsiones financieras de Adobe decepcionan a los inversores",
+   "resumen": "Las acciones de Adobe cayeron tras presentar una perspectiva de ingresos para 2027 inferior a lo esperado por el mercado. Los analistas interpretaron las proyecciones como una señal de presión competitiva en herramientas creativas.",
+   "etiquetas": [
+    "Adobe",
+    "resultados financieros",
+    "acciones"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories"
+    }
+   ]
+  }
+ ],
+ "uso": {
+  "modelo": "gemini-3.5-flash-lite",
+  "entrada": 9220,
+  "salida": 2560
+ }
+}
