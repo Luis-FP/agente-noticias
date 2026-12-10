@@ -8,6 +8,8 @@ from datetime import datetime
 
 from pydantic import BaseModel
 
+from notificar import AVISO, guardar_aviso
+
 from resumir import (BASE, ZONA, Noticia, armar, cargar_titulares, como_texto, llamar, marcar,
                      publicadas_recientes, publicar)
 
@@ -36,6 +38,7 @@ Intereses del lector:
 
 
 def main():
+    AVISO.unlink(missing_ok=True)
     titulares = cargar_titulares()
     if not titulares:
         print("Nada nuevo: no se llama al modelo (0 tokens).")
@@ -52,6 +55,7 @@ def main():
 
     if nuevas:
         publicar(nuevas, {"modelo": modelo, "entrada": t_in, "salida": t_out})
+        guardar_aviso("ultima_hora", nuevas)
         # lo publicado ya no debe volver en el resumen de mañana
         publicados = {i for n in res.noticias[:MAXIMO] for i in n.ids}
         marcar("vistos.json", (t["hash"] for t in titulares if t["id"] in publicados))

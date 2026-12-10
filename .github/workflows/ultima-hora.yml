@@ -47,3 +47,11 @@ jobs:
           git commit -m "Última hora $(TZ=America/Bogota date '+%F %H:%M')"
           git pull --rebase
           git push
+
+      - name: Avisar por Telegram (0 tokens)
+        if: success()
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SITIO_URL: ${{ vars.SITIO_URL }}
+        run: python notificar.py

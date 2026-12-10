@@ -32,6 +32,17 @@ Desde ahí corre solo todos los días a las 11:00 UTC (6:00 en Bogotá). Cada co
 
 `ultima-hora.yml` corre cada 3 horas (8:00–20:00 en Bogotá). Revisa solo los titulares nuevos y publica como máximo 3 si son realmente urgentes; lo normal es que no publique nada. En la web aparecen arriba, en el bloque "Última hora". `estado/evaluados.json` evita revisar dos veces lo mismo.
 
+## Avisos por Telegram
+
+1. En Telegram, habla con **@BotFather** → `/newbot` → elige nombre y usuario. Te da un **token**.
+2. Abre el chat con tu bot nuevo y envíale cualquier mensaje (por ejemplo "hola").
+3. En el navegador abre `https://api.telegram.org/bot<TOKEN>/getUpdates` y copia el número de `"chat":{"id": ...}`.
+4. En GitHub → Settings → Secrets and variables → Actions:
+   - **Secrets**: `TELEGRAM_TOKEN` (el token) y `TELEGRAM_CHAT_ID` (el número).
+   - **Variables** (opcional): `SITIO_URL` con la dirección de tu web en Vercel, para incluir el enlace.
+
+Recibes un mensaje con el resumen de cada mañana y otro por cada noticia de última hora. Si faltan los secretos, simplemente no se envía nada.
+
 ## Ajustes
 
 | Qué | Dónde |

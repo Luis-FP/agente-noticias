@@ -8,6 +8,8 @@ from google import genai
 from google.genai import errors, types
 from pydantic import BaseModel
 
+from notificar import AVISO, guardar_aviso
+
 BASE = pathlib.Path(__file__).parent
 DATOS = BASE / "web" / "data"
 # Vacío = elige solo el Flash-Lite estable más reciente (la línea más barata de Gemini).
@@ -165,6 +167,7 @@ def marcar(archivo, hashes, tope=5000):
 
 
 def main():
+    AVISO.unlink(missing_ok=True)
     titulares = cargar_titulares()
     if not titulares:
         print("Nada nuevo: no se llama al modelo (0 tokens).")
@@ -179,6 +182,7 @@ def main():
     res, modelo, t_in, t_out = llamar(SISTEMA.format(cupos=cupos, intereses=intereses), contenido, Resumen)
     noticias = armar(res.noticias, {t["id"]: t for t in titulares})
     publicar(noticias, {"modelo": modelo, "entrada": t_in, "salida": t_out}, panorama=res.panorama)
+    guardar_aviso("diario", noticias, res.panorama)
 
     # solo ahora marcamos los titulares como vistos: si algo falla, mañana se reintentan
     marcar("vistos.json", (t["hash"] for t in titulares))

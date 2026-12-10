@@ -45,6 +45,14 @@ jobs:
           git pull --rebase
           git push
 
+      - name: Avisar por Telegram (0 tokens)
+        if: success()
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SITIO_URL: ${{ vars.SITIO_URL }}
+        run: python notificar.py
+
       - name: Avisar a Vercel (opcional, si configuraste un Deploy Hook)
         env:
           HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
