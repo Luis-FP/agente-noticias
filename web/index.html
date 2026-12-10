@@ -2,30 +2,48 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Resumen diario de noticias</title>
   <meta name="description" content="Las noticias importantes del día: mundo, Latinoamérica, tecnología y bolsa de EE.UU.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📰</text></svg>">
+  <meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#171614" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Resumen">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icono.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&display=swap">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="cabecera">
+  <header class="portada contenedor">
+    <h1>Resumen diario</h1>
+    <p id="fecha-larga" class="fecha-larga"></p>
+  </header>
+
+  <div class="barra">
     <div class="contenedor">
-      <div class="fila-titulo">
-        <h1>Resumen diario</h1>
-        <nav class="fecha" aria-label="Cambiar de día">
+      <div class="fila">
+        <div class="busqueda">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+          <input id="busqueda" type="search" inputmode="search" enterkeyhint="search"
+                 placeholder="Buscar noticias…" autocomplete="off" aria-label="Buscar noticias">
+        </div>
+        <nav class="dias" aria-label="Cambiar de día">
           <button id="anterior" aria-label="Día anterior">‹</button>
           <select id="selector-dia" aria-label="Elegir día"></select>
           <button id="siguiente" aria-label="Día siguiente">›</button>
         </nav>
       </div>
-      <div class="buscador">
-        <input id="busqueda" type="search" placeholder="Buscar: país, empresa, tema…" autocomplete="off" aria-label="Buscar noticias">
-        <label class="todos-dias"><input id="todos-dias" type="checkbox"> en todos los días</label>
-      </div>
       <div class="chips" id="chips" role="tablist" aria-label="Secciones"></div>
+      <label class="todos-dias" id="caja-todos" hidden>
+        <input id="todos-dias" type="checkbox"> Buscar en todos los días
+      </label>
     </div>
-  </header>
+  </div>
 
   <main class="contenedor">
     <p id="panorama" class="panorama"></p>
@@ -37,6 +55,8 @@
     <span id="actualizado"></span>
     <span>Resúmenes generados automáticamente con IA a partir de fuentes RSS. Verifica en la fuente original.</span>
   </footer>
+
+  <button id="arriba" class="arriba" aria-label="Volver arriba" hidden>↑</button>
 
   <script src="app.js"></script>
 </body>

@@ -15,6 +15,14 @@ const escapar = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<"
 const fechaLarga = (iso) =>
   new Date(iso + "T12:00:00").toLocaleDateString("es", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
 const fechaCorta = (iso) => new Date(iso + "T12:00:00").toLocaleDateString("es", { day: "numeric", month: "short" });
+const fechaSelector = (iso, i) =>
+  i === 0 ? "Hoy" : new Date(iso + "T12:00:00").toLocaleDateString("es", { weekday: "short", day: "numeric", month: "short" });
+
+// Lleva al inicio de la lista sin esconderla bajo la barra fija (solo si ya se bajó)
+function alInicio() {
+  const main = document.querySelector("main");
+  if (main.getBoundingClientRect().top < 0) main.scrollIntoView({ behavior: "smooth", block: "start" });
+}
 
 async function cargarDia(dia) {
   if (!cache.has(dia)) {
@@ -56,15 +64,17 @@ function resaltar(texto, ts) {
 }
 
 function tarjeta(n, ts, mostrarDia) {
-  const fuentes = n.fuentes
+  const unicas = [...new Map(n.fuentes.map((f) => [f.nombre || f.enlace, f])).values()]; // un enlace por medio
+  const fuentes = unicas
     .map((f) => `<a href="${escapar(f.enlace)}" target="_blank" rel="noopener">${escapar(f.nombre || "Fuente")}</a>`)
-    .join(" · ");
+    .join("");
   const etiquetas = (n.etiquetas || []).map((e) => `<span class="etiqueta">${resaltar(e, ts)}</span>`).join("");
   const urgente = n.ultima_hora ? `<span class="urgente">Última hora · ${escapar(n.ultima_hora)}</span>` : "";
   return `<article>
     ${urgente}<h3>${resaltar(n.titulo, ts)}</h3>
     <p>${resaltar(n.resumen, ts)}</p>
-    <div class="meta">${mostrarDia ? `<span class="dia">${fechaCorta(n._dia)}</span>` : ""}${fuentes}${etiquetas}</div>
+    <div class="meta fuentes">${mostrarDia ? `<span class="dia">${fechaCorta(n._dia)}</span>` : ""}${fuentes}</div>
+    ${etiquetas ? `<div class="meta etiquetas">${etiquetas}</div>` : ""}
   </article>`;
 }
 
@@ -111,7 +121,9 @@ async function render() {
   const i = estado.dias.indexOf(estado.dia);
   $("anterior").disabled = i >= estado.dias.length - 1;
   $("siguiente").disabled = i <= 0;
-  if (actual) $("actualizado").textContent = `Actualizado: ${new Date(actual.generado).toLocaleString("es")}`;
+  $("caja-todos").hidden = !ts.length;
+  $("fecha-larga").textContent = global ? "Resultados de todos los días" : estado.dia ? fechaLarga(estado.dia) : "";
+  if (actual) $("actualizado").textContent = `Actualizado: ${new Date(actual.generado).toLocaleString("es", { dateStyle: "medium", timeStyle: "short" })}`;
 }
 
 function irA(dia) {
@@ -119,6 +131,7 @@ function irA(dia) {
   $("selector-dia").value = dia;
   history.replaceState(null, "", dia === estado.dias[0] ? location.pathname : `#${dia}`);
   render();
+  alInicio();
 }
 
 async function iniciar() {
@@ -127,7 +140,7 @@ async function iniciar() {
     estado.dias = idx.dias || [];
   } catch { estado.dias = []; }
 
-  $("selector-dia").innerHTML = estado.dias.map((d) => `<option value="${d}">${fechaLarga(d)}</option>`).join("");
+  $("selector-dia").innerHTML = estado.dias.map((d, i) => `<option value="${d}">${fechaSelector(d, i)}</option>`).join("");
   const pedido = location.hash.slice(1);
   estado.dia = estado.dias.includes(pedido) ? pedido : estado.dias[0];
   if (estado.dia) $("selector-dia").value = estado.dia;
@@ -137,7 +150,7 @@ async function iniciar() {
   $("siguiente").addEventListener("click", () => irA(estado.dias[estado.dias.indexOf(estado.dia) - 1]));
   $("chips").addEventListener("click", (e) => {
     const b = e.target.closest("button");
-    if (b) { estado.seccion = b.dataset.s; render(); }
+    if (b) { estado.seccion = b.dataset.s; render(); alInicio(); }
   });
   let t;
   $("busqueda").addEventListener("input", (e) => {
@@ -145,6 +158,9 @@ async function iniciar() {
     t = setTimeout(() => { estado.q = e.target.value.trim(); render(); }, 150);
   });
   $("todos-dias").addEventListener("change", (e) => { estado.todos = e.target.checked; render(); });
+  $("busqueda").addEventListener("keydown", (e) => { if (e.key === "Enter") e.target.blur(); }); // cierra el teclado
+  $("arriba").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+  addEventListener("scroll", () => { $("arriba").hidden = scrollY < 800; }, { passive: true });
   document.addEventListener("keydown", (e) => {
     if (e.key === "/" && document.activeElement !== $("busqueda")) { e.preventDefault(); $("busqueda").focus(); }
   });
