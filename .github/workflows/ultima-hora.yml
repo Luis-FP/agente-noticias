@@ -2,8 +2,8 @@ name: Última hora
 
 on:
   schedule:
-    # Cada 3 horas de 8:00 a 20:00 en Bogotá (13, 16, 19, 22 y 01 UTC). Ajusta a tu zona.
-    - cron: "0 1,13,16,19,22 * * *"
+    # Cada 3 horas de 8:00 a 20:00 en Bogotá (UTC-5), en minuto poco usado. Ajusta a tu zona.
+    - cron: "37 1,13,16,19,22 * * *"
   workflow_dispatch:
 
 permissions:

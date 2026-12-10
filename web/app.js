@@ -8,7 +8,16 @@ const SECCIONES = [
 
 const $ = (id) => document.getElementById(id);
 const cache = new Map();
-const estado = { dias: [], dia: null, seccion: "todas", q: "", todos: false };
+const estado = { dias: [], dia: null, seccion: "todas", q: "", todos: false,
+  ocultarLeidas: localStorage.getItem("ocultarLeidas") === "1" };
+
+// Noticias leídas: se guardan solo en este dispositivo (localStorage)
+const leidas = new Set(JSON.parse(localStorage.getItem("leidas") || "[]"));
+const clave = (n) => `${n._dia}|${n.titulo}`;
+function marcarLeida(k, si) {
+  si ? leidas.add(k) : leidas.delete(k);
+  localStorage.setItem("leidas", JSON.stringify([...leidas].slice(-3000)));
+}
 
 const sinAcentos = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 const escapar = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -65,17 +74,38 @@ function resaltar(texto, ts) {
 
 function tarjeta(n, ts, mostrarDia) {
   const unicas = [...new Map(n.fuentes.map((f) => [f.nombre || f.enlace, f])).values()]; // un enlace por medio
-  const fuentes = unicas
-    .map((f) => `<a href="${escapar(f.enlace)}" target="_blank" rel="noopener">${escapar(f.nombre || "Fuente")}</a>`)
-    .join("");
+  const principal = unicas[0];
+  const k = escapar(clave(n));
+  const leida = leidas.has(clave(n));
+  const enlace = (f, texto) => `<a href="${escapar(f.enlace)}" target="_blank" rel="noopener" data-k="${k}">${texto}</a>`;
+  const fuentes = `<div class="meta fuentes"><span>${unicas.length > 1 ? "Fuentes:" : "Fuente:"}</span>${
+    unicas.map((f) => enlace(f, escapar(f.nombre || "Fuente"))).join("")}</div>`;
   const etiquetas = (n.etiquetas || []).map((e) => `<span class="etiqueta">${resaltar(e, ts)}</span>`).join("");
   const urgente = n.ultima_hora ? `<span class="urgente">Última hora · ${escapar(n.ultima_hora)}</span>` : "";
-  return `<article>
-    ${urgente}<h3>${resaltar(n.titulo, ts)}</h3>
+  const dia = mostrarDia ? `<span class="dia">${fechaCorta(n._dia)}</span>` : "";
+  return `<article class="${leida ? "leida" : ""}" data-k="${k}">
+    ${urgente}<h3>${enlace(principal, resaltar(n.titulo, ts))}</h3>
     <p>${resaltar(n.resumen, ts)}</p>
-    <div class="meta fuentes">${mostrarDia ? `<span class="dia">${fechaCorta(n._dia)}</span>` : ""}${fuentes}</div>
-    ${etiquetas ? `<div class="meta etiquetas">${etiquetas}</div>` : ""}
+    <div class="acciones">
+      ${enlace(principal, `Ver noticia <span aria-hidden="true">↗</span>`).replace("<a ", '<a class="ver" ')}
+      <button class="marcar" data-k="${k}" aria-pressed="${leida}">${leida ? "✓ Leída" : "Marcar como leída"}</button>
+    </div>
+    ${fuentes}
+    ${dia || etiquetas ? `<div class="meta etiquetas">${dia}${etiquetas}</div>` : ""}
   </article>`;
+}
+
+// Cambia el estado de una tarjeta sin redibujar toda la lista (no mueve la pantalla)
+function aplicarLeida(k, si) {
+  marcarLeida(k, si);
+  document.querySelectorAll("article[data-k]").forEach((a) => {
+    if (a.dataset.k !== k) return;
+    a.classList.toggle("leida", si);
+    const b = a.querySelector(".marcar");
+    b.setAttribute("aria-pressed", si);
+    b.textContent = si ? "✓ Leída" : "Marcar como leída";
+    if (si && estado.ocultarLeidas) setTimeout(() => render(), 600);
+  });
 }
 
 async function render() {
@@ -86,13 +116,14 @@ async function render() {
 
   const datos = (await Promise.all(dias.map(cargarDia))).filter(Boolean);
   const todas = datos.flatMap((d) => d.noticias.map((n) => ({ ...n, _dia: d.fecha })));
-  const filtradas = todas.filter((n) => coincide(n, ts));
+  const filtradas = todas.filter((n) => coincide(n, ts) && !(estado.ocultarLeidas && leidas.has(clave(n))));
 
   // Chips con conteo
   $("chips").innerHTML = SECCIONES.map((s) => {
     const n = s.id === "todas" ? filtradas.length : filtradas.filter((x) => x.categoria === s.id).length;
     return `<button role="tab" data-s="${s.id}" aria-selected="${s.id === estado.seccion}">${s.nombre}<span class="n">${n}</span></button>`;
-  }).join("");
+  }).join("") +
+    `<button class="interruptor" data-t="ocultar" aria-pressed="${estado.ocultarLeidas}">${estado.ocultarLeidas ? "Mostrar leídas" : "Ocultar leídas"}</button>`;
 
   const actual = datos.find((d) => d.fecha === estado.dia);
   $("panorama").textContent = !global && !ts.length && estado.seccion === "todas" && actual ? actual.panorama : "";
@@ -115,7 +146,8 @@ async function render() {
 
   $("lista").innerHTML = html;
   if (!datos.length) $("estado").textContent = "Aún no hay resúmenes publicados.";
-  else if (!html) $("estado").textContent = ts.length ? `Sin resultados para “${estado.q}”.` : "No hay noticias en esta sección.";
+  else if (!html) $("estado").textContent = ts.length ? `Sin resultados para “${estado.q}”.`
+    : estado.ocultarLeidas ? "Ya leíste todo lo de aquí. ✓" : "No hay noticias en esta sección.";
   else $("estado").textContent = global ? `${filtradas.length} resultados en ${datos.length} días` : "";
 
   const i = estado.dias.indexOf(estado.dia);
@@ -150,7 +182,14 @@ async function iniciar() {
   $("siguiente").addEventListener("click", () => irA(estado.dias[estado.dias.indexOf(estado.dia) - 1]));
   $("chips").addEventListener("click", (e) => {
     const b = e.target.closest("button");
-    if (b) { estado.seccion = b.dataset.s; render(); alInicio(); }
+    if (!b) return;
+    if (b.dataset.t === "ocultar") {
+      estado.ocultarLeidas = !estado.ocultarLeidas;
+      localStorage.setItem("ocultarLeidas", estado.ocultarLeidas ? "1" : "0");
+      render();
+      return;
+    }
+    estado.seccion = b.dataset.s; render(); alInicio();
   });
   let t;
   $("busqueda").addEventListener("input", (e) => {
@@ -159,6 +198,13 @@ async function iniciar() {
   });
   $("todos-dias").addEventListener("change", (e) => { estado.todos = e.target.checked; render(); });
   $("busqueda").addEventListener("keydown", (e) => { if (e.key === "Enter") e.target.blur(); }); // cierra el teclado
+  // Marcar como leída: con el botón, o automáticamente al abrir la noticia
+  $("lista").addEventListener("click", (e) => {
+    const b = e.target.closest(".marcar");
+    if (b) return aplicarLeida(b.dataset.k, b.getAttribute("aria-pressed") !== "true");
+    const a = e.target.closest("a[data-k]");
+    if (a) aplicarLeida(a.dataset.k, true);
+  });
   $("arriba").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
   addEventListener("scroll", () => { $("arriba").hidden = scrollY < 800; }, { passive: true });
   document.addEventListener("keydown", (e) => {

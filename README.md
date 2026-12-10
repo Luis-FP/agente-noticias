@@ -24,7 +24,7 @@ python -m http.server -d web 8000         # abre http://localhost:8000
 3. **Vercel**: New Project → importa el repo. No hace falta configurar nada: `vercel.json` ya indica que se sirve la carpeta `web/` sin build.
 4. **Primera corrida**: en GitHub → Actions → "Resumen diario de noticias" → Run workflow.
 
-Desde ahí corre solo todos los días a las 11:00 UTC (6:00 en Bogotá). Cada corrida hace commit de `web/data/` y Vercel redepliega.
+Desde ahí corre solo todos los días a las 6:17 en Bogotá (11:17 UTC), con respaldos a las 7:43 y 9:29 por si GitHub se salta el horario; solo el primero que corre hace el resumen. Cada corrida hace commit de `web/data/` y Vercel redepliega.
 
 > Si el repo es **privado** y usas el plan Hobby de Vercel, puede que Vercel no despliegue commits hechos por el bot. Solución: Vercel → Settings → Git → Deploy Hooks → crea uno y guárdalo como secreto `VERCEL_DEPLOY_HOOK`; el workflow lo llama al final.
 

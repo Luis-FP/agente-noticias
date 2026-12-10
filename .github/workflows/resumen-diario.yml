@@ -2,7 +2,11 @@ name: Resumen diario de noticias
 
 on:
   schedule:
-    - cron: "0 11 * * *"   # 11:00 UTC = 6:00 en Bogotá/Lima/Panamá. Ajusta a tu zona.
+    # GitHub puede atrasar o saltarse horarios en punto: usamos minutos poco usados y dos respaldos.
+    # Solo el primero que corre hace el resumen; los demás terminan sin gastar tokens.
+    - cron: "17 11 * * *"   # 6:17 en Bogotá/Lima/Panamá (UTC-5). Ajusta a tu zona.
+    - cron: "43 12 * * *"   # respaldo 7:43
+    - cron: "29 14 * * *"   # respaldo 9:29
   workflow_dispatch:        # botón "Run workflow" para correrlo a mano
 
 permissions:
@@ -33,6 +37,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ZONA_HORARIA: America/Bogota
+          FORZAR: ${{ github.event_name == 'workflow_dispatch' }}   # a mano siempre corre
         run: python resumir.py
 
       - name: Publicar (commit → Vercel despliega)

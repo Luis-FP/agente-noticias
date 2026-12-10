@@ -166,8 +166,18 @@ def marcar(archivo, hashes, tope=5000):
     f.write_text(json.dumps(list(dict.fromkeys(lista + list(hashes)))[-tope:]))
 
 
+def resumen_hecho_hoy():
+    """True si hoy ya se publicó el resumen de la mañana (la última hora sola no cuenta)."""
+    dia_f = DATOS / f"{datetime.now(ZONA).date().isoformat()}.json"
+    return dia_f.exists() and bool(json.loads(dia_f.read_text(encoding="utf-8")).get("panorama"))
+
+
 def main():
     AVISO.unlink(missing_ok=True)
+    # el workflow tiene varios horarios de respaldo: solo el primero que llegue hace el resumen
+    if resumen_hecho_hoy() and os.getenv("FORZAR", "").lower() != "true":
+        print("El resumen de hoy ya está publicado: no se repite (0 tokens).")
+        return
     titulares = cargar_titulares()
     if not titulares:
         print("Nada nuevo: no se llama al modelo (0 tokens).")
