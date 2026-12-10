@@ -60,8 +60,9 @@ function tarjeta(n, ts, mostrarDia) {
     .map((f) => `<a href="${escapar(f.enlace)}" target="_blank" rel="noopener">${escapar(f.nombre || "Fuente")}</a>`)
     .join(" · ");
   const etiquetas = (n.etiquetas || []).map((e) => `<span class="etiqueta">${resaltar(e, ts)}</span>`).join("");
+  const urgente = n.ultima_hora ? `<span class="urgente">Última hora · ${escapar(n.ultima_hora)}</span>` : "";
   return `<article>
-    <h3>${resaltar(n.titulo, ts)}</h3>
+    ${urgente}<h3>${resaltar(n.titulo, ts)}</h3>
     <p>${resaltar(n.resumen, ts)}</p>
     <div class="meta">${mostrarDia ? `<span class="dia">${fechaCorta(n._dia)}</span>` : ""}${fuentes}${etiquetas}</div>
   </article>`;
@@ -86,9 +87,18 @@ async function render() {
   const actual = datos.find((d) => d.fecha === estado.dia);
   $("panorama").textContent = !global && !ts.length && estado.seccion === "todas" && actual ? actual.panorama : "";
 
+  // En la vista general del día, la última hora va arriba en su propio bloque (la más reciente primero)
+  const bloqueUrgente = estado.seccion === "todas" && !global;
+  const urgentes = bloqueUrgente
+    ? filtradas.filter((n) => n.ultima_hora).sort((a, b) => b.ultima_hora.localeCompare(a.ultima_hora))
+    : [];
   const visibles = SECCIONES.slice(1).filter((s) => estado.seccion === "todas" || estado.seccion === s.id);
-  const html = visibles.map((s) => {
-    const items = filtradas.filter((n) => n.categoria === s.id);
+  const html = (urgentes.length
+    ? `<section class="bloque-urgente"><h2>Última hora</h2>${urgentes.map((n) => tarjeta(n, ts, false)).join("")}</section>`
+    : "") + visibles.map((s) => {
+    const items = filtradas
+      .filter((n) => n.categoria === s.id && !(bloqueUrgente && n.ultima_hora))
+      .sort((a, b) => (b.ultima_hora ? 1 : 0) - (a.ultima_hora ? 1 : 0));
     if (!items.length) return "";
     return `<section style="--c: var(--${s.id})"><h2>${s.nombre}</h2>${items.map((n) => tarjeta(n, ts, global)).join("")}</section>`;
   }).join("");

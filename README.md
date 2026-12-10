@@ -28,6 +28,10 @@ Desde ahí corre solo todos los días a las 11:00 UTC (6:00 en Bogotá). Cada co
 
 > Si el repo es **privado** y usas el plan Hobby de Vercel, puede que Vercel no despliegue commits hechos por el bot. Solución: Vercel → Settings → Git → Deploy Hooks → crea uno y guárdalo como secreto `VERCEL_DEPLOY_HOOK`; el workflow lo llama al final.
 
+## Última hora
+
+`ultima-hora.yml` corre cada 3 horas (8:00–20:00 en Bogotá). Revisa solo los titulares nuevos y publica como máximo 3 si son realmente urgentes; lo normal es que no publique nada. En la web aparecen arriba, en el bloque "Última hora". `estado/evaluados.json` evita revisar dos veces lo mismo.
+
 ## Ajustes
 
 | Qué | Dónde |
@@ -36,7 +40,7 @@ Desde ahí corre solo todos los días a las 11:00 UTC (6:00 en Bogotá). Cada co
 | Qué te interesa y qué no | `intereses.md` |
 | Palabras excluidas sin gastar tokens | `EXCLUIR` en `recolectar.py` |
 | Noticias por sección | `CUPOS` en `resumir.py` |
-| Hora | `cron` en `.github/workflows/resumen-diario.yml` (en UTC) |
+| Hora | `cron` en `.github/workflows/resumen-diario.yml` y `ultima-hora.yml` (en UTC) |
 | Zona horaria de la fecha | `ZONA_HORARIA` en el workflow |
 
 `estado/vistos.json` guarda los titulares ya procesados para no repetirlos al día siguiente.

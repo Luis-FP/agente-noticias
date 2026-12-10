@@ -42,6 +42,7 @@ jobs:
           git add web/data estado
           git diff --cached --quiet && { echo "Sin cambios"; exit 0; }
           git commit -m "Resumen $(TZ=America/Bogota date +%F)"
+          git pull --rebase
           git push
 
       - name: Avisar a Vercel (opcional, si configuraste un Deploy Hook)

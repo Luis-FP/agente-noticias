@@ -1,0 +1,49 @@
+name: Última hora
+
+on:
+  schedule:
+    # Cada 3 horas de 8:00 a 20:00 en Bogotá (13, 16, 19, 22 y 01 UTC). Ajusta a tu zona.
+    - cron: "0 1,13,16,19,22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: resumen-diario      # mismo grupo que el resumen diario: nunca corren a la vez
+  cancel-in-progress: false
+
+jobs:
+  ultima-hora:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Recolectar titulares nuevos (0 tokens)
+        env:
+          MODO: ultima_hora
+        run: python recolectar.py
+
+      - name: Elegir solo lo urgente con Gemini (1 llamada)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ZONA_HORARIA: America/Bogota
+        run: python ultima_hora.py
+
+      - name: Publicar (commit → Vercel despliega)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add web/data estado
+          git diff --cached --quiet && { echo "Sin cambios"; exit 0; }
+          git commit -m "Última hora $(TZ=America/Bogota date '+%F %H:%M')"
+          git pull --rebase
+          git push

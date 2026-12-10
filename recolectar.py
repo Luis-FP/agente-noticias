@@ -3,7 +3,9 @@ import feedparser, json, hashlib, pathlib, re, html, os
 from datetime import datetime, timedelta, timezone
 
 BASE = pathlib.Path(__file__).parent
-HORAS = int(os.getenv("HORAS", 26))          # ventana de noticias recientes (26 h da margen al cron)
+# MODO=ultima_hora: solo lo de las últimas horas y que no se haya revisado en otra corrida de última hora
+ULTIMA_HORA = os.getenv("MODO") == "ultima_hora"
+HORAS = int(os.getenv("HORAS", 6 if ULTIMA_HORA else 26))   # ventana de noticias recientes
 MAX_POR_FEED = 15                            # evita que un feed grande tape a los demás
 MAX_POR_CATEGORIA = {"mundo": 30, "latam": 50, "tecnologia": 30, "bolsa": 30}  # titulares que verá el modelo
 LARGO_EXTRACTO = 200
@@ -43,6 +45,9 @@ def limpiar(texto):
 def main():
     vistos_f = BASE / "estado" / "vistos.json"
     vistos = set(json.loads(vistos_f.read_text())) if vistos_f.exists() else set()
+    evaluados_f = BASE / "estado" / "evaluados.json"
+    if ULTIMA_HORA and evaluados_f.exists():
+        vistos |= set(json.loads(evaluados_f.read_text()))
     corte = datetime.now(timezone.utc) - timedelta(hours=HORAS)
     por_cat = {c: [] for c in CATEGORIAS}
     nuevos_hash = set()
