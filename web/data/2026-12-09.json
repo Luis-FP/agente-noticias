@@ -1,8 +1,33 @@
 {
  "fecha": "2026-12-09",
- "generado": "2026-12-09T18:58-05:00",
+ "generado": "2026-12-09T19:29-05:00",
  "panorama": "Los mercados bursátiles sufrieron volatilidad y la Reserva Federal elevó las tasas de interés pese a la presión de la administración Trump, mientras que en el plano geopolítico se intensificaron los ataques cruzados entre Rusia y Ucrania, y Broadcom destacó en la bolsa con previsiones optimistas impulsadas por los chips de inteligencia artificial.",
  "noticias": [
+  {
+   "categoria": "bolsa",
+   "titulo": "Wall Street cae tras la subida de tasas de la Reserva Federal",
+   "resumen": "Los mercados de valores de Estados Unidos reaccionaron con caídas después de que la Reserva Federal decidiera subir las tasas de interés y señalara futuras alzas adicionales. Los inversores asimilan el nuevo panorama monetario y las previsiones de la política económica.",
+   "etiquetas": [
+    "Reserva Federal",
+    "Wall Street",
+    "tasas de interés"
+   ],
+   "fuentes": [
+    {
+     "nombre": "BusinessToday Malaysia",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSEM5M3hadml0SEdtRVZKUGlJTnZ5QVF2Rkp6bE9udm5fUFh5YlJVbFFBT043Sko5RFNoU0hkLXhqbGc5eDZMVUZvWlNJUTlmUTRLWlozM2k2bDU1ZHNiZkVCWUx6TmpsdlY4a3BxOFFFbml4UGxyRE9jcEVSRloyOTBRbXUzRUJtWjdHOXBXbUdiU2d0OERvXzV1bG5LTmNtSEV5OWRXUUNkU2F0WEl4N1lMdlRybGV3?oc=5"
+    },
+    {
+     "nombre": "XTB.com",
+     "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcXNVSXpoUnp0cjd5RE5WNUZKc0FDT1VneU52OVBmM09BOWZINmRaTEhVSWRsVmVtanJQd19GNUhfNk1vdGR5dS15VkdYUVhick1aS0tUSmlIcDJReDM5cThMcld2TVB1U0RzUDZhMmNMYUZRR0xpcnpEel9PWjdKOGhqdlNmQTk4dmR5RWxGUGY2dmZYMEd0djVkbXJoaVZzVXplSnV0em84ZTEtRE9zcTNOYVFlam1CRGE5LVZsc183Yy1nVGV2azBGZm1nVUx0MkRURDhnMU1WYVBVOFRLTjU3TVFvTjVudUF1SzkyaW8xZ3l0?oc=5"
+    },
+    {
+     "nombre": "marketscreener.com",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbU5YMG9nUllOTUR3OUlZRVpQUDJLSWszOXlXMm5fejlCQ1N4X0M3VUtJTnlXTDlReUwyZmhvLTBnTlpDd0hmOF9VdnVncTgyc3lQS0lYMW1rMjBNY3NmcWt2UU1yT2dra3hJU285ZHhPRVllOGlfTExHSVpSbjhkb3h5a1Y3UFJtUTdYVHM5OHp4MDc5bkRpUXJ4cDE0Wko1d3RYdFlKVUt1Q2J0WXFkSnh6Y29fdnls?oc=5"
+    }
+   ],
+   "ultima_hora": "19:29"
+  },
   {
    "categoria": "mundo",
    "titulo": "Intensos bombardeos entre Rusia y Ucrania dejan muertos",
@@ -426,7 +451,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 7872,
-  "salida": 3090
+  "entrada": 4818,
+  "salida": 168
  }
 }
