@@ -1,8 +1,50 @@
 {
  "fecha": "2026-12-11",
- "generado": "2026-12-11T02:14-05:00",
+ "generado": "2026-12-11T03:12-05:00",
  "panorama": "Los mercados bursátiles globales sufrieron una fuerte caída arrastrados por Wall Street debido al temor a que la Reserva Federal mantenga altas las tasas y a la persistente inflación. En el ámbito geopolítico, Gadi Eisenkot asumió como nuevo primer ministro de Israel tras desbancar a Benjamin Netanyahu en el Parlamento. Mientras tanto, en América Latina destacan las alertas por sismos recurrentes en Venezuela y Panamá, así como la aprobación de un ajuste fiscal en Brasil.",
  "noticias": [
+  {
+   "categoria": "bolsa",
+   "titulo": "Wall Street cae con fuerza arrastrado por temores sobre financiación de IA y tipos",
+   "resumen": "Los mercados bursátiles estadounidenses sufrieron una fuerte caída del tres por ciento impulsados por el temor a problemas de financiación en inteligencia artificial y posibles alzas de tipos de la Reserva Federal. Elon Musk advirtió que la crisis de deuda en el sector de la inteligencia artificial ya está aquí.",
+   "etiquetas": [
+    "Wall Street",
+    "Inteligencia Artificial",
+    "Reserva Federal"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Bloomberg.com",
+     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0FkNHhVQXlTWEZIQmUzNWttSk9oOHk5MDNTZkF3MEhOd0Y0WERESmplR1k1cE5kWUViQ3B6Q1J1eGptaHVHeWlGWkFHbm5Fa2Z0aXNxNjhwYjVXeDVDemVudWllY3dzRG00YTc4RzYyUVUxTTJGMm82ZlJ3R1Bpa1JzQnBOOFhXZ2NkbDdRSlo2Vkg4ZVNQYWozS3RTOEdMZlRZWVNPeXhvNTVsZDRxYw?oc=5"
+    },
+    {
+     "nombre": "Dawan Africa",
+     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYWJRZ2lZdXR2THNiWjh1Y0dpLWtGNUlFcFZjbzBxcmQ5ZlVHN0Zxci1Vc0txd2ZSbnJ1UHhTWlpXdWRQcVBJa0JsR1FHNU5GcDFEUUd4WnRaRm5jSV8yWkJYTkN1dG1IUkhSR1BxQ1ptYlU4Ri1vdFYtWXJWRGF1N1B6UlY3RVUtc1VxclVpVFRURTRtOUZ4UHhBNDg?oc=5"
+    },
+    {
+     "nombre": "조선일보",
+     "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQmtQWmNOMVJlQXZFVWVWamljTnQyMVRJWWx1R05YakdJYkFiRHlJWDV3cFMyVWV3Z3RpRm16UFV4a2FycE1DS0FsOW53T0syYlNrbkZNU2RydHBoZXdZOEJSaV9ud1VULU9CaG9FTXJaTXpaam11d0s4NGFyYWJ6c1Z6RWszc1NGcHBPdTd3?oc=5"
+    }
+   ],
+   "ultima_hora": "03:12"
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Disputa entre los hermanos Ortega Murillo frena las aduanas en Nicaragua",
+   "resumen": "Un enfrentamiento comercial entre Laureano y su hermano 'Payo' por beneficios para empresas familiares paralizó el ingreso de mercaderías en las aduanas de Nicaragua. La disputa generó graves perjuicios a los importadores durante la temporada navideña.",
+   "etiquetas": [
+    "Nicaragua",
+    "Ortega Murillo",
+    "aduanas"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/nicaragua/2026/12/11/pelea-entre-hermanos-ortega-murillo-freno-las-aduanas-de-nicaragua-importadores-perjudicados-y-un-padre-que-no-aparece/"
+    }
+   ],
+   "ultima_hora": "03:12"
+  },
   {
    "categoria": "mundo",
    "titulo": "Gadi Eisenkot asume como primer ministro de Israel y desplaza a Netanyahu",
@@ -270,7 +312,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 9283,
-  "salida": 1968
+  "entrada": 3678,
+  "salida": 323
  }
 }
