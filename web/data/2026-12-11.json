@@ -1,0 +1,276 @@
+{
+ "fecha": "2026-12-11",
+ "generado": "2026-12-11T02:14-05:00",
+ "panorama": "Los mercados bursátiles globales sufrieron una fuerte caída arrastrados por Wall Street debido al temor a que la Reserva Federal mantenga altas las tasas y a la persistente inflación. En el ámbito geopolítico, Gadi Eisenkot asumió como nuevo primer ministro de Israel tras desbancar a Benjamin Netanyahu en el Parlamento. Mientras tanto, en América Latina destacan las alertas por sismos recurrentes en Venezuela y Panamá, así como la aprobación de un ajuste fiscal en Brasil.",
+ "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "Gadi Eisenkot asume como primer ministro de Israel y desplaza a Netanyahu",
+   "resumen": "El exjefe militar Gadi Eisenkot ganó la votación en el Parlamento israelí y asumió como nuevo primer ministro, poniendo fin al extenso mandato de Benjamin Netanyahu. Su llegada abre una etapa de incertidumbre política y regional debido al desafío de gobernar en minoría.",
+   "etiquetas": [
+    "Israel",
+    "Gadi Eisenkot",
+    "Benjamin Netanyahu"
+   ],
+   "fuentes": [
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/cr8682vpv2w8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-10/eisenkot-logra-la-investidura-como-primer-ministro-de-israel-y-desbanca-a-netanyahu.html"
+    },
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/c5rmg0ewwl11o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Corea del Norte califica de enemiga la desnuclearización y lanza amenazas",
+   "resumen": "Pyongyang reafirmó que su programa nuclear es irreversible y advirtió que Washington y Seúl pagarán un alto precio si intentan socavarlo. Las declaraciones intensifican las tensiones en la península tras nuevas pruebas misilísticas.",
+   "etiquetas": [
+    "Corea del Norte",
+    "EE.UU.",
+    "Corea del Sur"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/corea-del-norte-considera-enemiga-la-desnuclearización/a-80196144?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Putin presume de superioridad nuclear frente a los países de la OTAN",
+   "resumen": "El presidente ruso aseguró que el arsenal nuclear de su país supera al de toda la alianza atlántica junta. La retórica busca desviar la atención sobre la invasión a Ucrania y presionar a los gobiernos europeos.",
+   "etiquetas": [
+    "Rusia",
+    "OTAN",
+    "Vladimir Putin"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-10/putin-ordena-el-refuerzo-militar-de-kaliningrado-para-que-nadie-se-plantee-su-anexion.html"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Rusia ataca Kiev y Dnipró con una ofensiva de misiles balísticos",
+   "resumen": "Las fuerzas rusas lanzaron múltiples misiles contra infraestructura clave en la capital ucraniana, afectando puentes y servicios de transporte. Los ataques continúan golpeando zonas urbanas y agravan la crisis humanitaria en el país.",
+   "etiquetas": [
+    "Rusia",
+    "Ucrania",
+    "Kiev"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/zelenski-dice-que-rusia-atacó-kiev-y-dnipró-con-16-misiles-balísticos/a-80195660?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Un sismo de magnitud 4,9 sacude Venezuela y genera pánico en Caracas",
+   "resumen": "Un temblor de tierra sacudió la capital venezolana y otras regiones cercanas, provocando la evacuación de edificios y escenas de pánico. El movimiento telúrico revivió el miedo entre la población tras anteriores eventos sísmicos en el país.",
+   "etiquetas": [
+    "Venezuela",
+    "Caracas",
+    "Sismos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW.com",
+     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVXlsQjl4N3U1eEhORjJzR3YwbnF1UTZpVy1iRUxQZ1FSa2M0ZXd1WV8xN1J1XzB4aVBQRksteENCVXo5b1Zua0w3emFBcjhoVGd1bEU1NWZ6MDJHdk9vQll5dFVOem96SDhfRUtNUzNjRkNvR2loSzE5ZnFZenJVcUlldmkwSWlyekVZOVl4OXcwZUJtQ0s1azRxR0RJU0doelHSAaIBQVVfeXFMTkJJTUIxTng5bHV4WldVLWlOOXhKcnZ3dHR5MGxTRkJjblhZZUZIMWRQOC1zN1FBR25hNDl5SEJCblQ2UV92SnV1SjBhOGZEWFAwc2NMZWtPRGhQenFlTHYzOXozTmR0dTg2UGJCRmVuM0I2TGJ4M2JQR1J2SHNyQ011Yi1WcGR1YXo5N18yeU1HM3VYWGtpckJMM2stbVNUVGxB?oc=5"
+    },
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/america/2026-12-11/un-nuevo-temblor-en-venezuela-despierta-el-miedo-de-los-terremotos-de-junio.html"
+    },
+    {
+     "nombre": "Clarin.com",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa0ptcWJFcDdpWHlmYTVoRVJ0aUZEby16czdNdnRjZjZxZmVjU0E0REF2VEJ3OFVUSUNHcUZ2bV9mYzE1UjdadTFlVVFTNzlsa3BEWnBXaU9QSDhPNXVhajRONE9XbFQ1cWRlNHRGdEdvVHB2TU92Y3ljUmZISDJhdEZpN1NrTEF0b19lY0FaUEttMzEyZ0QzaHFfSXY0NDNiUFVReUEtYXU1NU02Z25WdWFnTTJEQ1AtWkFRZkJUVVBLaFJEamhz?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Senado de Brasil aprueba paquete de ajuste fiscal impulsado por Lula",
+   "resumen": "La cámara alta brasileña dio luz verde a la iniciativa económica que contempla nuevos gravámenes y una mayor carga tributaria para el sector bancario. La medida forma parte de la estrategia del gobierno para ordenar las cuentas públicas.",
+   "etiquetas": [
+    "Brasil",
+    "Lula da Silva",
+    "Economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/america/america-latina/2026/12/11/el-senado-de-brasil-aprobo-un-paquete-de-ajuste-fiscal-de-lula-da-silva-gravamenes-y-mayor-carga-tributaria-para-bancos/"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Canal de Panamá anuncia empresas precalificadas para terminales portuarias",
+   "resumen": "La vía interoceánica dio a conocer los consorcios habilitados para los proyectos portuarios en Corozal y Telfers. Asimismo, fijó fechas clave para avanzar en el desarrollo de su infraestructura hídrica y energética.",
+   "etiquetas": [
+    "Panamá",
+    "Canal de Panamá",
+    "Economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/canal-panama-anuncia-empresas-precalificadas-corozal-y-telfers_1_2274972.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Ciclón deja doce muertos y daños severos en diversas zonas de Paraguay",
+   "resumen": "Un potente temporal con vientos superiores a los 100 kilómetros por hora destruyó viviendas y bloqueó rutas en territorio paraguayo. Varias ciudades permanecen incomunicadas y sin servicios básicos tras el paso del fenómeno climático.",
+   "etiquetas": [
+    "Paraguay",
+    "Clima",
+    "Emergencia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/america/2026-12-10/un-ciclon-asociado-a-el-nino-deja-12-muertos-en-paraguay-es-un-ano-tragico-para-el-pais.html"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Gobierno de EE.UU. y laboratorios de IA debaten el futuro de los modelos abiertos",
+   "resumen": "Crece la polémica en el sector tecnológico ante los indicios de que las autoridades estadounidenses y desarrolladores punteros buscan limitar los modelos de inteligencia artificial de peso abierto. La medida genera preocupación entre investigadores por el control tecnológico.",
+   "etiquetas": [
+    "Inteligencia Artificial",
+    "EE.UU.",
+    "Tecnología"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "enlace": "https://twitter.com/franzbruckhoff/status/2130839147124519241"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Detectan vulnerabilidad crítica en Windows bajo explotación masiva",
+   "resumen": "Miles de organizaciones han sido blanco de ataques informáticos a través de exploits que aprovechan fallos en sistemas operativos Windows. Los expertos advierten que muchas empresas afectadas desconocen la brecha de seguridad.",
+   "etiquetas": [
+    "Ciberseguridad",
+    "Microsoft",
+    "Windows"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Ars Technica",
+     "enlace": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Europa busca regular el uso de algoritmos en los departamentos de recursos humanos",
+   "resumen": "Ante las malas experiencias en la gestión automatizada de personal, la Unión Europea impulsa normativas para impedir que los sistemas de IA firmen despidos. La medida busca proteger los derechos laborales frente a decisiones automatizadas.",
+   "etiquetas": [
+    "Europa",
+    "Inteligencia Artificial",
+    "Regulación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/robotica-e-ia/algoritmos-han-llegado-a-departamentos-personal-europa-quiere-evitar-que-tambien-firmen-despidos"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Runlayer recauda 90 millones de dólares en su última ronda de financiación",
+   "resumen": "La startup tecnológica cerró una ronda de capital respaldada por inversores destacados en tiempo récord, acumulando más de 130 millones en fondos. Este impulso financiero acelera el desarrollo de su infraestructura en el sector.",
+   "etiquetas": [
+    "Startups",
+    "Financiación",
+    "Tecnología"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Wall Street sufre una fuerte caída arrastrado por temores de inflación y tasas",
+   "resumen": "Los principales índices bursátiles de Estados Unidos registraron pérdidas generalizadas superior al 2% en una de las peores jornadas recientes del mercado. Los inversores reaccionaron con cautela ante la persistencia inflacionaria y la postura monetaria de la Reserva Federal.",
+   "etiquetas": [
+    "Wall Street",
+    "Bolsa",
+    "Reserva Federal"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Scripps News",
+     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdnozZXZXeEU5SnRRR3VIMkhSLW5xeHNXYjkzX0ZaVlFqMnRyVmVoNElOU2NYUjNrLXlSTnhfYmx1aHIwMkRjQUpVaTh1OTVxUWN6QllTVWNIcXZ4bVprME9aQnBZZVFoelBaQzgtUDNmQTItNElYTWlZd1RZbXBEUHQwNS03eFJ5VE94Y0ZKX3czbENXelVKN2VCQUVJc3FQeklDOFgzMEJaQkNkeWpwUkhqUGo2ZTlLLTZKSmFR?oc=5"
+    },
+    {
+     "nombre": "Kotak Neo",
+     "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWnBpb3Y3MVpfMzRaMlU0NDJFZ1Y0akYxR1hEMjNlQ2pLbzk3WWFKTFJWU3lHX29CUWVkTU9hS1E1eVJaNDZqYkV4YW5aNFpsaUdKYkhlQXUtRG1nSmVOQW5nQVV4eXV4STRQVlZ3QVo1VWE0ZXNFU2V1X0Y2Q1Bfam54VGlKLXowYkdNQnlMNXBSbGdKbEp2cUhkYlpKU0JPcnlHcTA2UVR2YjBVYTY1bGQ3WEUzZDFXeEpsVkRvLUl5elk4b3RFZXBSNmhTRF9iMlVFZ1NpVjdRUHd6TEFYLW9CdUJwQmJPQlU0RnRqanFTUi00LWd4VGJuR09FRWlS?oc=5"
+    },
+    {
+     "nombre": "Reuters",
+     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Acciones de GameStop caen tras proponer duplicar su número de acciones",
+   "resumen": "Los títulos de la cadena minorista se desplomaron tras anunciar planes para ampliar masivamente su oferta de acciones en el mercado. La compañía indicó que los fondos podrían destinarse a financiar posibles adquisiciones corporativas.",
+   "etiquetas": [
+    "GameStop",
+    "Bolsa",
+    "Acciones"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Precios del petróleo retroceden ante perspectivas de distensión en Oriente Medio",
+   "resumen": "Los futuros del crudo experimentaron descensos debido a cambios políticos en Estados Unidos e Israel que generan expectativas de desescalada en el conflicto con Irán. Los mercados evaluaron el impacto de estos movimientos en la estabilidad energética global.",
+   "etiquetas": [
+    "Petróleo",
+    "Mercados",
+    "Oriente Medio"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
+    }
+   ]
+  }
+ ],
+ "uso": {
+  "modelo": "gemini-3.5-flash-lite",
+  "entrada": 9283,
+  "salida": 1968
+ }
+}
