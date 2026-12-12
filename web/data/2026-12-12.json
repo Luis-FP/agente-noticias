@@ -1,8 +1,59 @@
 {
  "fecha": "2026-12-12",
- "generado": "2026-12-12T01:09-05:00",
+ "generado": "2026-12-12T01:45-05:00",
  "panorama": "Los mercados financieros globales repuntaron levemente gracias a una pausa en la venta masiva de tecnológicas y la caída en los precios del petróleo, mientras el Congreso de EE.UU. aprobó fondos provisionales para evitar un cierre gubernamental. En América Latina, destacan los acuerdos energéticos de Venezuela con Colombia y el alivio financiero ante organismos multilaterales, en paralelo con tensiones políticas y de seguridad en la región. En el ámbito tecnológico y bursátil, la atención se centra en la regulación de IA, los riesgos de ciberseguridad y las apuestas estratégicas de grandes corporaciones como Netflix en derechos deportivos.",
  "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "Explosiones en complejo industrial en Serbia",
+   "resumen": "Potentes explosiones sacudieron un complejo industrial en Serbia. Las autoridades ordenaron evacuaciones tras las detonaciones cerca de una fábrica de explosivos en Baric.",
+   "etiquetas": [
+    "Serbia",
+    "explosión",
+    "evacuación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/potentes-explosiones-sacuden-un-complejo-industrial-en-serbia/a-80206816?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ],
+   "ultima_hora": "01:45"
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Honduras activa Alerta Verde por lluvias",
+   "resumen": "Copeco activó Alerta Verde en Colón y seis municipios de Honduras debido a las lluvias y el riesgo de inundaciones. La medida preventiva estará vigente durante 48 horas ante posibles crecidas de ríos.",
+   "etiquetas": [
+    "Honduras",
+    "alerta",
+    "clima"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/honduras/2026/12/12/copeco-activa-alerta-verde-en-colon-y-seis-municipios-de-honduras-por-lluvias-y-riesgo-de-inundaciones/"
+    }
+   ],
+   "ultima_hora": "01:45"
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Acciones tecnológicas impulsan Wall Street",
+   "resumen": "Los valores tecnológicos impulsaron las ganancias en Wall Street en una jornada donde los precios del petróleo cayeron. Los mercados operaron con movimientos positivos en medio de la sesión.",
+   "etiquetas": [
+    "Wall Street",
+    "acciones",
+    "mercados"
+   ],
+   "fuentes": [
+    {
+     "nombre": "NDTV Profit",
+     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcDFtM1NYcWdDZmhabWc4VnJLQlY2ZzAyTFV4ejRrdDVFVXR4MThFRUR1a0V1RkxWR21vSmxtSXh3NzM0T2NEdUN3a0Uwenh6TXozdllqLUdudnJjYWxzdy1TTlU4cWFOMzJMUlBiNWVhdGNPazlOQ0dmVXEyQmRtZ19mX2RjeDFMdGtiV0FVM3JWb2hmNkN5dEM1eUUyTWtHOTgyM2hGYjlHMVnSAbMBQVVfeXFMTld0V3p3dlJnbmgtT3JsTFBqWFpjcTBSeFBMTE9xVHdXd29JVlZLZWloVzY2b1d3LWlIcENUZF9fYzdGc1BTQ3VDS3VVUXBkV1pSdm9DYlNkYW9ZbklsbkhwTGZRNzZNdnFJRU5FOHFoc1RrSmU3a3lyQ09MR2ZkeGNCbjl6eDhDTnpnbm1FNWZLQ0FFOU5oVS1zUWw2Vm85S3ktaC1GMzdNLXQ2Y2owWVJ6c3M?oc=5"
+    }
+   ],
+   "ultima_hora": "01:45"
+  },
   {
    "categoria": "mundo",
    "titulo": "El primer ministro francés Sébastien Lecornu supera dos mociones de censura",
@@ -314,7 +365,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 9443,
-  "salida": 2451
+  "entrada": 2844,
+  "salida": 346
  }
 }
