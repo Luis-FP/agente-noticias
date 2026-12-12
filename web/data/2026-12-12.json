@@ -1,0 +1,320 @@
+{
+ "fecha": "2026-12-12",
+ "generado": "2026-12-12T01:09-05:00",
+ "panorama": "Los mercados financieros globales repuntaron levemente gracias a una pausa en la venta masiva de tecnológicas y la caída en los precios del petróleo, mientras el Congreso de EE.UU. aprobó fondos provisionales para evitar un cierre gubernamental. En América Latina, destacan los acuerdos energéticos de Venezuela con Colombia y el alivio financiero ante organismos multilaterales, en paralelo con tensiones políticas y de seguridad en la región. En el ámbito tecnológico y bursátil, la atención se centra en la regulación de IA, los riesgos de ciberseguridad y las apuestas estratégicas de grandes corporaciones como Netflix en derechos deportivos.",
+ "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "El primer ministro francés Sébastien Lecornu supera dos mociones de censura",
+   "resumen": "El jefe del Ejecutivo francés logró sortear sendas mociones de censura impulsadas por la izquierda gracias al apoyo de la ultraderecha de Marine Le Pen. Esta estabilidad temporal le permite avanzar en la aprobación de los presupuestos nacionales.",
+   "etiquetas": [
+    "Francia",
+    "Sébastien Lecornu",
+    "Política"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261212-lecornu-sobrevive-a-dos-mociones-de-censura-gracias-a-la-ultraderecha-francesa"
+    },
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-11/lecornu-supera-dos-mociones-de-censura-gracias-al-apoyo-de-marine-le-pen.html"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Eisenkot propone reducir la violencia de colonos en Cisjordania",
+   "resumen": "El nuevo primer ministro israelí plantea que Israel mantenga el control de seguridad sobre Cisjordania mientras la Autoridad Palestina administra a la población. El plan busca contener las tensiones territoriales sin alterar el control estratégico militar.",
+   "etiquetas": [
+    "Israel",
+    "Cisjordania",
+    "Gadi Eisenkot"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261212-eisenkot-nuevo-premier-israel%C3%AD-propone-reducir-la-violencia-de-colonos-en-cisjordania"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Estonia refuerza su frontera ante la creciente amenaza rusa",
+   "resumen": "La república báltica fortifica sus límites territoriales y despliega estrategias contra tácticas híbridas y de sabotaje. Las autoridades buscan prevenir un conflicto mayor impulsado por Moscú para fracturar la OTAN.",
+   "etiquetas": [
+    "Estonia",
+    "Rusia",
+    "OTAN"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-12/estonia-convive-con-la-creciente-amenaza-rusa-en-dos-frentes-la-escalada-militar-y-la-estrategia-hibrida-de-sabotajes-y-espionajes.html"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Congreso de EE.UU. aprueba fondos para evitar el cierre del Gobierno",
+   "resumen": "El Senado avaló una financiación provisional para garantizar la operatividad de la administración federal. Los recursos estarán asegurados hasta mediados de marzo, disipando el riesgo de parálisis presupuestaria.",
+   "etiquetas": [
+    "EE.UU.",
+    "Congreso",
+    "Economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/congreso-eeuu-aprueba-fondos-para-evitar-cierre-de-gobierno-en-navidad/a-80206523?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Trump anuncia tregua entre Rusia y Ucrania por festividades",
+   "resumen": "Moscú y Kiev confirmaron un alto el fuego temporal promovido por el mandatario estadounidense para los períodos navideños y de enero. La medida busca frenar momentáneamente los bombardeos en una guerra prolongada.",
+   "etiquetas": [
+    "Rusia",
+    "Ucrania",
+    "Donald Trump"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Colombia acuerda importar gas de Venezuela para evitar déficit",
+   "resumen": "El gobierno colombiano concretó una alianza estratégica con la estatal PDVSA para asegurar el suministro de gas natural. Con esta medida se busca contrarrestar una potencial escasez energética en el mercado interno de cara a 2027.",
+   "etiquetas": [
+    "Colombia",
+    "Venezuela",
+    "PDVSA"
+   ],
+   "fuentes": [
+    {
+     "nombre": "NTN24",
+     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT2k2U2Z0X0lVcHRpZjExZmV3NDNjeDQ5aGxTWk5CcFpzek9yWGJkTGtYbzRycjhraGgxdGRCb25JUXMxMmFQNGtEb0hITTlrenIwSmxQc1NOc05uTkJPSTRRVHRoLXBfY0NLaDU1dWY1YVgyVW5NTG9adUFEUFIwWHJGMUhKallsY3pRUi1KY2dsVGtCcE4yUzFnREcyQ0ZWQzg4LVBZQlRCQWZjNnY0N2l4OHdFNUFfdDViOXVsaEZ4Ty1xUmZpVVY4MkR0MUFDd3dGcWRB0gHWAUFVX3lxTFA4dXIyUm5TVkRaSFJlVTBUdGdxUVRJdkJkdDYyemdsZ3BxUURTYXFOcHRYcVd0ckN3dUpHclg3ZXVLa0FxUXByVlBxa1hpR3JJMER3YTM0WWpIQTBWejA4TlNPOVA4S0JiX0JfU05HLThjeGtHRXRNRkpIU0xFQ0lFdW53ekxicmY4dGgxeWN1SW9VZF9YZjAwamlXSG9sb29iS0t2VXMxQmU1ZFlyWl9nY0VGeVdwTmQwUzFqWFpDblVrSlYxVnVVR3FJZTFYbVlERS1WWVE?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "EE.UU. facilita a Venezuela el pago de millonaria deuda al BID",
+   "resumen": "El Tesoro estadounidense intervino para abonar directamente casi 3.000 millones de dólares pendientes con el Banco Interamericano de Desarrollo. La maniobra financiera se ejecutó empleando fondos de estabilización cambiaria.",
+   "etiquetas": [
+    "Venezuela",
+    "BID",
+    "EE.UU."
+   ],
+   "fuentes": [
+    {
+     "nombre": "Efecto Cocuyo",
+     "enlace": "https://efectococuyo.com/economia/eeuu-facilita-a-venezuela-el-pago-de-casi-3-000-millones-de-dolares-de-deuda-con-el-bid-segun-bloomberg/"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Presidente de Panamá pide estrategia regional contra el crimen organizado",
+   "resumen": "Durante una reunión interministerial, el mandatario panameño alertó sobre la infiltración de redes delictivas en el sistema financiero y político. Las autoridades locales abogan por un frente común y una mayor cooperación internacional.",
+   "etiquetas": [
+    "Panamá",
+    "Seguridad",
+    "Crimen organizado"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Prensa Latina",
+     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcUdaLWZLMjNXRWUwOHNKb01xRlZFeDBUMlVVdzBRSk9nNkJhdlg1MDFraERkMDlPd2ZlVngxSExRMFgwdmpnTFpoMEJuLUxxSzc3cVc4RUxZVm5YNHpHeG85RmxNUHVDZjhReWJQVnBSSk9mZ1JpNUxHMjBLTFI0Qnlqb25HS2Q5X0tleXFYVXdoT0NNN2ZLWW1vQVNpcTVYenpseFZiOA?oc=5"
+    },
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/panama/2026/12/12/presidente-de-panama-pide-una-estrategia-regional-para-frenar-la-expansion-del-crimen-organizado/"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Condenan a 30 años de prisión a un abogado argentino en Venezuela",
+   "resumen": "La justicia venezolana dictó la pena máxima contra Germán Giuliani bajo cargos de tráfico de drogas en un proceso calificado de irregular. La cancillería argentina activó los mecanismos diplomáticos pertinentes para exigir su repatriación.",
+   "etiquetas": [
+    "Venezuela",
+    "Argentina",
+    "Justicia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/argentina/2026-12-11/la-justicia-de-venezuela-condena-a-30-anos-al-ultimo-preso-politico-argentino-en-el-pais.html"
+    },
+    {
+     "nombre": "Efecto Cocuyo",
+     "enlace": "https://efectococuyo.com/internacionales/cancilleria-argentina-activa-mecanismos-para-poder-repatriar-al-abogado-german-giuliani/"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "El Canal de Panamá reduce su calado por restricciones hídricas",
+   "resumen": "La vía interoceánica implementa ajustes operativos en el calado máximo de las embarcaciones ante la escasez de recursos hídricos. La medida busca garantizar el tránsito seguro de buques sin comprometer los embalses locales.",
+   "etiquetas": [
+    "Panamá",
+    "Canal de Panamá",
+    "Economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "AgroLatam",
+     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbTB0UG9FQmxra2U1SnA4cGNueUxwMUJBR1dQVW50WENFNnMybWdqZS13d0JBVTNSemVzaUlPR1JRLWJGOTFSLU9yZkgxaF94Uk1rczR2akM2aXBuMWZURjl5bS12RDhTaUtTaU9kRjQ1ZjJOSUVTY29DRDluWWpyQWdBRDdLWWh1cnZhSVo1RjZvTk9sOXZxd0NDNUpuaWZJdU50cEdVQll6dkgwMWhUNFVuTnB2LWVHSTZaR0dDaWpDcFk?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "María Corina Machado conmemora el aniversario de Alianza Bravo Pueblo",
+   "resumen": "La líder opositora participó en los actos de celebración de la mencionada organización política venezolana en Caracas. El evento congregó a simpatizantes en medio de la compleja transición democrática del país.",
+   "etiquetas": [
+    "Venezuela",
+    "María Corina Machado",
+    "Política"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Efecto Cocuyo",
+     "enlace": "https://efectococuyo.com/politica/maria-corina-machado-acompana-a-alianza-bravo-pueblo-en-la-celebracion-de-su-27-o-aniversario/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Discord abandona Electron para migrar su cliente a Rust",
+   "resumen": "La plataforma de comunicación anunció el lanzamiento de un cliente basado en Rust para mejorar radicalmente su rendimiento. Esta modificación tecnológica promete acelerar los tiempos de carga y reducir el uso de memoria RAM.",
+   "etiquetas": [
+    "Discord",
+    "Rust",
+    "Software"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Ars Technica",
+     "enlace": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Detector SynthID de Google incorpora verificación de metadatos C2PA",
+   "resumen": "La herramienta de Google ahora es capaz de identificar credenciales de contenido C2PA para rastrear material multimedia generado o editado por inteligencia artificial. El avance busca aportar mayor transparencia sobre el origen de los archivos digitales.",
+   "etiquetas": [
+    "Google",
+    "Inteligencia Artificial",
+    "Ciberseguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Startup de enfriamiento de centros de datos recauda 320 millones",
+   "resumen": "Inspirada en tecnologías aeroespaciales, la empresa Karman levantó fondos millonarios para comercializar bombas de calor de alta potencia. Su sistema busca enfriar centros de datos de IA reduciendo el consumo eléctrico convencional.",
+   "etiquetas": [
+    "Centros de datos",
+    "Inteligencia Artificial",
+    "Financiación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "LiveWire, filial de motocicletas eléctricas de Harley-Davidson, quiebra",
+   "resumen": "La compañía especializada en movilidad eléctrica se acogió al Capítulo 11 de bancarrota tras reportar dudas severas sobre su viabilidad financiera. La decisión llega tras meses de incertidumbre comercial en el sector de vehículos eléctricos.",
+   "etiquetas": [
+    "Harley-Davidson",
+    "LiveWire",
+    "Economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Netflix adquiere los derechos de transmisión de los Mundiales 2030 y 2034",
+   "resumen": "La plataforma de streaming superó a competidores tradicionales con una millonaria oferta cercana a los 3.800 millones de dólares. Analistas financieros cuestionan la rentabilidad a largo plazo de esta incursión masiva en derechos deportivos.",
+   "etiquetas": [
+    "Netflix",
+    "Mundial",
+    "Wall Street"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html"
+    },
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Wall Street frena la caída global gracias a un respiro en tecnológicas",
+   "resumen": "Los principales índices bursátiles estadounidenses rebotaron tras un retroceso en los precios del petróleo y la estabilización de acciones vinculadas a la inteligencia artificial. Los inversores buscan recuperar terreno tras una semana marcada por la volatilidad.",
+   "etiquetas": [
+    "Wall Street",
+    "Bolsa",
+    "Tecnología"
+   ],
+   "fuentes": [
+    {
+     "nombre": "AP News",
+     "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5RS2pLR2NvaFBYWFNHTlZmQ0hkQkx2SlQ5VFRfY2dfd3FRM1JWUWcwTnpGaHZUQUdGT1Y1b3BxbmUyVHRnc1lhelc1WEhYLUZ0Ylk0YWF4TWdpTFhPZWw0NmVZVlNCVHU1Y0dJSEJCbmJsTUlyNUF1MUgtWjgwZmltTkllMk52OGxBWWtaT25rSGFNRUtza3IyWVZWOHZ1eXA0?oc=5"
+    },
+    {
+     "nombre": "Yahoo Finance",
+     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcm5HQ0hpWVRUUmY2ZTVoTHVCd3VMZW5XRzN1RjlLTjNYZGxIU01CN3VoRklxN0N5QzNKYThNVm45eUVpc0JDbUkwZEtGVThUYXp1V3JIcmZIWERHOVh3UmNRUWQ2NVhtOGJmUnQwU2I5alhJMXZTUTJfM0hEWXJMUVZIcGlvTWR0NmhKZ0oyeWxMZ0FkYXJDZUJzeEp3U1MyWXc?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Ciberataque a proveedor de fondos de retiro genera desplome bursátil",
+   "resumen": "Una incidencia informática en Principal Financial Group dejó a miles de empleados bloqueados de sus cuentas de jubilación por varios días. El fallo operativo provocó una fuerte caída en el valor de las acciones de la compañía.",
+   "etiquetas": [
+    "Wall Street",
+    "Ciberseguridad",
+    "Finanzas"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories"
+    }
+   ]
+  }
+ ],
+ "uso": {
+  "modelo": "gemini-3.5-flash-lite",
+  "entrada": 9443,
+  "salida": 2451
+ }
+}
