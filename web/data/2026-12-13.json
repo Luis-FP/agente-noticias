@@ -1,8 +1,320 @@
 {
  "fecha": "2026-12-13",
- "generado": "2026-12-13T00:22-05:00",
- "panorama": "",
+ "generado": "2026-12-13T00:42-05:00",
+ "panorama": "La jornada internacional estuvo marcada por la creciente presión de Estados Unidos sobre el régimen cubano y las tensiones geopolíticas globales, destacando las advertencias sobre posibles acciones futuras. En América Latina, Venezuela y Panamá acapararon la atención con iniciativas económicas y de cooperación regional contra el crimen organizado. En los mercados financieros, Wall Street analizó con cautela las perspectivas alcistas impulsadas por la inteligencia artificial y los riesgos inflacionarios derivados de los conflictos internacionales.",
  "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "Canadá e India sellan un acuerdo histórico de libre comercio",
+   "resumen": "Los mandatarios Mark Carney y Narendra Modi celebraron la firma de un pacto comercial considerado un hito en las relaciones bilaterales. El acuerdo busca potenciar los intercambios económicos entre ambas naciones.",
+   "etiquetas": [
+    "Canadá",
+    "India",
+    "comercio"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/canadá-e-india-sellan-su-reconciliación-con-acuerdo-de-libre-comercio/a-80210754?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Norcorea fija como objetivos militares las bases de misiles de Japón",
+   "resumen": "Pyongyang emitió una fuerte amenaza tras el despliegue de un sistema de misiles de largo alcance en la isla japonesa de Hokkaido. Esta medida incrementa la tensión militar en la región asiática.",
+   "etiquetas": [
+    "Corea del Norte",
+    "Japón",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/norcorea-fijará-como-objetivos-militares-las-bases-de-misiles-de-japón/a-80210984?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Talibanes prohíben a mujeres afganas administrar vacunas contra la polio",
+   "resumen": "El veto a la participación femenina en campañas sanitarias amenaza con disparar los contagios de polio en Afganistán. La enfermedad sigue siendo endémica en el territorio asiático.",
+   "etiquetas": [
+    "Afganistán",
+    "salud",
+    "talibanes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-13/los-talibanes-prohiben-a-las-mujeres-afganas-administrar-la-vacuna-de-la-polio.html"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Dimite el primer ministro de Bélgica tras fracasar negociación presupuestaria",
+   "resumen": "Bart De Wever presentó su renuncia ante el rey Felipe luego de no alcanzar un consenso sobre el presupuesto con los partidos aliados. La crisis política paraliza temporariamente la agenda legislativa belga.",
+   "etiquetas": [
+    "Bélgica",
+    "gobierno",
+    "economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261213-informe-desde-bruselas-dimite-el-primer-ministro-tras-fracaso-en-negociaci%C3%B3n-del-presupuesto"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Lana Nusseibeh afronta una semana clave para liderar Naciones Unidas",
+   "resumen": "La candidata emiratí respaldada por la administración estadounidense busca superar el veto de Londres para llegar a la ONU. Su postulación genera intensos debates diplomáticos internacionales.",
+   "etiquetas": [
+    "ONU",
+    "Emiratos Árabes",
+    "diplomacia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-13/lana-nusseibeh-la-candidata-emirati-de-trump-a-la-onu-manchada-por-la-guerra-de-sudan.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Estados Unidos intensifica la presión sobre Cuba ante su colapso económico",
+   "resumen": "Washington advirtió sobre un desenlace próximo en la isla, aunque descartó una intervención militar inminente por ahora. Por su parte, el gobierno cubano rechazó cualquier intento de imposición extranjera.",
+   "etiquetas": [
+    "Cuba",
+    "Estados Unidos",
+    "política"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/us/2026-12-13/trump-sobre-una-posible-accion-militar-contra-cuba-todavia-no-he-pensado-en-eso-pero-algo-sucedera-en-un-futuro-no-muy-lejano.html"
+    },
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/us/2026-12-13/diaz-canel-ante-el-plan-de-intervencion-de-estados-unidos-en-cuba-ninguna-fuerza-del-mundo-podra-ser-capaz-de-vencernos.html"
+    },
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/us/2026-12-12/estados-unidos-vuelve-a-proyectar-el-fantasma-de-la-intervencion-militar-y-la-sombra-de-maduro-sobre-cuba.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Canal de Panamá precalifica a tres operadores para nuevas terminales de trasbordo",
+   "resumen": "La vía interoceánica seleccionó a TIL, APM Terminals y CMA Terminals para el proyecto de dos terminales con una inversión estimada en 2,600 millones de dólares. La iniciativa busca fortalecer la competitividad logística del país.",
+   "etiquetas": [
+    "Panamá",
+    "Canal de Panamá",
+    "inversión"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TLC Magazine México",
+     "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNd1RjMmx3ZXFjUU1mT3BmUXZkRG1rYlk0TmlWZXVXWmRKTHlrdmNwNlZ2cmZaOGhZVWVjQkpuQTQ5WGw5bG5sVjh0S01nYk9oS2Y2LTdSMVhhZWZ3U3FnNm1CNUVBUmVEVXpOMUZ2OVRfbG9yTjRfSExIT2JNWHhaTGEyZGtFaEJsUDNUblZCNU16THp3elNTWmJsMlFRRmhtSnhfTHVpN2lrbkNPcWtqVGpfbHI3dzcwaFA1Nm53RVN1emFNRF9tV3F3Nllvd3owSzNvYk56VmpPSUQ3S0FxczdnbTBaMHJJelNyU3dVUU9VVG8yN2RZ?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "María Corina Machado lanza oficina de promoción de inversiones para Venezuela",
+   "resumen": "La nueva iniciativa comenzará a operar a partir del mes de enero de 2027. El proyecto busca dinamizar la economía y atraer capital extranjero hacia el sector privado venezolano.",
+   "etiquetas": [
+    "Venezuela",
+    "economía",
+    "inversión"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Efecto Cocuyo",
+     "enlace": "https://efectococuyo.com/politica/machado-lanza-una-oficina-para-promover-las-inversiones-en-venezuela/"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Países de la OEA se comprometen en Panamá a combatir el crimen organizado",
+   "resumen": "Durante una reunión celebrada en territorio panameño, los estados miembros firmaron una declaración unánime para priorizar la seguridad regional. El acuerdo refuerza la cooperación transnacional contra las mafias.",
+   "etiquetas": [
+    "Panamá",
+    "OEA",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/reunidos-panama-paises-oea-comprometen_1_2275179.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Keiko Fujimori sufre una notable caída en su respaldo popular en Perú",
+   "resumen": "La mandataria peruana vio su aprobación descender del 57% al 33% desde el mes de agosto. Este desgaste refleja una tendencia similar a la de otros gobiernos conservadores en la región.",
+   "etiquetas": [
+    "Perú",
+    "política",
+    "gobierno"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/america/2026-12-12/el-desgaste-de-la-derecha-latinoamericana-alcanza-a-keiko-fujimori.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Panamá registra casi 49,000 delitos de alto impacto social en diez meses",
+   "resumen": "Las estadísticas oficiales reflejan la magnitud de la criminalidad enfrentada por las autoridades nacionales durante el año. El informe subraya la urgencia de mantener las estrategias de seguridad ciudadana.",
+   "etiquetas": [
+    "Panamá",
+    "seguridad",
+    "delitos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQT1lzaGt6Tks5U19fdDAxRmRvQndhZml0Z0RxMFZldzVhSmphaFI5QUZHRHoxN2trR0VfVVVTMlliV1ZaeWZxUng4bldxR1J2TkxWSTlRcVp5bFVtbkJDSC1iOVJUcm4xeVlqamVkb21KYjdtOGhSNWg0Y2tfWEtxTzFxdUtUU0Jpd3ZVYnZJeTZ2bkdLRndCQzhYa042dGx0bERxeU5nUXVVNHI0TkxtUVFwN3l4bWZKcUhKSlNRTHRUMjB2Zi05QklUZ3ZOY2VzQlpYb2NLQdIB8gFBVV95cUxPWDFHTDVFZ2liTGMtMzZHNTl0MzFkNFc5SDZZcUhtd3gzdkQ3SmFXOVpBUDJqN1B4RTVGLWVISDV0bi1CZ0gwbERraEZlaFU1SEV1TlptaHZudHJZcmJ0V1hEbmJJemM1VzFob0QxNHpmWDBlY1lXd0dHVDJLdnVZSTdVRE1vNWdGcVhhMmhWUzNzR21vU0xuQkVnQllrY3hWRVNuekotMzM2RExidE9BdjJGTk1PTkhJQjJvMWdfVzlzOWxpWUtqWGRUVWlYekpKUGVvLW5HN1JLX2dqRzU0dWFwWno0TGVjQXhySHRjT3ZsQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Exisiders de seguridad de OpenAI y Anthropic piden regulación legislativa",
+   "resumen": "Antiguos empleados de empresas líderes en inteligencia artificial solicitan leyes estrictas para frenar el desarrollo descontrolado del sector. Argumentan que la intensa competencia comercial pone en riesgo los protocolos de seguridad.",
+   "etiquetas": [
+    "OpenAI",
+    "Anthropic",
+    "inteligencia artificial"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Detectan graves vulnerabilidades de seguridad en controladores de MediaTek",
+   "resumen": "Se descubrieron fallas críticas que permiten la elusión de autenticación y ataques de denegación de servicio en protocolos WPA2 y WPA3. Los desarrolladores recomendaron aplicar parches urgentes en los sistemas afectados.",
+   "etiquetas": [
+    "MediaTek",
+    "ciberseguridad",
+    "vulnerabilidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "enlace": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Ledger advierte sobre fallo crítico en criptocarteras con direcciones Taproot",
+   "resumen": "El fabricante de monederos de criptomonedas confirmó un error en versiones anteriores de su aplicación de Bitcoin. La falla deja expuestos los fondos de usuarios que operan con direcciones de tipo Taproot.",
+   "etiquetas": [
+    "Ledger",
+    "criptomonedas",
+    "ciberseguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Preocupación global por la falta de gestión en el reciclaje de baterías agotadas",
+   "resumen": "El uso masivo de baterías se ha duplicado en los últimos quince años debido a la transición energética. Sin embargo, la industria global carece de métodos eficientes para reciclar casi la mitad de los acumuladores desechados.",
+   "etiquetas": [
+    "baterías",
+    "reciclaje",
+    "energía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/energia/mundo-fabrica-cada-vez-baterias-tiene-problema-no-sabe-que-hacer-43-cuando-se-agotan"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Wells Fargo advierte sobre extremos similares a la burbuja puntocom por la IA",
+   "resumen": "El banco proyecta su estrategia para 2027 señalando que el apalancamiento en inteligencia artificial alcanza niveles históricos en Wall Street. Los analistas debaten sobre la sostenibilidad de este nuevo ciclo alcista.",
+   "etiquetas": [
+    "Wells Fargo",
+    "Wall Street",
+    "inteligencia artificial"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Dark Side Of The Boom",
+     "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWWV6YjBaWkZLd0I3QWkySHNpby1WNG5oSElJQXBJSGJZQU5SYmZDVWtyMkl1NGRRUVJvZE9SaHNud2ZxTUkzcm94ckxrVXBnWlJfSUsyQUNkUjlDcWsxRWU0YWQ0eUYtLWxxMTFWTUFfWk56R3NrVVNOU3ZlRUdzRnJxbll0U2MxNGc?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Conflicto en Irán y tasas de la Reserva Federal amenazan la economía estadounidense",
+   "resumen": "El costo de la guerra impacta directamente en los bolsillos de los consumidores norteamericanos a través de la inflación. Analistas advierten que posibles subidas de tipos por parte de la Fed podrían agravar la situación financiera.",
+   "etiquetas": [
+    "Reserva Federal",
+    "inflación",
+    "Estados Unidos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Preocupación en Berkshire Hathaway sobre el futuro de la firma tras la muerte de Buffett",
+   "resumen": "Documentos internos revelan que el consejo de administración teme que la empresa quede vulnerable ante inversionistas activistas. La figura de Warren Buffett ha sido el pilar de estabilidad corporativa durante décadas.",
+   "etiquetas": [
+    "Berkshire Hathaway",
+    "Warren Buffett",
+    "acciones"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "El desplome de las acciones bancarias enciende alarmas en los mercados",
+   "resumen": "La caída abrupta en los títulos del sector financiero es interpretada por expertos como una señal de riesgo para la economía general. Los inversores reevalúan sus carteras ante posibles recesiones sectoriales.",
+   "etiquetas": [
+    "bancos",
+    "mercado bursátil",
+    "economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Yahoo Finance",
+     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUGVUU0plZUp0SEFvWlZDQzNsSGJiSVhMX1RsZmQ1aEVOaHk5QURoeXBLWXctM0hQQVpWSW1lbFh0WmVSV2p5bVhOY1JsSjJDaFVXRmFtYkVoRTZyMXQtMk9ReHR0WldTOG1nd2Zya1RnS2tNb3RuTjdSNjNYQmRzSWxxYVVzT0ZuaHNCS3FJNWdMaDAzMHFUUmVqSzE0NW16SXc?oc=5"
+    }
+   ]
+  },
   {
    "categoria": "latam",
    "titulo": "EE. UU. destaca avances hacia la convocatoria de elecciones en Venezuela",
@@ -27,7 +339,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 5223,
-  "salida": 140
+  "entrada": 8966,
+  "salida": 2626
  }
 }
