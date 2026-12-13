@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-13",
+ "generado": "2026-12-13T00:22-05:00",
+ "panorama": "",
+ "noticias": [
+  {
+   "categoria": "latam",
+   "titulo": "EE. UU. destaca avances hacia la convocatoria de elecciones en Venezuela",
+   "resumen": "Washington aseguró que existen progresos concretos en las negociaciones para convocar comicios en territorio venezolano. El proceso se mantiene abierto aunque todavía carece de una fecha oficial.",
+   "etiquetas": [
+    "Venezuela",
+    "elecciones",
+    "Estados Unidos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "www.p24.com.mx",
+     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORVRHdkhTUlE4dmhfeUVoSjRvR2t1LVJpdlBXY0xiSnBaUDVra0ZFcENFcEZKNWo4MFFLdDNzNzJZNnpxT0VpVHFjZHQzRTd2OHJtYUI5Q2NQRmlsbFJNQXItMF9pOW45c09xaWVYU3JNSE5TdFdfVkZMTllxUnFEdXpBeDhrcFVTVE9EdDdjWFh2UTRQdzgwUk83OTFsUmdKWEZkcU1XZWFXUUJBd2E0?oc=5"
+    },
+    {
+     "nombre": "Noticias Venevisión",
+     "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTk5hTVdwNDFHckQ4dGd1QlpRSjFmaFd6d1NHdzJMLWVMOTkzMnpVbmE0SEJRUWM3M014dDZCVFF4QnRWaFpucnppUzZiZVV5Tl9PQTNKNF94MGF5TDJYMVR6cHh2UlN0blZPM2h2MnctckVNVjlBTUVPeXh1czRqaDAyc09uNHdNN3JrZ2NEanVGaDBRREk4WExaeXJ0cXhUT0ZjbjVBd01aVGMyTzZReUU3cjJIbTd1bTJDbzQ2ZGxkRWZrVGlXcHM4WC1hT3c?oc=5"
+    }
+   ],
+   "ultima_hora": "00:22"
+  }
+ ],
+ "uso": {
+  "modelo": "gemini-3.5-flash-lite",
+  "entrada": 5223,
+  "salida": 140
+ }
+}
