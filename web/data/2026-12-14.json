@@ -1,0 +1,328 @@
+{
+ "fecha": "2026-12-14",
+ "generado": "2026-12-14T00:13-05:00",
+ "panorama": "La jornada global estuvo marcada por las graves consecuencias de una serie de explosiones en una planta de municiones en Serbia, que dejó al menos 14 muertos y miles de heridos. En el ámbito económico y bursátil, Wall Street operó con cautela ante el temor a una política monetaria más restrictiva de la Reserva Federal y la persistencia de la inflación. En América Latina, las tensiones geopolíticas y los desafíos energéticos y comerciales acapararon la atención, mientras la tecnología avanzó con debates sobre regulación de IA y seguridad digital.",
+ "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "Explosiones en una fábrica de municiones en Serbia dejan 14 muertos",
+   "resumen": "Una serie de potentes explosiones en el complejo industrial Prva Iskra en Serbia causó al menos 14 muertos y cerca de 1.800 heridos, obligando a la evacuación de la localidad vecina. Las autoridades mantienen abierta la investigación y no descartan un posible acto de sabotaje en la instalación militar.",
+   "etiquetas": [
+    "Serbia",
+    "explosión",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/cjx2rz47d2qyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-13/los-supervivientes-de-la-explosion-en-serbia-fue-como-una-bomba-atomica-de-pronto-se-hizo-de-dia.html"
+    },
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Líderes de la UE y China abordan comercio y la guerra en Ucrania",
+   "resumen": "Ursula von der Leyen, António Costa y Xi Jinping mantuvieron una reunión previa a la cumbre del G20 para discutir la relación comercial bilateral. Además, los mandatarios europeos instaron al líder chino a contribuir en la búsqueda de una salida negociada al conflicto en Ucrania.",
+   "etiquetas": [
+    "China",
+    "Unión Europea",
+    "G20"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/von-der-leyen-costa-y-xi-se-reunieron-previo-a-cumbre-g20-en-florida/a-80214766?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Miles de desplazados en Puerto Príncipe por ofensiva contra bandas",
+   "resumen": "Miles de personas huyeron del distrito de Carrefour en la capital haitiana debido a los intensos combates entre las fuerzas de seguridad y las bandas armadas. La población civil busca refugio en zonas portuarias y áreas circundantes ante la escalada de violencia.",
+   "etiquetas": [
+    "Haití",
+    "seguridad",
+    "crisis"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261214-en-hait%C3%AD-miles-de-personas-huyen-de-la-capital-ante-la-ofensiva-contra-las-bandas-armadas"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Juventud en China sufre alta tasa de desempleo tras graduarse",
+   "resumen": "Los jóvenes graduados universitarios en China enfrentan serias dificultades para encontrar empleo en medio de una economía en plena desaceleración. La creencia tradicional de que un título superior garantiza estabilidad económica comienza a desmoronarse.",
+   "etiquetas": [
+    "China",
+    "empleo",
+    "economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/cjy5xzrz0kygo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Corea del Norte advierte a Japón y fija bases como objetivos",
+   "resumen": "Pyongyang designó las bases de misiles de largo alcance en Japón como objetivos principales de sus armas estratégicas. La decisión responde al despliegue de un sistema defensivo en la isla de Hokkaido, lo que incrementa la tensión en la región.",
+   "etiquetas": [
+    "Corea del Norte",
+    "Japón",
+    "defensa"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-13/corea-del-norte-designa-objetivos-principales-de-sus-armas-estrategicas-las-bases-japonesas-de-misiles-de-largo-alcance.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Canal de Panamá reducirá calado ante restricciones hídricas",
+   "resumen": "La administración del Canal de Panamá implementará una reducción en el calado máximo permitido y evaluará disminuir los tránsitos diarios. La medida busca garantizar la seguridad operativa ante los efectos prolongados de la sequía en la región.",
+   "etiquetas": [
+    "Panamá",
+    "Canal de Panamá",
+    "economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Info Transportes",
+     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR2hFUGppNlZ4TTZaREI2SExrdlVKVm1jVnZPU01fS3hKR0lRWE1DNXNTX25zcl9BMGRxMy1za3J5cXV1SXpHQ2FTLURyN3hTazBDc0tUcDYzcW1hRGlkb3kxQkdNM3o1X0ZSVll4Qmw0VERRMlVIRkpTUi1sMkNUeC1rWDNGV2l5TjlrVXRQTTJwaGRLN1hxSm1pVVplR3hiRXJzbDZMMmRBbjZHLWxR?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Venezuela alcanza una producción petrolera de 1,3 millones de b/d",
+   "resumen": "La presidenta Delcy Rodríguez confirmó que la industria petrolera venezolana logró alcanzar una producción de 1.303.000 barriles diarios. Este volumen representa un hito en los esfuerzos de recuperación del sector energético nacional.",
+   "etiquetas": [
+    "Venezuela",
+    "petróleo",
+    "economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "La Radio del Sur",
+     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVE1QeTlfM3hDZDVNOFBSRWk3WWs5eG11dFZtNXE3d3JPYlV2VFRRQldETTlSdFBJdmNSZnpWMmtlYkFkTVdldWxHek43dXpMMDFaVEdhbzZzbFlxMmoyV0YxY2FhVDNHYzdvZF9veF85VmlNcFJOTDV0eWpueGZqQ1QzTWYxWFpydDhoTnRCRW50TndUZDYzSnpkRGNKc3E0NHVmR19IcVlNQlNMNHNIbEVZYWZhMk9XQXB4TUlFTVR1MC1aTVE?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Bernie Moreno anuncia visita a Venezuela y propone elecciones",
+   "resumen": "El senador estadounidense Bernie Moreno programó un viaje oficial a Venezuela para el próximo mes de enero. Durante su visita, tiene previsto proponer la celebración de comicios presidenciales el 24 de julio.",
+   "etiquetas": [
+    "Venezuela",
+    "Estados Unidos",
+    "política"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El Informador Venezuela",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNi1GYXltbWFkMjVhcXRnT2k1Q093NFJUY2d6bkJzejF1UXRaRmtTYTROWllVZG9HU09mcmhoSjNBRkNKX1RmajZOUGtMT0RhdmwyandhUzFwejZnUEhoWjl1c2pVeHpqbGNWXzVYVlBPR0hGUXcyYTVweDdPVHcyc2wwLUt0djc0LXRLblBtVTlFLVFyMUdQV2JMYURwZm5iNE1vVFdzcE5qRERIa0JHZnM4WTNRd2RW?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Cuba cerrará siete consulados en el exterior por crisis financiera",
+   "resumen": "El gobierno cubano anunció el cierre de representaciones diplomáticas en España, Italia, Alemania, Dinamarca, Vietnam y Nueva Zelanda a principios de 2027. La medida responde a las severas restricciones financieras que atraviesa la isla.",
+   "etiquetas": [
+    "Cuba",
+    "diplomacia",
+    "crisis"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/cuba/2026/12/14/cuba-cerrara-siete-consulados-en-europa-asia-y-oceania-a-inicios-de-2027-por-su-crisis-financiera/"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Panamá afronta altas temperaturas y sequía en cuencas del Pacífico",
+   "resumen": "La sensación térmica en territorio panameño ha superado los 40 grados Celsius, mientras la sequía impacta de forma directa a 16 de las 34 cuencas de la vertiente del Pacífico. Las autoridades mantienen el monitoreo ante los riesgos para el suministro hídrico.",
+   "etiquetas": [
+    "Panamá",
+    "clima",
+    "sequía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdHZtN2hIdG5qTG1iLUx6eEhPdWNrNHVITWJPWHlPTjF6YWhfWmtIcjNtb1BTZXhITEU3MEx0QV81U0h3ZFZnQnF5VEhxV1B1UVBaNmlsM1g1Z1pYdEpzeTJpYnFNVDR4Q3duYnBKVFpqR0pwVXZaSko2RTdlRVlkVF9mSklabHZMckdXY1ByZzdCN0I5emIxMHVoSHpQNkRKLThRdDF3NTZGRFlGZHptLVM0SE94bGdhLTNNemNVcmdybVJXZW9Ld1RhOUZoV2QyR0o4blJjOW1hNHYwLU1CaGFWY01HLUNrTlBuU3ln0gGIAkFVX3lxTE5jSl9Rc2NJX0hkNmNJMU9OeENpMmJCZ3NnSVBuc2dUVmVSaWtNMXFpc1ViRHF6U0dDRGdlNjM4b0pnSXlYU25IdTh1NzJFcU9rdFdhekZpMnl4UEg2bW9uOEM2UjEyWUZTOXhqZFhqVV94YWJoeEUteTg0TVpUcXM4YXNGYkd4WmNzbEVJN082cTMyUms5TG5aU01hUVBaX09SOHJLeW1wQkdpUFcyMFZNcGJaejU3ek9Hc01xYjBndFpRaHhMNXRCeElxYkdoT3paVTdQZ3JXWE50RzcwMFJBUm1wZEwyS01MdUJFMkNadlJKNWxaaGpRUXlhdmZYVzlDbEhDeGdrYQ?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Capturan a presunto líder de red de narcotráfico internacional",
+   "resumen": "Las autoridades detuvieron a un ciudadano francés señalado de liderar una estructura criminal dedicada al tráfico de drogas entre Panamá, Colombia y Europa. La operación conjunta desarticula un eslabón clave del narcotráfico transcontinental.",
+   "etiquetas": [
+    "Panamá",
+    "Colombia",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Mi Diario",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUEpTckFhcklVcXE4MXdwTm5hWUh0QlV6RnRxZURzOHYyOUdiOTVuNEE5NXluMm1acG85Ull0dWRuNDBqYk05WG5QWlQyVVJMOVlmWHlBZUgwc1BIZXJ3RXU4ZTEyMFpsbXdLa1BOT3lBV3hnZE9ocUF3NzJZQzRBUWxfWFU2LXFobVF4cW1nNDZsc0lBYWFaU3hxYlNIM2VGbXVxWEdmd1Y2M3N5RXBBekRBR0I5djg?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Gobierno de Panamá permitirá ingreso de comida preparada a cárceles",
+   "resumen": "El Sistema Penitenciario de Panamá autorizó nuevamente el ingreso de alimentos preparados a los centros penitenciarios tras seis meses de prohibición. La decisión llega tras múltiples denuncias sobre el estado nutricional de los reclusos.",
+   "etiquetas": [
+    "Panamá",
+    "prisiones",
+    "derechos humanos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/panama/2026/12/14/panama-permitira-nuevamente-el-ingreso-de-comida-preparada-a-las-carceles-tras-seis-meses-de-restricciones/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Investigación destapa red internacional de contrabando de chips",
+   "resumen": "Un grupo especializado en ciberseguridad y comercio tecnológico colaboró en destapar una compleja red de contrabando de semiconductores de alta gama. Los expertos advierten que el trasiego ilegal de chips a través de intermediarios es considerablemente mayor al estimado.",
+   "etiquetas": [
+    "chips",
+    "seguridad",
+    "tecnología"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Usuarios de Anthropic priorizan la seguridad en el desarrollo de IA",
+   "resumen": "Una macroencuesta realizada por Anthropic a casi medio millón de usuarios de Claude reveló que la seguridad en la inteligencia artificial es su principal demanda. La compañía busca integrar estas directrices para mitigar riesgos futuros en sistemas autónomos.",
+   "etiquetas": [
+    "Anthropic",
+    "inteligencia artificial",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Videojuegos como Tetris podrían mitigar ciberataques impulsados por IA",
+   "resumen": "Investigadores identificaron que el uso de mecánicas basadas en videojuegos de lógica puede alterar patrones y obstaculizar ciertos vectores de ciberataques automatizados. El hallazgo abre nuevas líneas de defensa frente a amenazas informáticas complejas.",
+   "etiquetas": [
+    "ciberseguridad",
+    "inteligencia artificial",
+    "videojuegos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Wall Street cae ante temores de inflación y endurecimiento de la Fed",
+   "resumen": "Los mercados bursátiles en Estados Unidos sufrieron fuertes retrocesos arrastrados por la persistencia de la inflación y las señales restrictivas de la Reserva Federal. Los inversores reevalúan sus carteras ante el riesgo de un impacto negativo en el crecimiento económico.",
+   "etiquetas": [
+    "Wall Street",
+    "Reserva Federal",
+    "inflación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories"
+    },
+    {
+     "nombre": "Crowdfund Insider",
+     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR3hIbHRGUnozQ1FaTS1WWFhDM1MtcGNuY3QxTDNRbi1oRXlDNXRUVm5hbjVPUFRRQkRFNXNOUWZYelI0c0ZJS2ltWjIzZDZnQWJpZzZuazliREY2YWRzZFZaSU5SZjUxbndiNTJPWVowLWVJUHhsOUkxNm1GMmtBdzJyYUFtYVVDSE1CTHQwRmdTU0lGa2h3bFVKU2FVYldvdGFwNTZCZmVxbGMwb2FmaEhUQ21KeU9yTE1IMWxqWE1LRmRlUmVBNTVuRmROWGR4ZDVYSG1hU2dnODBLcHc?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Micron se prepara para reportar resultados en medio de crisis de memoria",
+   "resumen": "La compañía tecnológica Micron afronta un examen crucial esta semana con la publicación de sus resultados financieros trimestrales. La empresa se beneficia de la escasez global de chips de memoria y busca consolidar su posición en el S&P 500.",
+   "etiquetas": [
+    "Micron",
+    "S&P 500",
+    "resultados"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Boeing anuncia venta de aeronaves antes de pacto comercial EE.UU.-Vietnam",
+   "resumen": "El fabricante aeronáutico Boeing concretó un pedido de hasta 20 aeronaves con la aerolínea Sun PhuQuoc Airways. El acuerdo se firmó en la antesala de la ratificación de un nuevo tratado comercial entre Estados Unidos y Vietnam.",
+   "etiquetas": [
+    "Boeing",
+    "comercio",
+    "Vietnam"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Microsoft insta al Congreso a acelerar regulaciones y salvaguardas de IA",
+   "resumen": "El presidente de Microsoft, Brad Smith, solicitó al Congreso estadounidense una mayor rapidez en la implementación de normativas para la inteligencia artificial. Advirtió que la falta de confianza pública podría frenar la innovación tecnológica del sector.",
+   "etiquetas": [
+    "Microsoft",
+    "inteligencia artificial",
+    "regulaciones"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html"
+    }
+   ]
+  }
+ ],
+ "uso": {
+  "modelo": "gemini-3.5-flash-lite",
+  "entrada": 9643,
+  "salida": 2791
+ }
+}
