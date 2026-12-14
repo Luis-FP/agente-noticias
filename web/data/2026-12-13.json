@@ -1,8 +1,42 @@
 {
  "fecha": "2026-12-13",
- "generado": "2026-12-13T00:42-05:00",
+ "generado": "2026-12-13T23:34-05:00",
  "panorama": "La jornada internacional estuvo marcada por la creciente presión de Estados Unidos sobre el régimen cubano y las tensiones geopolíticas globales, destacando las advertencias sobre posibles acciones futuras. En América Latina, Venezuela y Panamá acapararon la atención con iniciativas económicas y de cooperación regional contra el crimen organizado. En los mercados financieros, Wall Street analizó con cautela las perspectivas alcistas impulsadas por la inteligencia artificial y los riesgos inflacionarios derivados de los conflictos internacionales.",
  "noticias": [
+  {
+   "categoria": "latam",
+   "titulo": "Kuwait intercepta ataque con drones y misiles contra base de EE.UU.",
+   "resumen": "El Estado Mayor del Ejército kuwaití informó sobre la intercepción de un ataque iraní con drones y misiles dirigido a una base militar de Estados Unidos. Las explosiones escuchadas en el territorio correspondieron a las maniobras de defensa antiaérea.",
+   "etiquetas": [
+    "Kuwait",
+    "EE.UU.",
+    "Irán"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/america/mundo/2026/12/14/kuwait-intercepto-un-ataque-del-regimen-irani-con-drones-y-misiles-contra-una-base-militar-de-estados-unidos/"
+    }
+   ],
+   "ultima_hora": "23:34"
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Senador Bernie Moreno anuncia visita a Caracas",
+   "resumen": "El senador estadounidense Bernie Moreno anunció que viajará a Caracas en enero próximo para reunirse con posibles candidatos presidenciales. Insistió en que las elecciones en el país sudamericano deben llevarse a cabo el 24 de julio de 2027.",
+   "etiquetas": [
+    "Venezuela",
+    "EE.UU.",
+    "elecciones"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Efecto Cocuyo",
+     "enlace": "https://efectococuyo.com/internacionales/bernie-moreno-estara-caracas-enero/"
+    }
+   ],
+   "ultima_hora": "23:34"
+  },
   {
    "categoria": "mundo",
    "titulo": "Canadá e India sellan un acuerdo histórico de libre comercio",
@@ -339,7 +373,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 8966,
-  "salida": 2626
+  "entrada": 5912,
+  "salida": 289
  }
 }
