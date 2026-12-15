@@ -1,0 +1,440 @@
+{
+ "fecha": "2026-12-15",
+ "generado": "2026-12-15T03:40-05:00",
+ "panorama": "La cumbre del G20 en Florida cerró marcada por tensiones comerciales, debates sobre la regulación de la inteligencia artificial y el inusual protagonismo diplomático de Rusia. En el plano regional, el gobierno interino de Venezuela anunció un histórico indulto masivo que fue celebrado por Estados Unidos. Mientras tanto, los mercados bursátiles globales sufrieron retrocesos presionados por la incertidumbre tecnológica y las dudas sobre las tasas de interés.",
+ "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "Venezuela anuncia el indulto de más de 1.000 personas vinculadas al conflicto político",
+   "resumen": "La presidenta encargada de Venezuela, Delcy Rodríguez, informó la liberación de más de un millar de personas en el marco del indulto más grande en la historia del país sudamericano. El jefe de la diplomacia estadounidense, Marco Rubio, calificó la decisión como un paso importante hacia la paz y la reconciliación.",
+   "etiquetas": [
+    "Venezuela",
+    "Delcy Rodríguez",
+    "Marco Rubio"
+   ],
+   "fuentes": [
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/cmp3eke9ek73o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/america/2026-12-14/delcy-rodriguez-anuncia-un-indulto-para-mas-de-1000-personas-vinculadas-al-conflicto-politico-en-venezuela.html"
+    },
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/marco-rubio-califica-de-paso-importante-el-indulto-en-venezuela/a-80225821?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "El G20 concluye con tensiones sobre la inteligencia artificial y el rol de Rusia",
+   "resumen": "La última jornada de la cumbre del G20 cerca de Miami estuvo dominada por los debates sobre la regulación de la inteligencia artificial y el comercio global. Durante el encuentro, el presidente ruso Vladimir Putin intervino para negar que su país hubiera invadido Ucrania.",
+   "etiquetas": [
+    "G20",
+    "Vladimir Putin",
+    "Inteligencia Artificial"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261215-en-directo-la-inteligencia-artificial-y-el-comercio-dominar%C3%A1n-la-%C3%BAltima-jornada-del-g20"
+    },
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/c6z0kzvm27dyo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Corea del Norte refuerza su capacidad nuclear y advierte a Japón",
+   "resumen": "El régimen de Kim Jong-un anunció un nuevo endurecimiento de su estrategia militar ante las políticas hostiles de Estados Unidos, Seúl y Japón, país al que señaló directamente como objetivo. En respuesta, Tokio defendió su despliegue de misiles de largo alcance para garantizar su defensa.",
+   "etiquetas": [
+    "Corea del Norte",
+    "Japón",
+    "Armas Nucleares"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-15/corea-del-norte-anuncia-un-nuevo-refuerzo-de-su-capacidad-nuclear-ante-las-politicas-militares-hostiles-de-estados-unidos-seul-y-japon.html"
+    },
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/japón-defiende-su-despliegue-de-misiles-de-largo-alcance-ante-amanezas/a-80226188?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "La ONU advierte que los ataques rusos contra civiles en Ucrania alcanzan niveles récord",
+   "resumen": "La organización internacional alertó sobre el creciente impacto de los bombardeos rusos en territorio ucraniano, registrando más de 2.000 muertes de civiles entre junio y noviembre. La cifra representa un incremento significativo en la letalidad del conflicto desde su inicio en 2022.",
+   "etiquetas": [
+    "Ucrania",
+    "Rusia",
+    "ONU"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261215-onu-alerta-ataques-rusos-contra-civiles-en-ucrania-alcanzan-su-nivel-m%C3%A1s-letal-desde-2022"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Reino Unido acusa a Rusia de ciberataque contra su sector energético",
+   "resumen": "Londres responsabilizó formalmente a los servicios de inteligencia de Rusia por un ciberataque dirigido contra su infraestructura energética crítica. Como represalia, el gobierno británico anunció sanciones económicas específicas contra una unidad de seguridad rusa.",
+   "etiquetas": [
+    "Reino Unido",
+    "Rusia",
+    "Ciberseguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261215-reino-unido-acusa-a-rusia-de-ciberataque-contra-su-sector-energ%C3%A9tico"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Colombia rompe relaciones diplomáticas con Cuba y Nicaragua",
+   "resumen": "El presidente de Colombia, Abelardo de la Espriella, anunció la ruptura formal de los lazos diplomáticos con los gobiernos de Cuba y Nicaragua. La decisión incluye un ultimátum de 24 horas para que el personal diplomático de ambos países abandone el territorio colombiano.",
+   "etiquetas": [
+    "Colombia",
+    "Cuba",
+    "Nicaragua"
+   ],
+   "fuentes": [
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-el-presidente-de-colombia-anuncia-la-ruptura-de-relaciones-con-cuba-y-nicaragua"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Serbia declara estado de desastre tras explosión en fábrica de municiones",
+   "resumen": "Tras la devastadora explosión en una instalación estratégica de armamento en Serbia, el gobierno declaró el estado de desastre y solicitó asistencia técnica a la Unión Europea. Las autoridades continúan con las labores de búsqueda de víctimas entre los escombros.",
+   "etiquetas": [
+    "Serbia",
+    "Unión Europea",
+    "Explosión"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-15/el-director-de-la-fabrica-que-exploto-en-serbia-denuncio-la-falta-de-espacio-para-almacenar-explosivos.html"
+    },
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/serbia-declara-estado-de-desastre-por-explosión-y-pide-ayuda-a-la-ue/a-80225219?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Muere a los 94 años el histórico líder indígena brasileño Raoni Metuktire",
+   "resumen": "Falleció a los 94 años el cacique Raoni Metuktire, reconocido internacionalmente por su incansable defensa de la Amazonía y los derechos de los pueblos originarios. Su activismo dejó una huella imborrable en las políticas de protección ambiental en Brasil y el mundo.",
+   "etiquetas": [
+    "Brasil",
+    "Amazonía",
+    "Raoni Metuktire"
+   ],
+   "fuentes": [
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/ckz74zzxgrpno?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "El Canal de Panamá moderniza su flota y proyecta miles de empleos",
+   "resumen": "La vía interoceánica incorporó nuevos remolcadores híbridos e inauguró un muelle flotante en Paraíso para optimizar sus operaciones. Además, anunció la apertura de 3.000 plazas de empleo en los próximos cinco años enfocadas en el tránsito de buques e ingeniería.",
+   "etiquetas": [
+    "Canal de Panamá",
+    "Empleo",
+    "Infraestructura"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYkhEdFAwWXNEVnpQaHNKeUtHcW14NXMtZ29WSzJEVGFvSURPWVFianlqeEVWX2phNnNwYWJNZ1IzMU9mdUcwT0c4N2dmVHRMZ01ScjNMVEU0SENNVFc3UWNUNS1mcGllWjBEVi1sV29zVVQ1Z3lVYnJJbVIxakY1NEQwMGZodUljNWI0bFRfUjlKMEJNX3U0alh6dk1YeUdmSVpVRHdvdHlaRGhZQ0hHTWg1VDE3VDBpSm8tVzBldzJxYnAtQXNOelFR0gHkAUFVX3lxTE03Y2c1aHJNTWJSUDdwU0h1Q1U1Y2YtdmNkcUV6ZU1fTldVTzBLVm5vREszanZOdFVma1dTQkdmTWlQQjUzQzZFb0l6VU5Oek8zUDN3UFlabFJnejdYc3NtUGtIMGFSREt6dl8tWkpyeWljRW5tZ3JBalBaZU9IaWVFQ3lqZ2lrTWE2QXhoRGpiWm1ndW55YTZBa285clFub1FIVy1PMno5WnYtd2lRMkdNTzZBNDhWQTkyZVRsZUwwUTVCNzFLQkg2dUluS0xNVzc3NnJNTjBaUm52c1pVRXBFV0ZaVw?oc=5"
+    },
+    {
+     "nombre": "pancanal.com",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTFJLQjlaWWVJU1FEODYzZk1fSk5hOVVIWmpUOVdrZmJNMXI1VjdiYnJPNU5pcGNZUUJUMXRad1J0eGRRUTNnOTJKOHBlNFpxdHM0X0Z2RmlPbUpJUENWTkZUcDc4bk9LdWpwNzBNclRrS1FEcFBDdVp1QVRaUGlPZUZFYUxaQ3BIZHJoVUt0UWN4RFNpMkRvNXp6QUJCUHRKQ2VlOUNwR1VaUmlJaXR5czJvbHdpQktoUFd3?oc=5"
+    },
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/canal-panama-abrira-3-000_1_2275473.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Al menos 13 muertos en un ataque armado durante una fiesta en Cauca, Colombia",
+   "resumen": "Un comando armado irrumpió en una celebración clandestina en la vereda Yarumales, en el municipio de Padilla, dejando un saldo de 13 personas fallecidas y siete heridas. Las autoridades locales investigan los móviles de esta nueva masacre en la región.",
+   "etiquetas": [
+    "Colombia",
+    "Cauca",
+    "Violencia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261214-colombia-al-menos-13-muertos-en-un-ataque-armado-contra-una-fiesta-en-el-departamento-del-cauca"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Estados Unidos entrega ambulancias a Panamá para reforzar la respuesta ante emergencias",
+   "resumen": "El gobierno estadounidense donó un lote de ambulancias valorado en 800.000 dólares para optimizar los servicios de emergencia en Panamá. Esta asistencia busca fortalecer la capacidad de respuesta sanitaria en puntos clave del país centroamericano.",
+   "etiquetas": [
+    "Panamá",
+    "Estados Unidos",
+    "Salud"
+   ],
+   "fuentes": [
+    {
+     "nombre": "U.S. Embassy in Panama (.gov)",
+     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZW40U3BFM3RVT2xPeWZNTEFkdzRvcC0yMDViNXkxZUFuTmFrd181VTJHYVJOdGt1LU1kcnRETmhoS3FpYVR2bndBa1VTZnlXN0tvOHdYS0xIRVl1WlR2bHBVRXBvbWhGM0huWFE4VU4zaEswc2pfeXhUc3JITUQ0cDdqRTRKaEdkNktLaWlJM3JVZ3BZLWdub1V6Zi1MNzNHRVZaYXJWN09pVVhfbjJmVmV6aGVMT0ZkVU1oanlwQWsxcU1saTQ1TGdnSWxIZw?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Decomisan millonario arsenal y drogas en zona residencial de Guatemala",
+   "resumen": "Un operativo policial en un barrio exclusivo de la capital guatemalteca permitió incautar drogas y un arsenal valuado en más de 320.000 dólares. El allanamiento está vinculado a una sangrienta disputa por el control de la vida nocturna que ya cobró varias vidas.",
+   "etiquetas": [
+    "Guatemala",
+    "Narcotráfico",
+    "Seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/guatemala/2026/12/15/cocaina-municiones-y-vehiculos-el-allanamiento-en-zona-residencial-de-guatemala-tras-los-ataques-contra-discotecas-vinculadas-a-los-caradura/"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "El Canal de Panamá evalúa reducir el calado debido a limitaciones hídricas",
+   "resumen": "La administración de la vía acuática informó que podría disminuir el calado de los buques si persisten las restricciones en los recursos hídricos. No obstante, aclararon que por el momento no se contempla limitar la cantidad de tránsitos diarios.",
+   "etiquetas": [
+    "Canal de Panamá",
+    "Agua",
+    "Economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TradingView",
+     "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xVm9mNDJZbG9NSG1xWXY5LUVmLW1FY1Y1WlBYR096TG5XOEF0ZXE0RXFzLWFFTFBmaE1KNl9pdzVac2IxRENfMzJsRy1YMnljM1pEUVNIQ3RpT2dTT3drczFZanA5Tm9oa3RLUkVnM0FXemJkU1NFMg?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "OpenAI presenta Skydive y avanza en el control por voz de ordenadores",
+   "resumen": "La compañía tecnológica lanzó una gran actualización para su aplicación de escritorio en macOS que permite controlar ordenadores mediante comandos de voz a gran velocidad. El nuevo sistema busca automatizar tareas informáticas complejas en una fracción del tiempo habitual.",
+   "etiquetas": [
+    "OpenAI",
+    "Inteligencia Artificial",
+    "Skydive"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "enlace": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    },
+    {
+     "nombre": "Hacker News",
+     "enlace": "https://openai.com/index/meet-skydive/"
+    },
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Kodiak AI inicia operaciones comerciales de carga sin conductor en Texas",
+   "resumen": "La empresa de conducción autónoma retiró al operador de seguridad humano de sus camiones de carga pesada en vías públicas. Actualmente realiza envíos diarios para la cadena Ikea a lo largo de una ruta estratégica en el estado de Texas.",
+   "etiquetas": [
+    "Kodiak AI",
+    "Vehículos Autónomos",
+    "Transporte"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+    },
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Perplexity alcanza una valoración de 35.000 millones de dólares tras nueva ronda de financiación",
+   "resumen": "La startup de búsqueda basada en inteligencia artificial concretó una millonaria ampliación de capital con la participación estratégica de Nvidia. El éxito financiero de la compañía responde al crecimiento de su división orientada a servicios empresariales.",
+   "etiquetas": [
+    "Perplexity",
+    "Nvidia",
+    "Inteligencia Artificial"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "La Comisión Europea impulsa una estrategia para acelerar la fusión nuclear",
+   "resumen": "Bruselas presentó su primer plan oficial para fomentar el desarrollo de centrales de fusión nuclear en Europa. El objetivo es superar los complejos desafíos técnicos para establecer esta tecnología como una fuente de energía continua y competitiva.",
+   "etiquetas": [
+    "Unión Europea",
+    "Energía Nuclear",
+    "Innovación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/energia/europa-quiere-construir-primeras-centrales-fusion-nuclear-antes-tiene-que-resolver-mayor-desafio-energia-futuro"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Apple lanza la actualización iOS 27.3 con nuevas funciones de Siri AI",
+   "resumen": "Apple liberó una nueva versión de su sistema operativo móvil que expande las capacidades de inteligencia artificial de Siri en diversos dispositivos. La compañía tecnológica indicó que seguirá perfeccionando herramientas de audio mientras despliega estas mejoras.",
+   "etiquetas": [
+    "Apple",
+    "iOS",
+    "Siri"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+    },
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Wall Street cae arrastrado por temores vinculados a la inteligencia artificial y la Reserva Federal",
+   "resumen": "Los principales índices bursátiles de Estados Unidos registraron caídas superiores al 1% debido a la persistente preocupación por los costos del sector tecnológico. Los inversores también mantuvieron la cautela ante el panorama de tasas de interés de la Reserva Federal.",
+   "etiquetas": [
+    "Wall Street",
+    "Bolsa de Valores",
+    "Reserva Federal"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Reuters",
+     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5"
+    },
+    {
+     "nombre": "AP News",
+     "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGJfUGgwN2dWV0xCU1Fma2FPdWx4dGo3S1FKb3JtRThUZVBfUzhEbVVhR2U2dUQyYzdXM2lUZzk3RnJ0VjJnUG5hTXFCZ3R6ZGFEdWtnc0ItMXhfWFQ4c0FOS3JESTlCYWp2OWdWSnRhVVN5OWhKZ0g1bmdPNnlhX2VZUFFDR0daRmZ5bncxaTU?oc=5"
+    },
+    {
+     "nombre": "WSJ",
+     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWW5KNlFWWU5NWkEtbFR4cU9ZeUxlNlo1Y2p3R2c2MGNJbTdrVFlmRGt5UHRNcmgxRG1BOWlBc0NkTzBIbldNZ21KdzFXakw2OGtlMVNCR3hmSGFpN2c2bVlWdUxPMWZuUHVfRW1oaG5GaFRuY3ZYS0JaanByWTlSR3Y5YTduNmtHT1RCRGY3MlZkaGZYZ2lVdXRwMUZHdlFXbGNPQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Oracle registra fuerte alza bursátil tras un sólido crecimiento en sus ingresos en la nube",
+   "resumen": "La compañía tecnológica superó las previsiones de ganancias trimestrales impulsada por un incremento del 80% en sus servicios de computación en la nube. Nuevos contratos con gigantes tecnológicos fortalecieron la confianza del mercado en la estrategia de inteligencia artificial de la firma.",
+   "etiquetas": [
+    "Oracle",
+    "Cloud",
+    "Resultados Financieros"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+    },
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Las acciones de Nvidia borran todas sus ganancias desde el regreso de Jensen Huang como CEO",
+   "resumen": "Los títulos de Nvidia sufrieron un retroceso del 3,1% hasta los 123,62 dólares, alcanzando su nivel más bajo desde mayo de 2025. Con esta caída, la empresa eliminó la totalidad de los beneficios acumulados en bolsa desde el anuncio del retorno de su director ejecutivo.",
+   "etiquetas": [
+    "Nvidia",
+    "Jensen Huang",
+    "Acciones"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "La economía de China muestra señales de debilidad tras datos decepcionantes en noviembre",
+   "resumen": "Los principales indicadores económicos de la segunda potencia mundial reflejaron una desaceleración mayor a la esperada. La contracción en la inversión industrial subraya los persistentes desafíos para reactivar el crecimiento interno en el gigante asiático.",
+   "etiquetas": [
+    "China",
+    "Economía",
+    "Inversión"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC Markets",
+     "enlace": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "La inflación minorista de China e India se sitúa por encima de las previsiones del mercado",
+   "resumen": "El índice de precios al consumidor en India subió al 6,17% en noviembre, superando el umbral fijado por el banco central. Esta tendencia inflacionaria incrementa la probabilidad de nuevas alzas en las tasas de interés oficiales durante los próximos meses.",
+   "etiquetas": [
+    "India",
+    "Infl inflación",
+    "Bancos Centrales"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC Markets",
+     "enlace": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html"
+    }
+   ]
+  }
+ ],
+ "uso": {
+  "modelo": "gemini-3.5-flash-lite",
+  "entrada": 9126,
+  "salida": 3529
+ }
+}
