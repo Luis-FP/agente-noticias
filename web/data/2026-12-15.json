@@ -1,8 +1,62 @@
 {
  "fecha": "2026-12-15",
- "generado": "2026-12-15T03:40-05:00",
+ "generado": "2026-12-15T05:58-05:00",
  "panorama": "La cumbre del G20 en Florida cerró marcada por tensiones comerciales, debates sobre la regulación de la inteligencia artificial y el inusual protagonismo diplomático de Rusia. En el plano regional, el gobierno interino de Venezuela anunció un histórico indulto masivo que fue celebrado por Estados Unidos. Mientras tanto, los mercados bursátiles globales sufrieron retrocesos presionados por la incertidumbre tecnológica y las dudas sobre las tasas de interés.",
  "noticias": [
+  {
+   "categoria": "latam",
+   "titulo": "Venezuela anuncia el mayor indulto de su historia a más de mil presos",
+   "resumen": "El gobierno de Venezuela anunció la amnistía y el indulto para más de un millar de personas consideradas presos políticos. Diversas organizaciones confirmaron el inicio de las liberaciones y el traslado de los excarcelados.",
+   "etiquetas": [
+    "Venezuela",
+    "indulto",
+    "presos políticos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "RFI",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUFNuSTlqdjI3ZGJvRnZhblBZNmw0VFN5YU45cTB2ekdyU0xTcVg5M2Fya091Y203Y04xSWVPSXc0ZURpV3pleGQ3eVNFSk9fNnNZZ0dsMlRyR2ZvWktuUk8ybS1sdlhPZzZQdElsX2hTamNReFhXVHVOZkUwcGVKOFpsZ0VNY0NxNTZER0JkbEtyYkJWQVpyOE9nZ2lTMGV6ck1uRGVFdmgtbnA4ZjdRS2RqaExBZ2ExcHlCQ29EbThIYnJDQnVqaDJCSGN0Q1hjd1lfR0Z2ZnpQMF9UVWlGV0JCeFhDQQ?oc=5"
+    },
+    {
+     "nombre": "DW.com",
+     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZy1LNGZIQ3BuRFRKY3FKaVRJTzFidnBTcmQ1ZVZ5cGNMSnlSSEZBRG1sdm81RGhwX3UtWE5TMk1TZ1hMcmwyVUtnbUFPU2MwdVFhLWJ1VklmT0tSTUpUS1F5TDVDVnc4ejhibUFCN1BiN0lSREZ1Tm40TWk5Z09sZHZ5MU00aDNhZE02V0hHcGUzMm9MZmcxeXdqMm1JME9EZHItLW5vVld1S1B1UEtlZ056WdIBswFBVV95cUxQSTBOQWI2VF9BTnZjMDRpcHJpbmJDaFo5a2czQUxtWHlMWGJoRDV5elg0bjJIT25QNnpObk1YT0ozYUdkbm9MRHBfRXV0MFJNUENiSmV2OEJqQVpndEhRNDdjVm8xRHVOLVdNc2FQMWFKOF93dUVxUU8xTGhGTVpVUmlRWmdKUENHUTdrcS0wakJ3cnNTbEpqaVJwV3hRckkyNVRCVEtRb0ZQelVmRjJBajF6Yw?oc=5"
+    },
+    {
+     "nombre": "Euronews.com",
+     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTnUzdTNvWTF1Ql9ObEhQS1BwUnpmV3ZaMUlrT3NSRGtoQWFYWUthZWJGZmJ1cUpTdmhZOEZCVW91dlJGNm12bmZQdDlFWEthRkxQZHp6My1JeURncE5fbi1TdmJzdGNHOGxKS0tkYkNTeXZPT3RqWGJkaDlubHZZQkRmQjJhczNRM3NEZ2tjUDROU0s4ek1IQjE2dWlNWmF2bUdybktaQl9jWHZjeWtnLURvMHlHUDYwSnBIQnhiVTR0cTQ?oc=5"
+    },
+    {
+     "nombre": "Antena 3 Noticias",
+     "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPbTBhRzBWTUVzRVB5R2RXT2k1d1ZuUlhTNW5VU3BIYlVDaEp1bXlQcUJDcUpGb3ptUzJBWmc3QW1zODhiNmwzTjV0YTdHdENpVUxpV3hfaUxsOXFLN2FvdFY3Y3l6U190d05wV1plTlNHekVFN2x2TklaODhkOGR2Ukpud1ZWcGROMkdsNnJBcUNDNmVoSDk2UEN3WEZvbkM4WFhLNEd6X3hVUkVJVGZWTnlrUV82eEFqUnJiMk5Pdk9mVVZ4NmlNU3EyV3ZOa2JiZEFHRzZHSXd3TE05LTNOenpKY0Zqd0lMSHdwMjJQOTVTck8yWVNjYkEwSGNKQ0FhYnNoRzNkVnRHZ9IBigJBVV95cUxNSFFjMG1tbTRHbXdxeWVjQVZWWTZRMHlmSzU5UkxlOHBZdnFBVkZLZ3hHNWdkVWQ1NHI0Z04xb2pxYjdyS3owY3NDRmdiOTFxNVFIU0ctX3pFY2lHQWowX3JWRUxMOVY1d2R5enlSbU5qQzZ3OHNjV0Fzd0t4Y2REYnZuMFlnYjFrR05wWlBrX0VwS0kwR2dHMnB4YlJ5WjlWdVBvRmNUUjM3eEFpTm9aU2JTLVAtaExfZElQLVAxdk1welNQZmZRNzRJWkZpa0NLR0pfTDhnZFlTaEtrQkNYVFVtcjRoTy01X2RENXVaTmtLUUdiZ0EtRWJnRHQzWGNtWG8yZmRkUXpGQQ?oc=5"
+    }
+   ],
+   "ultima_hora": "05:58"
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Los futuros de Wall Street suben impulsados por los sólidos resultados de Oracle",
+   "resumen": "Los mercados bursátiles de Estados Unidos registran avances tras conocerse que los ingresos y beneficios de Oracle superaron las previsiones. Los inversores también permanecen atentos a los próximos datos de inflación.",
+   "etiquetas": [
+    "Wall Street",
+    "Oracle",
+    "bolsa"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Yahoo Finance",
+     "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcjNqTUV6SlZKV2lrVVlvdUszSjJpTzdCVkRjUUdNZTF0cERPek5aZS0wUkEwVWR1Rkd6YlpBVVdfcEdIX0FwQXlCQ0dlOE9nMVo1WjRxTEZNWEdkVURJZktRcng1U3lMSEx5cS14N1N5aDB5d0lEdFFsNmhYWlhkTUxUMGVFd3M3LW9SWVVFc1Nwa1JPWDlNdQ?oc=5"
+    },
+    {
+     "nombre": "Yahoo Finance UK",
+     "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ2RhXzc2TEE5RVpWeEFTMFQwNmtudk96a0lJNXRpN1lQQVVEU0JBTU1PeG5jdjZaMnNMQUR0bW1tWEFfOWw0cVlhSV9BUG01bkZ1VV9WWGc0dGFERE9ibFB6c3BJNkZxY0dYVzBkc1ViZ2dZTFBDVW40U2pHUTlxZ3NSSFExS3I0cGZn?oc=5"
+    },
+    {
+     "nombre": "Yahoo Finance",
+     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN1BrMjVUcC05emFReVdpRGh1cUR0RngweVZkTVY0alhxSk1VeFJKNnJQWHpRajh1T2Rlem92SlRabzJzLXJCRWNDLTRCNzVqT2JueHpKb1lzemcxUWhqUUlVVThhRi04ekI5MGxfNlRBd1lOandDVDY2enExSXI1Q3J5UGVQSENHU2hPcmo2cHRud2xIZTlGWkdnbTFqTjZUV2c?oc=5"
+    }
+   ],
+   "ultima_hora": "05:58"
+  },
   {
    "categoria": "mundo",
    "titulo": "Venezuela anuncia el indulto de más de 1.000 personas vinculadas al conflicto político",
@@ -434,7 +488,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 9126,
-  "salida": 3529
+  "entrada": 4739,
+  "salida": 311
  }
 }
