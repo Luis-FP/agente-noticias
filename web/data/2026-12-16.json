@@ -1,0 +1,356 @@
+{
+ "fecha": "2026-12-16",
+ "generado": "2026-12-16T00:02-05:00",
+ "panorama": "La cumbre del G20 en Florida concluyó marcada por tensiones comerciales, el protagonismo de Vladimir Putin y debates sobre la inteligencia artificial entre Estados Unidos y China. En América Latina, Venezuela avanza con una histórica ola de excarcelaciones y el indulto a más de 700 presos políticos, mientras que en los mercados financieros globales Wall Street sufre caídas arrastrado por el desplome de las acciones tecnológicas y la caída bursátil de Nvidia.",
+ "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "Trump y Xi abordan salvaguardas para la inteligencia artificial en la cumbre del G20",
+   "resumen": "El mandatario estadounidense declaró que podría establecer límites regulatorios a la inteligencia artificial si Pekín también lo acepta. El encuentro bilateral se produjo durante la cumbre del G20 celebrada en Florida.",
+   "etiquetas": [
+    "Donald Trump",
+    "Xi Jinping",
+    "Inteligencia Artificial"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/trump-dice-que-podría-establecer-límites-a-la-ia-si-china-lo-hace/a-80235602?maca=spa-rss-sp-all-1122-rdf"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261216-el-g20-de-trump-un-protagonismo-de-putin-calidez-con-xi-la-desmarcada-de-lula-y-la-indecisi%C3%B3n-sobre-la-ia"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Cuba anuncia el indulto de 709 presos en plena tensión con Estados Unidos",
+   "resumen": "El gobierno de Miguel Díaz-Canel decretó el indulto para 709 sancionados en medio de la grave crisis diplomática con Washington. Organizaciones confirmaron la liberación inicial de varios presos políticos.",
+   "etiquetas": [
+    "Cuba",
+    "Estados Unidos",
+    "Derechos Humanos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/c893rzn12x30o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/mundo/caribe/cuba-anuncia-indulto-presidencial-700_1_2275642.html"
+    },
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/us/2026-12-16/cuba-indulta-a-709-presos-en-medio-de-las-presiones-de-estados-unidos.html"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Rusia y Ucrania realizan su mayor intercambio de prisioneros de la guerra",
+   "resumen": "Ambos países concretaron el canje de 500 prisioneros por bando, como parte de un acuerdo negociado en Abu Dabi que prevé la liberación total de más de 1.700 soldados de cada lado. Esta medida busca distensionar el conflicto armado.",
+   "etiquetas": [
+    "Rusia",
+    "Ucrania",
+    "Guerra"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261216-rusia-y-ucrania-realizan-el-mayor-intercambio-de-prisioneros-desde-el-inicio-de-la-guerra"
+    },
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/rusia-y-ucrania-concretan-primera-fase-de-intercambio-de-prisioneros/a-80234527?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "La declaración final del G20 evita menciones a la guerra en Ucrania",
+   "resumen": "El documento final del encuentro internacional se centró en la inteligencia artificial y los hidrocarburos, omitiendo la crisis ucraniana. La falta de acuerdos ambientales también generó tensiones con Brasil.",
+   "etiquetas": [
+    "G20",
+    "Ucrania",
+    "Geopolítica"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/declaración-final-del-g20-evita-menciones-a-la-guerra-en-ucrania/a-80234789?maca=spa-rss-sp-all-1122-rdf"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261216-informe-desde-miami-trump-cierra-la-cumbre-entre-tensiones-comerciales-y-desaf%C3%ADos-diplom%C3%A1ticos"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Foro Penal confirma la excarcelación de más de 200 presos políticos en Venezuela",
+   "resumen": "El Estado venezolano avanzó en la liberación de detenidos vinculados al conflicto político, incluyendo militares y ciudadanos con doble nacionalidad. Organizaciones de derechos humanos verifican las excarcelaciones tras el decreto de indulto.",
+   "etiquetas": [
+    "Venezuela",
+    "Derechos Humanos",
+    "Política"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Tal Cual",
+     "enlace": "https://talcualdigital.com/noticias/reportan-nueva-tanda-de-excarcelaciones-tras-decreto-de-indulto/"
+    },
+    {
+     "nombre": "Efecto Cocuyo",
+     "enlace": "https://efectococuyo.com/politica/foro-penal-confirma-200-personas-liberadas/"
+    },
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/america/2026-12-15/el-chavismo-avanza-en-la-liberacion-de-todos-los-presos-politicos-con-la-mayor-concesion-desde-el-3-de-enero.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Panamá amplía estado de emergencia por terremoto hasta junio de 2027",
+   "resumen": "El gobierno panameño elevó los fondos autorizados hasta 500 millones de dólares para hacer frente a la contingencia. El monto representa un tope máximo de contratación para la emergencia.",
+   "etiquetas": [
+    "Panamá",
+    "Economía",
+    "Emergencia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/terremoto-panama-amplian-emergencia-junio_1_2275630.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Panamá autoriza contratación excepcional de $23.5 millones para combustible de MiBus",
+   "resumen": "La medida busca garantizar la operatividad del sistema de transporte ante el incremento sostenido en los precios del diésel a nivel nacional durante 2026. La decisión previene afectaciones en el servicio público.",
+   "etiquetas": [
+    "Panamá",
+    "Transporte",
+    "Economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/combustible-mibus-autorizan-contratacion-excepcional-23-5-millones_1_2275641.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Municipio de Panamá recibe autorización para préstamo de 32 millones de balboas",
+   "resumen": "El financiamiento aprobado cuenta con un plazo de 37 meses y una tasa de interés anual del 7,50 por ciento. Los recursos se destinarán a sanear deudas heredadas en la administración local.",
+   "etiquetas": [
+    "Panamá",
+    "Finanzas",
+    "Municipio"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/municipio-panama-podra-adquirir-prestamo-pagar-deuda_1_2275627.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Colombia registra una veintena de muertos en recientes ataques armados",
+   "resumen": "Una masacre en Cauca y un ataque con drones contra militares en Norte de Santander dejaron al menos 20 fallecidos. Los hechos ocurrieron en el marco de la ofensiva gubernamental contra los grupos armados.",
+   "etiquetas": [
+    "Colombia",
+    "Seguridad",
+    "Violencia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-ataques-armados-suman-20-muertos-en-colombia-en-un-violento-fin-de-semana"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Brasil, México y Canadá forman grupo estratégico para impulsar el comercio",
+   "resumen": "La alianza busca fortalecer el intercambio comercial y combatir de manera conjunta la delincuencia transnacional y el narcotráfico. La iniciativa surge en respuesta a las presiones geopolíticas de Estados Unidos.",
+   "etiquetas": [
+    "Brasil",
+    "México",
+    "Canadá"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/us/2026-12-15/brasil-mexico-y-canada-formaran-un-grupo-para-tratar-sobre-comercio-y-lucha-contra-la-delincuencia.html"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "The New York Times firma acuerdo de licencias de inteligencia artificial con Google",
+   "resumen": "El diario estadounidense autorizó el uso de su archivo de artículos para entrenar los modelos de IA de Google durante varios años. El pacto consolida la monetización de contenidos periodísticos en la industria tecnológica.",
+   "etiquetas": [
+    "Google",
+    "The New York Times",
+    "Inteligencia Artificial"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Google ofrece de forma gratuita la función de uso de computadoras en Mac con Gemini",
+   "resumen": "La aplicación de Gemini para macOS permite que la IA ejecute tareas repetitivas en segundo plano desde el escritorio. La herramienta busca automatizar flujos de trabajo cotidianos para los usuarios de Apple.",
+   "etiquetas": [
+    "Google",
+    "Gemini",
+    "Apple"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Allstate confirma que masivo apagón tecnológico fue provocado por ciberataques de IA",
+   "resumen": "La aseguradora estadounidense admitió que incidentes cibernéticos impulsados por inteligencia artificial afectaron sus sistemas operativos. La compañía sigue evaluando el impacto total del suceso en sus operaciones.",
+   "etiquetas": [
+    "Ciberseguridad",
+    "Inteligencia Artificial",
+    "Tecnología"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "La auditora de seguridad de OpenAI Goodfire recauda 200 millones de dólares",
+   "resumen": "La empresa emergente alcanzó una valoración de 2.100 millones de dólares tras su nueva ronda de financiación. Goodfire colabora con OpenAI para analizar y controlar el comportamiento de modelos avanzados de lenguaje.",
+   "etiquetas": [
+    "OpenAI",
+    "Financiación",
+    "Inteligencia Artificial"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Wikipedia enfrenta altos costos operativos por la creciente demanda de infraestructura de IA",
+   "resumen": "La Fundación Wikimedia duplicó sus gastos de hardware debido al impacto del raspado masivo de datos por parte de sistemas de inteligencia artificial. Esta presión operativa afecta el mantenimiento de sus servidores globales.",
+   "etiquetas": [
+    "Wikipedia",
+    "Infraestructura",
+    "Servidores"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Ars Technica",
+     "enlace": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Las acciones de Nvidia acumulan una caída del 50 por ciento en menos de 50 sesiones",
+   "resumen": "El valor bursátil del gigante tecnológico se ha visto presionado por la incertidumbre del mercado y la volatilidad del sector. Los analistas prevén un panorama complejo para la cotización a corto plazo.",
+   "etiquetas": [
+    "Nvidia",
+    "Wall Street",
+    "Acciones"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories"
+    },
+    {
+     "nombre": "AP News",
+     "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcUk4ZHhfOGFCcG5ncmd5Yl8wcVA3cmZoOFVfcVlGa2lVVWlfTFN5UHZ0U3NGNTVDMDJtMlpad0FfZXJ4WUVZTnQxZ3J6WWQyajc0LUY3QVhCaWVCVHlvU3VVZFl0b09UY3BRT21FV2RjTE8tdEdncFhlUmk0WHZPaVdTZndNNXd0WDR3SC01Mm9paGs?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Wall Street borra sus ganancias anuales arrastrado por temores de inflación y tecnología",
+   "resumen": "Los principales índices bursátiles estadounidenses cerraron a la baja presionados por la inestabilidad en grandes empresas tecnológicas y preocupaciones sobre las tasas de interés. Los inversores mantienen cautela ante la política monetaria.",
+   "etiquetas": [
+    "Wall Street",
+    "Dow Jones",
+    "Inflación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Yahoo Finance",
+     "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQWpLQjRWejNxTFBvUVp4RzBvUzNSdVBBZ0ZqYVBOWmUxUDRYME1zcm8tQ0MxaE5ZdGR0MXlBQmdDQUkzN091MWk5b2JwZnc1VG1MMUl2RHE5TTZMYnhtMjJMdHRqb1ljNGJKaVBHX1FGQy1CN1dlcE5NMFhpb0xWOUxVWUR6RlBvQk1ZNW5rRE5vZnEz?oc=5"
+    },
+    {
+     "nombre": "WSJ",
+     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRVB2dGJMVzNrdUpJeC1FWEJBMmN0S3FMbUZTcC1FWUl5aS12UUFuSWxuUGhaME13TVNvTm9FRUJ1bVRRQlF2WjNQYjJmYTNEQjJpeUhPc2ZxNmpnbnlEMG9HWk1OdjA4VUdJbWowWUdCcmxaQnZvMGJOQUdrMDJkeGdMX2l4OEJEWWZCUjVPQTJrYnhNaUdueVVrSjk0RFgxWWc?oc=5"
+    },
+    {
+     "nombre": "Eurasia Business News",
+     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVnVmOE9RbzhaTjVZVW1TdVVLS0w5cHJnWlpGS25zMmk4Uk50aXVQMkZITUdPSjFkUGtLMnA5Y3V4cDd4TWhhUnZfYURaRDVfRjMxc003UnBFajN1TkowQmRoR0wwYzFxdmdrQlIwc1dHNVNxM3Q1VXNUMG1hckVCenUzaGlQV0trRllVTlY0UEd3U08yVEpMS3ZJaThobDRjdlA4d1JSY0trWWlWS3E2UHBXUlgzc2dxeDB2dFdSUG1jYVFJTU9NcDNMUkQ3ZFN0RXB0NGdVU2l5NFlBeUVzanBkWWdhQUs1dTJCSVNB?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "La SEC otorga luz verde a WisdomTree para la tokenización de un fondo cotizado",
+   "resumen": "El regulador estadounidense emitió un dictamen favorable para que la firma avance con la emisión en formato de fichas digitales de un ETF bursátil principal. Esto representa un avance para la adopción de activos digitales regulados.",
+   "etiquetas": [
+    "SEC",
+    "Tokenización",
+    "Finanzas"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Los precios mayoristas en Estados Unidos caen un 0,1 por ciento en noviembre",
+   "resumen": "La inflación mayorista mostró una ligera moderación mensual, aunque la subyacente registró un incremento del 0,4 por ciento. Los datos reflejan presiones persistentes en ciertos sectores de la economía estadounidense.",
+   "etiquetas": [
+    "Inflación",
+    "Economía",
+    "Estados Unidos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC Markets",
+     "enlace": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+    }
+   ]
+  }
+ ],
+ "uso": {
+  "modelo": "gemini-3.5-flash-lite",
+  "entrada": 9810,
+  "salida": 2723
+ }
+}
