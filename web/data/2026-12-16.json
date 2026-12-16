@@ -1,8 +1,58 @@
 {
  "fecha": "2026-12-16",
- "generado": "2026-12-16T00:02-05:00",
+ "generado": "2026-12-16T16:54-05:00",
  "panorama": "La cumbre del G20 en Florida concluyó marcada por tensiones comerciales, el protagonismo de Vladimir Putin y debates sobre la inteligencia artificial entre Estados Unidos y China. En América Latina, Venezuela avanza con una histórica ola de excarcelaciones y el indulto a más de 700 presos políticos, mientras que en los mercados financieros globales Wall Street sufre caídas arrastrado por el desplome de las acciones tecnológicas y la caída bursátil de Nvidia.",
  "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "India y la UE firman un megaacuerdo comercial",
+   "resumen": "La Unión Europea y la India sellaron este miércoles en Bruselas un histórico acuerdo de libre comercio tras casi dos décadas de negociaciones. El pacto conecta el 25 % del PIB mundial y abarca a unos 2.000 millones de ciudadanos.",
+   "etiquetas": [
+    "India",
+    "Unión Europea",
+    "comercio internacional"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/europa/20261216-india-y-la-ue-sellan-la-madre-de-todos-los-acuerdos-un-pacto-que-conecta-el-25-del-pib-mundial"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261216-india-y-la-ue-firman-un-megaacuerdo-comercial-que-representa-el-25-del-pib-mundial"
+    }
+   ],
+   "ultima_hora": "16:54"
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Wall Street rebota impulsado por valores tecnológicos",
+   "resumen": "La bolsa de Nueva York cerró al alza con un repunte liderado por los principales valores tecnológicos. Este movimiento rompió una racha negativa de cinco sesiones consecutivas en los índices estadounidenses.",
+   "etiquetas": [
+    "Wall Street",
+    "tecnología",
+    "mercados"
+   ],
+   "fuentes": [
+    {
+     "nombre": "marketscreener.com",
+     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNazFOcTJtQWdDX1cycWhmWWNvcWxqZ1dGbkdpOWFLS1BXTzFHalNxTnd4b0QydC1vVXZlcXdNY2hzQllMZ0V2bV9TOUlXOHUteGt0S3RuZUxwNGVxejhkMHAtX24xa1NVaU91dnVIYUlmN2pTaEIzYm9RalU0OGF3X3BSS05IR3IzLWd1ZTJ0QW9WSk44aVpaM2pQUHFZWWdKRmEzaGllQjhXWlFUS0gySUpmTQ?oc=5"
+    },
+    {
+     "nombre": "Reuters",
+     "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5"
+    },
+    {
+     "nombre": "WSJ",
+     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDJyU3dWTGtXUjNRYVhmSXdUMGotOE9sNTBUU0lvM2FoWUZjYk1KTjB0Q1NNdlBwdTNfVG9NcEtpSXpMOV80LTE1S2JZUzdGOUFCclFkRnFfNFF2UmV0MTZCTHlRRlVkSFRtOERmcTh1U0oxd2ZCYXVZU2tiYzlzVThhSkIzOEhBOWJaMWhiTUIwOUpxR0pMcldzcFpZMTh4R1V2M21FN2t2aEVNQnM0UXlR?oc=5"
+    },
+    {
+     "nombre": "Idaho State Journal",
+     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQUJmNWhIckcyeVlNMXJENkFMZXdYZFA0dUFFRHVxY2NFT0VGV0Z4R3BvbFJDZjYyUFJqZ2dhNE5YLThZVzZzWjBxLWV0aWlNU1lKUGlWRmE5SW1faExPa1RhdHktM0xVelR1ZUNzSmt5VHNQUFNxSHRWV0V4TUZXTGM0RzBybEhPWm1EaXM5Z01HS3pBSlRPcFZDYjY3Zk5wQ0RrYzF5QU14YmN0cmNIQkxkYUNuWlQ0alBsUEF3U09VZjdpZUpWcDY5ZWYtTjFTOUdWVmRLTWczMnlJUGw3eHBpLWhWRkd3RmtBZEw5NkVfQQ?oc=5"
+    }
+   ],
+   "ultima_hora": "16:54"
+  },
   {
    "categoria": "mundo",
    "titulo": "Trump y Xi abordan salvaguardas para la inteligencia artificial en la cumbre del G20",
@@ -350,7 +400,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 9810,
-  "salida": 2723
+  "entrada": 9339,
+  "salida": 222
  }
 }
