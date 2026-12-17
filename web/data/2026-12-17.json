@@ -1,8 +1,87 @@
 {
  "fecha": "2026-12-17",
- "generado": "2026-12-17T13:37-05:00",
+ "generado": "2026-12-17T18:02-05:00",
  "panorama": "Los mercados bursátiles globales repuntan con fuerza impulsados por el sector tecnológico y de semiconductores, mientras la Unión Europea sanciona a TikTok con una multa multimillonaria por diseño adictivo. En el ámbito internacional, la Corte Penal Internacional emite órdenes de arresto contra altos mandos militares venezolanos y el Congreso de EE.UU. desafía a la Casa Blanca en torno a los archivos de Epstein.",
  "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "El Congreso de EE.UU. anula el veto de Trump a la ley del caso Epstein",
+   "resumen": "Ambas cámaras del Congreso estadounidense desactivaron el veto del presidente Donald Trump a la iniciativa legal de transparencia. La nueva normativa obliga al gobierno a divulgar más archivos relacionados con el fallecido delincuente sexual Jeffrey Epstein.",
+   "etiquetas": [
+    "Caso Epstein",
+    "Congreso EE.UU.",
+    "Veto presidencial"
+   ],
+   "fuentes": [
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/ee-uu-congreso-anula-veto-de-trump-a-nueva-ley-sobre-el-caso-epstein/a-80260107?maca=spa-rss-sp-all-1122-rdf"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261217-proyecto-de-ley-sobre-el-caso-epstein-la-c%C3%A1mara-de-representantes-logra-anular-el-veto-de-trump"
+    },
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
+    }
+   ],
+   "ultima_hora": "18:02"
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Wall Street experimenta fuerte repunte impulsado por el sector tecnológico",
+   "resumen": "Los principales índices bursátiles de Estados Unidos registraron este jueves una de sus mejores jornadas del año con fuertes alzas. El avance estuvo liderado por el repunte cercano al 12 por ciento en las acciones de Nvidia y un fuerte impulso en valores tecnológicos.",
+   "etiquetas": [
+    "Wall Street",
+    "Nvidia",
+    "Bolsa de valores"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Motley Fool",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNY0R0Ty1MT2I1V09ZenBLRmd3Q3NsR0NGN0xBVXVETmF1MUN5N2w1SU16MXM3V1E4ZHVLTVM1VG5ZU3R4enZSaFNMNGFNYklBZXYtOFpYM3NpMmZNb1R3dmJsQ1FnQUlUb3hUZlV6OW5QcEJhVTM1YkNlenN0d2d3b2JiZTlqV3U1TDVUb2h2OGFYaEdjNEQ0Q0pFOEIyaHVxbURXdk9EUk1TMWx6M0tUUUEwT0UxTnhEN0JGRE93U09LQ2xrS3FTdUlEUkVjZ0ZoVmYwTUVXSzJzcDhrRzROeENCVHRaUHctMERhV1pocHM?oc=5"
+    },
+    {
+     "nombre": "Reuters",
+     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5"
+    },
+    {
+     "nombre": "Yahoo! Finance Canada",
+     "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaGJUelctd2dTbWJJMzVtME9wUVZQSmwwVkptV2UyQlJueGdCMUhSREpjaTlvdVpSVGIxVFM2c1RleFpoNTFtWkE2a0JpRllPNngxRDM5WEFPeUhVOXJwYV9iS3dmVUM2QlRpNkhOeE0yMW9aRENMd3FNX3BSMDVQV1I4NmQ?oc=5"
+    },
+    {
+     "nombre": "Post Register",
+     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQb3JvSEhseXFZMm5UZHl5dG1qWFd2aVV0ekpiNU9GRGlFS1FnYW9mOS1hdnIxVGZkcGRQVzQ3UEV0aXBOWmhyWE5jOGcyUkRIMHlodjF0c0hTU1hraXM3VThKaktWcmZCaEhESVFJOWdfZ1JpMFo5dFBuM0hYcnhTVDdydjdiUlFfT3VoZk9HcmRoSC1OUVkxLVYxUVNqVGtPaVhEckpjWHVEdEFUS3FsdWpUVDNfMFJjWDZNcjVHLWFxX1lmQ3NqRGUySktzREJMMy1VNUg5WFExZy1WcnhEeGNn?oc=5"
+    },
+    {
+     "nombre": "hngnews.com",
+     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSFViX1NqVURDM2FOV0t5SnJ3eksxX3BjRTNablRkLUowRG1NVTQ0Z0RJUThhUVBhNkFPNFpMNHFuc3V2b21KYS04dzRQVE10QzE4VnlrY2ZSamV0cjVXdVo0U3FfMjJBNGZkMDd2TWN3SmdTZE9rYzFJaGFnekhwSXRoWVNtYWpXZnhTLUtDRjBnajZCRGEtazRpYmZkb3FLZktJV2ZqdnpIQVNpNEFiT2NGYmJ4NTdkdzV6TzhCX1VmRklRMmtCeGdndlFPeWFBMzJqSUoxQVJQUQ?oc=5"
+    }
+   ],
+   "ultima_hora": "18:02"
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "La Unión Europea sanciona a TikTok con multa multimillonaria",
+   "resumen": "Las autoridades europeas impusieron una sanción histórica de dos mil millones de dólares a la plataforma de videos cortos bajo la estricta ley de servicios digitales. La empresa tecnológica adelantó que apelará el fallo emitido por los reguladores de la Unión Europea.",
+   "etiquetas": [
+    "TikTok",
+    "Unión Europea",
+    "Regulación tecnológica"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Ars Technica",
+     "enlace": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/"
+    }
+   ],
+   "ultima_hora": "18:02"
+  },
   {
    "categoria": "mundo",
    "titulo": "La CPI emite órdenes de arresto contra altos mandos militares de Venezuela",
@@ -388,7 +467,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 8529,
-  "salida": 241
+  "entrada": 7569,
+  "salida": 424
  }
 }
