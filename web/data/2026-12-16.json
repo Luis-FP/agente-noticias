@@ -1,8 +1,50 @@
 {
  "fecha": "2026-12-16",
- "generado": "2026-12-16T16:54-05:00",
+ "generado": "2026-12-16T21:46-05:00",
  "panorama": "La cumbre del G20 en Florida concluyó marcada por tensiones comerciales, el protagonismo de Vladimir Putin y debates sobre la inteligencia artificial entre Estados Unidos y China. En América Latina, Venezuela avanza con una histórica ola de excarcelaciones y el indulto a más de 700 presos políticos, mientras que en los mercados financieros globales Wall Street sufre caídas arrastrado por el desplome de las acciones tecnológicas y la caída bursátil de Nvidia.",
  "noticias": [
+  {
+   "categoria": "latam",
+   "titulo": "Congreso de Argentina aprueba reforma electoral de Milei",
+   "resumen": "La Cámara de Diputados aprobó la reforma electoral impulsada por Javier Milei. La normativa suspende las elecciones primarias (PASO) para 2027 e introduce cambios en la financiación y las candidaturas.",
+   "etiquetas": [
+    "Argentina",
+    "Javier Milei",
+    "reforma electoral"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/argentina/2026-12-16/el-congreso-argentino-aprueba-la-reforma-electoral-de-milei-no-mas-primarias-y-campanas-con-dinero-privado.html"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261217-informe-desde-buenos-aires-milei-logra-aprobar-su-reforma-electoral"
+    }
+   ],
+   "ultima_hora": "21:46"
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Cuatro cascos azules mueren por disparos de Israel en Siria",
+   "resumen": "Un ataque de artillería israelí contra una posición de la ONU en los Altos del Golán dejó cuatro cascos azules nepalíes muertos. Israel atribuyó el trágico incidente a un error.",
+   "etiquetas": [
+    "Israel",
+    "Siria",
+    "ONU"
+   ],
+   "fuentes": [
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/c67422ldpxw3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261217-ataque-israel%C3%AD-en-siria-deja-cuatro-cascos-azules-de-la-onu-muertos"
+    }
+   ],
+   "ultima_hora": "21:46"
+  },
   {
    "categoria": "mundo",
    "titulo": "India y la UE firman un megaacuerdo comercial",
@@ -400,7 +442,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 9339,
-  "salida": 222
+  "entrada": 6885,
+  "salida": 284
  }
 }
