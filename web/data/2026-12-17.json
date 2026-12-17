@@ -1,8 +1,70 @@
 {
  "fecha": "2026-12-17",
- "generado": "2026-12-17T12:13-05:00",
+ "generado": "2026-12-17T13:37-05:00",
  "panorama": "Los mercados bursátiles globales repuntan con fuerza impulsados por el sector tecnológico y de semiconductores, mientras la Unión Europea sanciona a TikTok con una multa multimillonaria por diseño adictivo. En el ámbito internacional, la Corte Penal Internacional emite órdenes de arresto contra altos mandos militares venezolanos y el Congreso de EE.UU. desafía a la Casa Blanca en torno a los archivos de Epstein.",
  "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "La CPI emite órdenes de arresto contra altos mandos militares de Venezuela",
+   "resumen": "La Corte Penal Internacional hizo públicas las órdenes de detención contra Alexander Granko Arteaga e Iván Hernández Dala por crímenes de lesa humanidad. La oposición exigió al Estado venezolano su entrega inmediata a la justicia internacional.",
+   "etiquetas": [
+    "CPI",
+    "Venezuela",
+    "Derechos Humanos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-la-cpi-publica-sus-primeras-%C3%B3rdenes-de-arresto-contra-militares-venezolanos-por-cr%C3%ADmenes-de-lesa-humanidad"
+    },
+    {
+     "nombre": "Tal Cual",
+     "enlace": "https://talcualdigital.com/noticias/laboratorio-de-paz-pide-entregar-a-granko-arteaga-y-hernandez-dala-ante-la-cpi/"
+    },
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/america/2026-12-17/los-dos-jefes-de-la-inteligencia-chavista-senalados-por-torturas-resisten-en-el-gobierno-de-delcy-rodriguez-en-venezuela.html"
+    },
+    {
+     "nombre": "Efecto Cocuyo",
+     "enlace": "https://efectococuyo.com/politica/oposicion-avance-transicion-ordenes-arresto-granko-hernandez-dala/"
+    },
+    {
+     "nombre": "Tal Cual",
+     "enlace": "https://talcualdigital.com/noticias/oposicion-pide-detener-a-granko-y-hernandez-dala-deben-ser-entregados-a-la-cpi/"
+    },
+    {
+     "nombre": "| International Criminal Court",
+     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMXBIQzRuV3VrRTZxZjBseG5neWJ2NDE4dW03ekdNUVdaU0Jrd2NDYUtyNWI5Zko4VzgtemU4WllFMHo1Rks5UlhXdDB0MlZjQkdZQ2dwdFpiUHppN0U4S2dsZXJocXFxT1JFQmFhNWxrMlNhWENWbjVmUmFITVNHWXY5NmtTdXhOLUVJcFJhTFFlb01qU1I2ZFBfSkt3QlBrem5oLVV2cHVhR3BycXBIZ1ROSFFhWmFEZmk0eHZsMWlCZ2YzVWRIVHBR?oc=5"
+    },
+    {
+     "nombre": "Efecto Cocuyo",
+     "enlace": "https://efectococuyo.com/la-humanidad/ivan-hernandez-dala-el-presidente-de-cantv-y-exjefe-de-contrainteligencia-requerido-por-la-cpi/"
+    }
+   ],
+   "ultima_hora": "13:37"
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "La Unión Europea multa a TikTok con 1.910 millones de euros",
+   "resumen": "La Comisión Europea sancionó a la plataforma por no evaluar adecuadamente el impacto perjudicial de su diseño adictivo en los usuarios. La medida se enmarca en la aplicación de las normativas de protección en línea del bloque comunitario.",
+   "etiquetas": [
+    "TikTok",
+    "Union Europea",
+    "Multa"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features"
+    },
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/empresas-y-economia/comision-europea-multa-a-tiktok-1-910-millones-euros-diseno-adictivo-su-app"
+    }
+   ],
+   "ultima_hora": "13:37"
+  },
   {
    "categoria": "mundo",
    "titulo": "La CPI ordena arrestar a dos altos mandos militares venezolanos",
@@ -326,7 +388,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 9785,
-  "salida": 2445
+  "entrada": 8529,
+  "salida": 241
  }
 }
