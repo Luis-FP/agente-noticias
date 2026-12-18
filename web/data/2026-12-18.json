@@ -1,8 +1,59 @@
 {
  "fecha": "2026-12-18",
- "generado": "2026-12-18T11:46-05:00",
+ "generado": "2026-12-18T13:21-05:00",
  "panorama": "La jornada global destaca por el avance legislativo en el Congreso de Estados Unidos para exigir la divulgación de los documentos del caso Epstein pese al rechazo presidencial, mientras los mercados financieros reaccionan a los datos de inflación impulsados por la inteligencia artificial y la política monetaria. En América Latina, Chile reestructura su gabinete económico en un contexto de alto desempleo y Venezuela experimenta movimientos políticos y liberaciones recientes.",
  "noticias": [
+  {
+   "categoria": "latam",
+   "titulo": "Excarcelan con medidas cautelares a Brenda Velásquez en Venezuela",
+   "resumen": "La opositora Brenda Velásquez fue excarcelada con medidas cautelares tras permanecer casi 11 meses detenida. Enfrenta cargos por terrorismo desde enero de 2026 por reenviar un mensaje de WhatsApp.",
+   "etiquetas": [
+    "Venezuela",
+    "derechos humanos",
+    "excarcelaciones"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Efecto Cocuyo",
+     "enlace": "https://efectococuyo.com/la-humanidad/excarcelan-con-medidas-cautelares-a-brenda-velasquez-tras-casi-11-meses-detenida-en-la-crisalida/"
+    }
+   ],
+   "ultima_hora": "13:21"
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "AdvancedMD sufre caída masiva de su software médico por ciberseguridad",
+   "resumen": "AdvancedMD sacó de línea su software de gestión sanitaria utilizado por 65.000 proveedores debido a un problema de seguridad. El apagón interrumpió el acceso a historiales de pacientes, recetas electrónicas y telesalud.",
+   "etiquetas": [
+    "ciberseguridad",
+    "salud",
+    "software"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+    }
+   ],
+   "ultima_hora": "13:21"
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Las acciones de Micron caen ante previsiones tibias de Wall Street",
+   "resumen": "Los títulos de Micron sufrieron un retroceso en el mercado bursátil después de que Wall Street calificara sus proyecciones financieras como poco convincentes. Los inversores reaccionaron con cautela ante el informe de la compañía.",
+   "etiquetas": [
+    "Micron",
+    "Wall Street",
+    "acciones"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Yahoo Finance",
+     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYUtkWnRsQVRESUdLWG5ma2R0NVhZTWtKU1YxYTZnVEJ6Nzk5ZUxFbUczVU5nSDBnc3hENGdYT3oxdExadndmTUdJN2RSZnd0RVZhalBCT3lsVzVMS05xUl9jQXJRNEhfTzBJbk5VbjJfT0VuOXk4eUh4RHBZRm5hSlhhRm5TV29DWFhUT2NxeG80eVh1WGtwaXlZVXdDMXIwRnJMUElBcXJObV81dDBjTlNOay1FVWFZMXZVa2s4ZFF3SktyOGVfSmJ2SlctdFdQ?oc=5"
+    }
+   ],
+   "ultima_hora": "13:21"
+  },
   {
    "categoria": "mundo",
    "titulo": "El Congreso de EE.UU. anula el veto de Trump a la ley de archivos de Epstein",
@@ -322,7 +373,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 9115,
-  "salida": 2629
+  "entrada": 7577,
+  "salida": 427
  }
 }
