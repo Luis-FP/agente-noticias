@@ -1,0 +1,328 @@
+{
+ "fecha": "2026-12-18",
+ "generado": "2026-12-18T11:46-05:00",
+ "panorama": "La jornada global destaca por el avance legislativo en el Congreso de Estados Unidos para exigir la divulgación de los documentos del caso Epstein pese al rechazo presidencial, mientras los mercados financieros reaccionan a los datos de inflación impulsados por la inteligencia artificial y la política monetaria. En América Latina, Chile reestructura su gabinete económico en un contexto de alto desempleo y Venezuela experimenta movimientos políticos y liberaciones recientes.",
+ "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "El Congreso de EE.UU. anula el veto de Trump a la ley de archivos de Epstein",
+   "resumen": "El Congreso estadounidense anuló el veto impuesto por Donald Trump a la legislación que exige publicar los archivos del caso Epstein. El mandatario había argumentado que la norma exponía la privacidad de las víctimas, pero los legisladores insistieron en la transparencia.",
+   "etiquetas": [
+    "Estados Unidos",
+    "Donald Trump",
+    "Caso Epstein"
+   ],
+   "fuentes": [
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/ck0533rq9zdyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/c6jd770yndrmo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Alemania refuerza sus servicios de inteligencia ante amenazas híbridas",
+   "resumen": "El Bundesrat alemán aprobó una reforma para ampliar las competencias de los servicios de inteligencia y frenar ataques híbridos, sabotajes y espionaje. Además, la cámara alta creó un grupo de trabajo para estudiar la posible ilegalización del partido ultraderechista AfD.",
+   "etiquetas": [
+    "Alemania",
+    "Inteligencia",
+    "AfD"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-18/alemania-amplia-las-competencias-de-sus-servicios-de-inteligencia.html"
+    },
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/alemania-bundesrat-aprueba-examinar-una-ilegalización-de-afd/a-80261619?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "La economía iraní se contrae un 10% en medio de tensiones bélicas",
+   "resumen": "La economía de Irán registró una fuerte contracción del 10,8% en medio del bloqueo naval y las sanciones estadounidenses. La caída se vio lastrada principalmente por el desplome en la extracción de petróleo y gas natural debido a la guerra.",
+   "etiquetas": [
+    "Iran",
+    "Economia",
+    "Petroleo"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/economía-iraní-se-contrae-un-10-8-en-seis-meses-en-plena-guerra/a-80260975?maca=spa-rss-sp-all-1122-rdf"
+    },
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/cqpv9744nygdo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Japón incrementa su gasto en defensa y evalúa adquirir submarinos nucleares",
+   "resumen": "El Gobierno de Japón modificó sus políticas de seguridad para elevar el gasto militar y abrir la puerta a la compra de submarinos de propulsión nuclear. La medida se adopta a pesar de las advertencias emitidas por Pekín y Pyongyang.",
+   "etiquetas": [
+    "Japon",
+    "Defensa",
+    "Geopolitica"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-18/japon-eleva-el-gasto-en-defensa-y-abre-la-puerta-a-adquirir-submarinos-de-propulsion-nuclear.html"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Estados Unidos prohíbe la importación de vehículos chinos por 15 años",
+   "resumen": "El Congreso estadounidense aprobó una prohibición de al menos 15 años para la importación de carros procedentes de China. El Gobierno chino respondió instando a Estados Unidos a respetar los principios del libre mercado.",
+   "etiquetas": [
+    "Estados Unidos",
+    "China",
+    "Comercio"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/congreso-de-ee-uu-aprueba-prohibición-para-importar-carros-chinos/a-80260461?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "El presidente chileno Kast remodela su gabinete ante el desempleo",
+   "resumen": "Gabriel Kast realizó su cuarto cambio de ministros en nueve meses debido a la contracción económica y una tasa de desempleo del 10%. Figuras de la derecha tradicional asumieron las carteras de Trabajo y Economía con el mandato de reactivar el empleo.",
+   "etiquetas": [
+    "Chile",
+    "Economia",
+    "Empleo"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/chile/2026-12-18/kast-realiza-su-cuarto-cambio-de-gabinete-en-nueve-meses-entran-dos-politicos-de-la-derecha-tradicional-al-equipo-economico.html"
+    },
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/mundo/kast-reforma-gabinete-medio-estancamiento-chile_1_2276008.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "El Canal de Panamá aporta más de 3.700 millones al Tesoro Nacional",
+   "resumen": "La administración del Canal de Panamá entregó 3.726 millones de dólares en aportes directos al Tesoro Nacional durante el año fiscal 2026. Estos ingresos récord reflejan el rendimiento financiero de la vía interoceánica.",
+   "etiquetas": [
+    "Panama",
+    "Canal de Panama",
+    "Economia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Mundo Marítimo",
+     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcUg4ZFdjbUtmXzI0RDJ1TWVselNha0FvTHgybVpSUld2OUJzMm01anU1WTVFQ2stQ1RoX0FrdXhhZTM2bmlwZk5UVW5rWWZUQzI1X1R4UEZ0NjA0WG9rRWpIZlczbUdmWG9yUkFRUzRwQlRjZzhvVVZaREtacnpTX2NhMUFjYVhuaURPM3JRMHFCLVpLNXAxTVU5b0FROU9CNWFEclBhN0ctdHJWZko4djVyX3VoQjVRZFRfeDdn?oc=5"
+    },
+    {
+     "nombre": "Infobae",
+     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMWg2aEhXN1lVTTRxVmdfcWZCUjh2cUJGckhid1hDVnllalV1Vkk5NkVQNkJBSHVBQTFyODItUFYxNDk5MTRRWkl4ZTJhYnNPc0hoVTlsZ1RUdGtMZlc4dHdlazhmbnM2LVdLS19UR09zWkFub1Z4T05YLVdla1phMUpGSkRZNHZCQy11WTFFam5qRUlnRENLRm9HV0xPNGtIUjhjdzF2OUE5dzhEVFY3bWNOVEtLaUJrZjlhTHBnb03SAdsBQVVfeXFMTS1ManBTRnp1YVZCZ1BGYWQ4ZFZvSW5Zc3YtWUNyX0k4Y3pHVk0tV2tnQ1BRRWlqZ0ptc1U5OUZwdzFQLTk5akZLc1ZiV2pLeU1WazV6dzd0TlVWd1Bia2pUTEVuOWRKZXFzYkYySjBnblBvMzE4b3hyNEV5am9PVDYxandKdGQydGFFbldtZEtyZHNoODlhbW1jNkFSLVFLY2IyQnlwcVZLTnhwMl81Z2xFMUJzbXNSZnpnV2Z3dXdkNUhvN0VGdXIwZUNrTmREaV9MczVoVmRIZHlJ?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Milei recibe respaldo financiero de EE.UU. para su campaña electoral",
+   "resumen": "El presidente argentino regresó de Estados Unidos con apoyo financiero de la administración estadounidense para su campaña electoral. Washington considera a Argentina una pieza clave para asegurar influencia y acceso a recursos naturales en la región.",
+   "etiquetas": [
+    "Argentina",
+    "Estados Unidos",
+    "Elecciones"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/argentina/2026-12-18/milei-regresa-de-estados-unidos-con-el-apoyo-financiero-de-trump-para-la-campana-electoral.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Soldado de EE.UU. espera veredicto por apostar sobre la captura de Maduro",
+   "resumen": "Un jurado en Estados Unidos deliberará sobre un militar acusado de utilizar información confidencial para ganar 400.000 dólares en apuestas sobre la captura de Nicolás Maduro. El Departamento de Justicia calificó el uso de datos reservados como un delito financiero.",
+   "etiquetas": [
+    "Estados Unidos",
+    "Venezuela",
+    "Justicia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/us/2026-12-18/el-soldado-de-ee-uu-acusado-de-lucrarse-con-apuestas-sobre-la-captura-de-nicolas-maduro-espera-el-veredicto-del-jurado.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Guatemala enfrenta una crisis agrícola severa por los efectos de El Niño",
+   "resumen": "El Gobierno de Guatemala reconoció que la sequía derivada del fenómeno de El Niño afectó a 570.000 familias y dañó 300.000 hectáreas. Las autoridades solicitaron fondos extraordinarios para reforzar los programas de asistencia en 2027.",
+   "etiquetas": [
+    "Guatemala",
+    "Agricultura",
+    "Clima"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/guatemala/2026/10/17/gobierno-de-guatemala-reconoce-que-la-crisis-por-el-nino-carece-de-precedentes-en-76-anos-y-afecta-a-570000-familias-y-dana-300000-hectareas/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Google lanza Gemini Helium para abaratar costes de programación",
+   "resumen": "Google presentó Gemini Helium, un modelo de inteligencia artificial ligero diseñado para reducir hasta en un 30% los costes en tareas de programación. La nueva herramienta destaca por ofrecer mayor eficiencia utilizando un menor número de tokens.",
+   "etiquetas": [
+    "Google",
+    "Inteligencia Artificial",
+    "Gemini"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Ars Technica",
+     "enlace": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
+    },
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "OpenAI incorpora chat de video en directo a ChatGPT",
+   "resumen": "OpenAI anunció la integración de una función de video en directo en ChatGPT para los usuarios. Esta capacidad multimedia está respaldada por el nuevo modelo técnico de la compañía.",
+   "etiquetas": [
+    "OpenAI",
+    "ChatGPT",
+    "Inteligencia Artificial"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Apple y Micron cierran un acuerdo de 8.500 millones para memoria local",
+   "resumen": "Apple y Micron anunciaron una alianza millonaria para asegurar la producción de memoria en territorio estadounidense destinada a los dispositivos de Apple. La fabricación de estos componentes comenzará oficialmente en 2028.",
+   "etiquetas": [
+    "Apple",
+    "Micron",
+    "Tecnologia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Ars Technica",
+     "enlace": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Counterpoint prevé millones de móviles con RAM reacondicionada para 2027",
+   "resumen": "Un informe de Counterpoint señala que alrededor de 50 millones de teléfonos inteligentes utilizarán memoria RAM reacondicionada en 2027. Esta tendencia busca reducir costes y fomentar la economía circular en la industria móvil.",
+   "etiquetas": [
+    "Smartphones",
+    "Hardware",
+    "Sostenibilidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/moviles/50-millones-moviles-tendran-ram-reacondicionada-2027-sabes-que"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "La Reserva Federal advierte que la IA podría exigir tipos de interés más altos",
+   "resumen": "El presidente de la Fed de Nueva York, John Williams, señaló que la alta demanda energética y económica impulsada por la inteligencia artificial podría generar presiones inflacionarias. Esto obligaría a mantener tipos de interés elevados en el mercado.",
+   "etiquetas": [
+    "Reserva Federal",
+    "Inflacion",
+    "Inteligencia Artificial"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Las acciones de Micron caen ante el temor de que el ciclo de memoria alcance su techo",
+   "resumen": "Micron registró descensos en su cotización bursátil a pesar de reportar sólidos pronósticos de ingresos trimestrales vinculados a la demanda de infraestructura de IA. Los inversores mantienen el escepticismo sobre la sostenibilidad a largo plazo del auge de chips.",
+   "etiquetas": [
+    "Micron",
+    "Bolsa",
+    "Semiconductores"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories"
+    },
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "El precio del petróleo Brent se mantiene cerca de los 90 dólares",
+   "resumen": "Los precios del crudo Brent se mantuvieron firmes alrededor de los 90 dólares por barril ante el incremento de ataques a petroleros en Oriente Medio. La situación genera preocupación por posibles interrupciones en el suministro global de energía.",
+   "etiquetas": [
+    "Petroleo",
+    "Mercados",
+    "Energia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Japón eleva los tipos de interés a máximos de tres décadas",
+   "resumen": "El Banco de Japón incrementó los tipos de interés hasta un nuevo máximo de 31 años mientras la inflación subyacente continúa acelerándose. La medida refleja el cambio en la política monetaria del país asiático frente a las presiones de precios.",
+   "etiquetas": [
+    "Japon",
+    "Tipos de interes",
+    "Economia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC Markets",
+     "enlace": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+    }
+   ]
+  }
+ ],
+ "uso": {
+  "modelo": "gemini-3.5-flash-lite",
+  "entrada": 9115,
+  "salida": 2629
+ }
+}
