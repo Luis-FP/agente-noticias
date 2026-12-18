@@ -1,8 +1,75 @@
 {
  "fecha": "2026-12-18",
- "generado": "2026-12-18T13:21-05:00",
+ "generado": "2026-12-18T18:03-05:00",
  "panorama": "La jornada global destaca por el avance legislativo en el Congreso de Estados Unidos para exigir la divulgación de los documentos del caso Epstein pese al rechazo presidencial, mientras los mercados financieros reaccionan a los datos de inflación impulsados por la inteligencia artificial y la política monetaria. En América Latina, Chile reestructura su gabinete económico en un contexto de alto desempleo y Venezuela experimenta movimientos políticos y liberaciones recientes.",
  "noticias": [
+  {
+   "categoria": "latam",
+   "titulo": "Venezuela publica lista de indultos y excarcela a más de 200 presos políticos",
+   "resumen": "El gobierno de Venezuela publicó un decreto con más de 1.000 indultos presidenciales, incluyendo a figuras clave de la oposición y del diálogo. Organismos independientes han contabilizado la liberación efectiva de al menos 238 presos políticos tras la medida.",
+   "etiquetas": [
+    "Venezuela",
+    "indulto",
+    "presos políticos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El Nuevo Herald",
+     "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZHNSajVaQnlpWTZCLUh3WmhpWldLM1Bab0FKSjFtTUZYQlVOX0Z1aUh3aDVmTUFscEZ1YW0zeVp3ZVZwMDUyU2xhOThvbDltMkxUbGpDTVpKdTVxTTlRX1Z6bXBrS0VFZGtMeXpLTDVyOFZXNzBVMzNMb3Bqai1Od3kwNDRqSEdqV2k3M3J4emhJd9IBkgFBVV95cUxOczZaVUZpVG9NbEZJQmVoOXBLVUNzVm9BMFIyRUdSaHlnZm13NjlscjlsS2R6NmZJaTdkYWZHUmtadHhENTNEMlg4bWx3eHFneVZXYnlqOEZobWkxd0Z6ZnE4UTNTelNRU2RsRW5ka2lDaTg5aWZ6SFdCLWh0MVE5NHJhM0p5Yk9BR3N6VFpoWDAtUQ?oc=5"
+    },
+    {
+     "nombre": "La Radio del Sur",
+     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeHVUQURuTzJyb0pBYzEwNGVtd3lRQkdhNnVxRGdDUDlWQm9JRWQ0S191ekR1YVpBQ1ZwQTRCNlRENndMRms1SHdEVUpQUjZoT0Fra3dvQ0ZXSjlsY0Y3aG51bXVUak5NdEtsckpmMlNZaGMtenY3dmQ2SFYwZExlQWMxSjFsNktrTHF5ZGx5Q0M0bXFXX0pOano3TGtnY0RFNUFnbWZPb3N3RGNrckpQb0FEREVCbWZfMHc?oc=5"
+    },
+    {
+     "nombre": "La República EC",
+     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZDhkcHdDR0RjbGhtT0FQQ00yd2VaSTdfOEVLaHV1d0ZNLW95RDg3b1NTdktoYWgwX2lTNnJQNWlTM3UwbXhyUTZYYXZsRDdHek43Mkw0M3JHTm9lM0ZqTThmZFpKRjRuYmRLckpjLVNsUndFbTFiZ2JEMWVUT241c0V4T2xoNFY0ekxxVHptV3VZZGZaengyV1N4RzJlUklHTmd5VTJ1T19aYTRUOTJYM2R0Nko?oc=5"
+    },
+    {
+     "nombre": "Diario Primicia",
+     "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVHhPVnYxS3lKQUdZak5qMnp2aXBXaWt0cm1HTGw4Q052MlNESjNmWEpIb2hpQmVlVGNzWGFtaVZSUEY3bi1SbGZuWk5WV09WSGdic1V6ME1wZEp0TkZDalRUOUEyakNpTUNja1ZUZnA2TDA4QkFOMkhXMHlsNEN4QkY4U0w?oc=5"
+    },
+    {
+     "nombre": "Howl.link",
+     "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE14cmlidndYZXlYTFhqd2JSbFhmZVBLY1ZhcXZodnpPZkNrVW4tdDFWa0czbk1QRGZrTTNr?oc=5"
+    }
+   ],
+   "ultima_hora": "18:03"
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "El Departamento de Estado de EE.UU. desconecta sistemas por ciberinvestigación",
+   "resumen": "El organismo gubernamental sacó sus sistemas de línea en medio de una investigación de ciberseguridad. La medida se adoptó ante la explotación activa de una vulnerabilidad crítica en sistemas Windows.",
+   "etiquetas": [
+    "ciberseguridad",
+    "EE.UU.",
+    "tecnología"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Ars Technica",
+     "enlace": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
+    }
+   ],
+   "ultima_hora": "18:03"
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Anthropic supera los dos billones de dólares de capitalización bursátil",
+   "resumen": "Las acciones de la compañía de inteligencia artificial repuntaron un 12% en bolsa. Con este movimiento, la empresa cierra por primera vez con una valoración de mercado superior a los dos billones de dólares.",
+   "etiquetas": [
+    "Anthropic",
+    "Wall Street",
+    "inteligencia artificial"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+    }
+   ],
+   "ultima_hora": "18:03"
+  },
   {
    "categoria": "latam",
    "titulo": "Excarcelan con medidas cautelares a Brenda Velásquez en Venezuela",
@@ -373,7 +440,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 7577,
-  "salida": 427
+  "entrada": 7214,
+  "salida": 455
  }
 }
