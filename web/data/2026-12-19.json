@@ -1,8 +1,50 @@
 {
  "fecha": "2026-12-19",
- "generado": "2026-12-19T12:51-05:00",
+ "generado": "2026-12-19T17:30-05:00",
  "panorama": "La jornada global destaca por las tensiones geopolíticas y económicas, marcadas por las sanciones de EE. UU. al sector financiero cubano y los movimientos diplomáticos sobre Venezuela, incluyendo la inmunidad soberana concedida a Delcy Rodríguez. En el ámbito tecnológico, la aceleración de la IA y su impacto en la ciberseguridad centran el debate, mientras que Wall Street evalúa las previsiones alcistas para el S&P 500 de cara a 2027 a pesar de las alertas inflacionarias.",
  "noticias": [
+  {
+   "categoria": "latam",
+   "titulo": "Oficializan indulto y liberación de más de mil presos políticos en Venezuela",
+   "resumen": "El régimen venezolano oficializó el indulto y la excarcelación de 1.007 personas, entre opositores y militares. La medida generó cuestionamientos de la oposición sobre la incertidumbre prolongada de los afectados.",
+   "etiquetas": [
+    "Venezuela",
+    "presos políticos",
+    "indulto"
+   ],
+   "fuentes": [
+    {
+     "nombre": "ICN Diario",
+     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmVXaTF5dkR4ckwzREFzZ2ZDOHJBM0s2c0dXZzFXVHRXc1JYSnJJY01XRmpfRF9Oa3BIXzFFcFNhaEVzYm5yR0o4RFRsVXZCNkVLaFRKajVnajlJR1FkdkZDYnYxRUdKSENOcUVQbzRlSnpsYWZXaVpoOGNQRTBHaEFKeFFkWFBqM3ZQSThPWVpKUVJ1TzVOekFGYlo5QlpNLVh0UHFOdzFydW8?oc=5"
+    },
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/america/2026-12-19/la-lista-de-1007-indultados-en-venezuela-opositores-exiliados-cooperantes-periodistas-y-militares.html"
+    },
+    {
+     "nombre": "NTN24",
+     "enlace": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOUERKUDlNcG1WajZCeHh0czJkSnhIdV9ORDNaZWJtX3FNSnQtc0lWOEp5UzRfVjV5WGNUbDBTaDJLZnJEeC1Vay1fUmg4Q2Q0M3JldUxrMG51V2ZFRzZ6d0tMcUdpdWE4RGZRdS10Qm1BRVgtVU40NDB4NndwVWZYT1BSempuTWs4bEFDM19peGZYaHMxWG1pNWhkejg3Q0hGVW1ZUmpzR3lyMjlISFEyUFQ0N093QjNlS25STDdqTU9oYUFFUjh5LUt2Yy1BaENsRExtV0hMWFFHbGpKRV92U3B0THc5RkwxYkRORUJneGFWUUpWa05veTRqZEhXZFUtUU9QcXl6WldkbXRpRjExZ1BTaEJ2WHRw0gGYAkFVX3lxTFAyZGZuTzJUb1NaeXVmYWtWZERSUTVVLXhsWkIxbjBVZG5XVDVicktVSDVKMWVxLVRkejV3V3c4ZFRYalh4ZU5WM3NPMmJhUmlkaVlEODYzSm1GQ2RnejZsNWk2eVpJR2lIWHctdW1nUUQzNmE0aDNmMWZueHoyVktRTGZuQXVGVmhjRXJSVEs2X3o2bllYNjJTOGtUdnZhQ0NoeXk1SWFxQXgzN0gwVXJibXUxam1Kbmo3Zi1DY2owMTVmUExwY0I4N05La25GVkFpTDNGX3NGNmlNaFVOZzd3YlRjMEdha1JLd3lyeG0wTFhlWnV1azVCQ2xOM3RRODFub01idEhFVTlPMllZVlB4ODNKQ3RKXzE?oc=5"
+    }
+   ],
+   "ultima_hora": "17:30"
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Controladores aéreos de la FAA denuncian confusión por la integración de IA",
+   "resumen": "Un denunciante de la Administración Federal de Aviación alertó que la rápida implementación de un sistema de inteligencia artificial genera desconcierto. Los trabajadores aseguran que la herramienta afecta sus labores habituales.",
+   "etiquetas": [
+    "inteligencia artificial",
+    "FAA",
+    "aviación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    }
+   ],
+   "ultima_hora": "17:30"
+  },
   {
    "categoria": "mundo",
    "titulo": "Rumania derriba dron ruso tras ataques a buques en el mar Negro",
@@ -526,7 +568,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 5663,
-  "salida": 169
+  "entrada": 6040,
+  "salida": 297
  }
 }
