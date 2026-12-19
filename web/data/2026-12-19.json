@@ -1,0 +1,79 @@
+{
+ "fecha": "2026-12-19",
+ "generado": "2026-12-19T01:55-05:00",
+ "panorama": "",
+ "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "Juez declara ilegal el plan de Trump para retener migrantes en Guantánamo",
+   "resumen": "Una magistrada federal determinó que el gobierno estadounidense no puede detener a migrantes en la base de Guantánamo. La decisión generó críticas de la asesoría jurídica del Departamento de Seguridad Nacional.",
+   "etiquetas": [
+    "migración",
+    "Guantánamo",
+    "Estados Unidos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/juez-declara-ilegal-plan-de-trump-para-retener-migrantes-en-guantánamo/a-80265456?maca=spa-rss-sp-all-1122-rdf"
+    },
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/mundo/norteamerica/jueza-eeuu-determina-gobierno-no_1_2276115.html"
+    }
+   ],
+   "ultima_hora": "01:55"
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "El Bundesrat alemán aprueba investigar la posible prohibición de la AfD",
+   "resumen": "La Cámara Alta del Parlamento alemán respaldó una moción para crear un grupo de expertos junto al Gobierno federal. El objetivo es analizar si resulta viable ilegalizar al partido de extrema derecha AfD.",
+   "etiquetas": [
+    "Alemania",
+    "AfD",
+    "política"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261219-prohibir-a-afd-victimizar%C3%ADa-al-partido-de-extrema-derecha-alem%C3%A1n"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261219-informe-desde-berl%C3%ADn-bundesrat-aprueba-investigar-prohibici%C3%B3n-al-partido-afd"
+    }
+   ],
+   "ultima_hora": "01:55"
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Venezuela publica en Gaceta Oficial lista de 1.007 personas indultadas",
+   "resumen": "El gobierno venezolano oficializó el indulto presidencial para 1.007 personas en medio del proceso de transición política. Opositores destacados como María Corina Machado y Edmundo González quedaron excluidos de la medida.",
+   "etiquetas": [
+    "Venezuela",
+    "indulto",
+    "política"
+   ],
+   "fuentes": [
+    {
+     "nombre": "teleSUR",
+     "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11aTI2TlExd2Rfc3duMEQwRjI3NmhjLXF2ZFlnQldCYmFmajl0enFqajctZjRUTjNGR3RSNjBJTDk2blhIcVZncTMzNTBrVGxLZ05yM2RKV0N5dDRVS3JTVkpmdU1pYm5HcFh1UTJxRnRVOVl2Q2c?oc=5"
+    },
+    {
+     "nombre": "DW.com",
+     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSV91R2FaTTNJVFRCcktwM3E3MTBuZ2ZibW1TNm8tVXotMHRLQ0hETUhwQmVUSm9DTXVSMjZ5cGJRVS03RHkxZ250MmtoRWI0THdWV3Qya0dyRkh4YkI4VjlJSm9YSVRuS1JqLXpiWE05cEJ2MGF2TDJmNXZmb1F0cEJmbEYxT1JlSHpvUnFsSW5ZVkRSRFRwNVJYVjRsSk5WeGfSAaIBQVVfeXFMUDVDeGV6aWZoVElYZGVJRHI5VlFsSE02anhEYVBrWGxyQmNRWEtkREQtYVpnMFZSV2Z2UVkyem5ZX2hOSldJdnQ5TnRncVZGNWZGNFpCRWQ2UGtiVVYwMU03Nm1zdUhiaTQyVmRmNFBhdVVad3FYOVBRRmNqTENmTGdZX0ZHYW9QMlpHd0g0NkxnQ2NOZlB3bWd5TGxJRzZoSHFn?oc=5"
+    },
+    {
+     "nombre": "AlbertoNews",
+     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeGNJWmF4cUVZYU9Na0ZJLUtxVVk5d0FHTXM5NXVrYmJEd3dfM2hJMV9UTi1tTjMyQ2xSamtubGJHYlptZktBc3BBM0NMSE43dExvVFBGSDQ1WThYUklrc0ZTSjNFbjkyZWxWbndtdHNpaWFzUmV4clJZMXVqTDRDX2hVQy0xdVlxcFBTMEk3cndqS1lKWGRVaHNsbGE4bGI3RVgyTmZBU2t3U1BhbElaeFJfNHA1dTY0SXU3VUQzaGU?oc=5"
+    }
+   ],
+   "ultima_hora": "01:55"
+  }
+ ],
+ "uso": {
+  "modelo": "gemini-3.5-flash-lite",
+  "entrada": 4749,
+  "salida": 433
+ }
+}
