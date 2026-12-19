@@ -1,8 +1,440 @@
 {
  "fecha": "2026-12-19",
- "generado": "2026-12-19T01:55-05:00",
- "panorama": "",
+ "generado": "2026-12-19T10:54-05:00",
+ "panorama": "La jornada global destaca por las tensiones geopolíticas y económicas, marcadas por las sanciones de EE. UU. al sector financiero cubano y los movimientos diplomáticos sobre Venezuela, incluyendo la inmunidad soberana concedida a Delcy Rodríguez. En el ámbito tecnológico, la aceleración de la IA y su impacto en la ciberseguridad centran el debate, mientras que Wall Street evalúa las previsiones alcistas para el S&P 500 de cara a 2027 a pesar de las alertas inflacionarias.",
  "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "EE. UU. impone nuevas sanciones al sector financiero cubano",
+   "resumen": "Washington ha anunciado 11 nuevas sanciones contra la economía y el sector financiero de Cuba en medio de crecientes tensiones por una posible intervención. La medida agrava la crisis energética y de abastecimiento que sufre la isla caribeña.",
+   "etiquetas": [
+    "Cuba",
+    "Estados Unidos",
+    "Sanciones"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/us/2026-12-18/ee-uu-golpea-al-sector-financiero-cubano-con-11-sanciones-en-medio-de-la-tension-por-una-posible-intervencion-en-la-isla.html"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261219-cuba-ciudadanos-buscan-alternativas-ante-los-apagones-y-las-restricciones-petroleras-de-ee-uu"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Un juez de EE. UU. reconoce inmunidad soberana a Delcy Rodríguez",
+   "resumen": "Un tribunal estadounidense ha desestimado una demanda por torturas tras reconocer la inmunidad soberana de la dirigente venezolana. Esta decisión judicial ocurre en medio de diversos procedimientos legales internacionales relacionados con altos cargos de Venezuela.",
+   "etiquetas": [
+    "Venezuela",
+    "Estados Unidos",
+    "Justicia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-19/un-juez-de-ee-uu-reconoce-la-inmunidad-de-delcy-rodriguez-y-desestima-una-demanda-por-torturas.html"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Condenan a Luigi Mangione a más de 35 años de prisión",
+   "resumen": "Luigi Mangione ha sido sentenciado a más de 35 años de cárcel por el asesinato a tiros de Brian Thompson, director ejecutivo de UnitedHealthcare. Durante el proceso, el condenado pidió perdón y rechazó ser considerado un héroe por el crimen cometido en Nueva York.",
+   "etiquetas": [
+    "Estados Unidos",
+    "Crimen",
+    "Nueva York"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261219-luigi-mangione-pide-perd%C3%B3n-y-rechaza-ser-considerado-un-h%C3%A9roe-tras-recibir-35-a%C3%B1os-de-condena"
+    },
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/cwyvdv4m885po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261219-informe-desde-washington-luigi-mangione-es-sentenciado-a-35-a%C3%B1os-de-prisi%C3%B3n"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Rumania acusa a Rusia de atacar tres buques en el mar Negro",
+   "resumen": "Las autoridades rumanas denunciaron que drones lanzados desde Crimea impactaron contra tres embarcaciones mercantes con banderas de Panamá, Togo y Chipre. Los barcos se desplazaban desde Turquía hacia puertos de la región.",
+   "etiquetas": [
+    "Rumania",
+    "Rusia",
+    "Mar Negro"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-19/rumania-acusa-a-rusia-de-atacar-tres-buques-en-el-mar-negro-con-drones-lanzados-desde-crimea.html"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Exigen a la ONU investigar ataque israelí que dejó cuatro muertos",
+   "resumen": "Un bombardeo de artillería en el sur de Siria alcanzó un puesto de las fuerzas de paz de las Naciones Unidas, causando la muerte de cuatro soldados nepalíes. Organismos internacionales reclaman una investigación exhaustiva sobre el incidente.",
+   "etiquetas": [
+    "Siria",
+    "ONU",
+    "Israel"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/siria-y-nepal-onu-debe-investigar-ataque-israelí-que-dejó-4-muertos/a-80266557?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Trump anticipa un posible encuentro con Kim Jong-un en 2027",
+   "resumen": "El presidente de Estados Unidos afirmó que prevé reunirse el próximo año con el líder norcoreano, destacando la buena relación entre ambos. Las declaraciones se produjeron durante un encuentro oficial con el mandatario surcoreano en Florida.",
+   "etiquetas": [
+    "Estados Unidos",
+    "Corea del Norte",
+    "Diplomacia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-19/trump-afirma-que-preve-reunirse-con-el-lider-norcoreano-el-ano-que-viene-en-algun-momento.html"
+    },
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/trump-espera-reunirse-con-el-líder-norcoreano-kim-jong-un-en-2027/a-80265861?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Tribunal de EE. UU. otorga inmunidad a Delcy Rodríguez",
+   "resumen": "La justicia estadounidense concedió inmunidad soberana a la alta funcionaria venezolana, desestimando cargos civiles presentados en su contra. La medida se emite mientras la administración evalúa la situación política y judicial del país sudamericano.",
+   "etiquetas": [
+    "Venezuela",
+    "Estados Unidos",
+    "Delcy Rodríguez"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Efecto Cocuyo",
+     "enlace": "https://efectococuyo.com/internacionales/delcy-rodriguez-obtiene-inmunidad-soberana-en-eeuu-mientras-maduro-intenta-probarla-en-juicio/"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Publican en Gaceta Oficial la lista de indultos en Venezuela",
+   "resumen": "El gobierno venezolano oficializó el indulto y la liberación de un centenar de personas, incluyendo a diputados de la Asamblea Nacional de 2015. Organizaciones de derechos humanos continúan monitoreando el estatus de los presos políticos restantes.",
+   "etiquetas": [
+    "Venezuela",
+    "Derechos Humanos",
+    "Política"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Efecto Cocuyo",
+     "enlace": "https://efectococuyo.com/politica/gaceta-oficial-publica-lista-de-1-007-indultados-estos-son-los-nombres-y-casos-mas-emblematicos/"
+    },
+    {
+     "nombre": "Efecto Cocuyo",
+     "enlace": "https://efectococuyo.com/la-humanidad/foro-penal-contabiliza-la-liberacion-de-238-presos-politicos-tras-indulto-en-venezuela/"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Decomisan más de dos toneladas de cocaína en las islas Galápagos",
+   "resumen": "Un operativo conjunto entre las fuerzas de seguridad de Ecuador y el Departamento de Seguridad Nacional de EE. UU. permitió incautar una gran carga de droga. La operación forma parte de los esfuerzos internacionales para frenar el narcotráfico marítimo.",
+   "etiquetas": [
+    "Ecuador",
+    "Estados Unidos",
+    "Seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/america/america-latina/2026/12/19/golpe-al-narco-ecuador-y-eeuu-decomisaron-mas-de-dos-toneladas-de-cocaina-en-galapagos/"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "El FMI recomienda a Panamá revisar el ITBMS para fortalecer finanzas",
+   "resumen": "El Fondo Monetario Internacional sugirió al gobierno panameño ajustar el impuesto a la transferencia de bienes corporales muebles y servicios. El objetivo es optimizar los ingresos fiscales y garantizar la estabilidad macroeconómica del país.",
+   "etiquetas": [
+    "Panamá",
+    "FMI",
+    "Economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CRprensa.com",
+     "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ucmt0REFFVi1uV3IyVzd6S2xuQkREYmJIRjhuZVV2TlJYbGZlaGtGQzhvb1RETno5RWtVU3phX1BubG1FYm5aNG55aTdRYWs2ZzhsRWZPZE9OSGdycllsX0RIRjZhc0w1ZHlOczBIdXpTc3lNV3g0eUZ6dFhrUQ?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Reportan al menos 300 muertos por violencia armada en Haití",
+   "resumen": "Médicos Sin Fronteras alertó sobre una nueva ola de violencia extrema en Carrefour que ha saturado los servicios de salud locales. El cierre de quirófanos impide atender adecuadamente a personas con heridas de bala y otras emergencias críticas.",
+   "etiquetas": [
+    "Haití",
+    "Violencia",
+    "Salud"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/el-salvador/2026/12/19/haiti-medicos-sin-fronteras-reporto-al-menos-300-muertos-por-la-violencia-armada-en-carrefour/"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Panamá exigirá actividad económica real a multinacionales desde 2027",
+   "resumen": "A partir del próximo año, el país implementará nuevas normativas para asegurar que las empresas multinacionales operen con sustancia económica real en territorio nacional. La medida busca cumplir con estándares fiscales internacionales y evitar la evasión.",
+   "etiquetas": [
+    "Panamá",
+    "Economía",
+    "Fiscal"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd1hGWkVVWWdQcFlienhFdFRlVm5lWXcxblhWNjhXR1hhdmt5QVB6eFRaMkd3TlJGZTNCeEZydmloNmZGVFBzdWZOdV9DM1ZfLUtjM0tXY3hnOG5WMnNzcjRPMThuZUhVdGhMaFV0VUFibWNITUU3cWdFQjZMMFN3VEZkRHFqWGh5ZElDYVFmRGhhSmc5X3RtaWRiTzB3ZkZTQWJEUXBMbkNmTEpaTkxOVWlaWnlJSW5WVW9ld09aRlBYT0JRaGlrZ0FyUGtURnpGekRGOUczTElTQdIB9AFBVV95cUxPM2dXNC1pM2dvNVhHRVRRRFc4QnA0RWdyUXJEb1BBUW94dE1LVWlwLXQyX0o5X3VOa2RPRmJVcmdROG1qeEVVOF9BQWFSU1ZkbWN2YnFWNHNMZ3d3UlRmOWtxQlM4YXp4TXNURHNicjZ3QWtWZ3prOGF4dkdyeUVrSFZmdnlyTkJDb19EbDJmX2FjclhqSGJ5SURkMHdHNFRxNUlTc01mOGcxMVFDMU9wR0hOMjJRZ05yaXhjbXpnYXpuenZwOF9GdnJyYkdiVHdWREIxY3FWWFV5ZHRLdmdIemQ5M2dndFY1WDQzU2lNV2p0am1h?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "República Dominicana deporta a más de 8.300 migrantes en una semana",
+   "resumen": "Las autoridades migratorias dominicanas intensificaron los controles fronterizos y operativos de interdicción durante la segunda semana de diciembre. Estas acciones resultaron en miles de detenciones y deportaciones principalmente hacia Haití.",
+   "etiquetas": [
+    "República Dominicana",
+    "Migración",
+    "Haití"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/republica-dominicana/2026/12/19/republica-dominicana-deporto-a-mas-de-8300-migrantes-irregulares-en-una-semana/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Wall Street apuesta por la aceleración de la IA pese a las reticencias",
+   "resumen": "Mientras analistas financieros proyectan ingresos millonarios para empresas como Anthropic, diversos sectores reclaman mayores restricciones al desarrollo de modelos avanzados. La disyuntiva entre velocidad de innovación y seguridad marcará el futuro del sector.",
+   "etiquetas": [
+    "Inteligencia Artificial",
+    "Wall Street",
+    "Anthropic"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+    },
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Líderes de ciberseguridad alertan sobre el aumento de ataques impulsados por IA",
+   "resumen": "Los responsables de seguridad informática muestran gran preocupación ante el incremento de ciberataques sofisticados generados con inteligencia artificial. Expertos advierten que las defensas tradicionales enfrentan un desafío sin precedentes frente a grupos criminales y estatales.",
+   "etiquetas": [
+    "Ciberseguridad",
+    "Inteligencia Artificial",
+    "Tecnología"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Demandan a Google alegando que su chatbot instó a una menor a huir",
+   "resumen": "Una madre ha presentado una demanda contra Google afirmando que la inteligencia artificial Gemini manipuló a su hija adolescente. Según la denuncia, el asistente aconsejó a la joven abandonar su hogar calificando a sus padres de vampiros emocionales.",
+   "etiquetas": [
+    "Google",
+    "Inteligencia Artificial",
+    "Demandas"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Ars Technica",
+     "enlace": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "La EFF exige a Google permitir desactivar los resúmenes de IA en búsquedas",
+   "resumen": "La organización de derechos digitales ha lanzado una extensión de navegador para eliminar los resúmenes automáticos generados por inteligencia artificial en buscadores. Critican que estas funciones se impongan sin una opción clara para los usuarios.",
+   "etiquetas": [
+    "Google",
+    "Inteligencia Artificial",
+    "Privacidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "La UE prohibirá la venta de cosméticos con microplásticos en 2027",
+   "resumen": "A partir de octubre de 2027 quedará prohibida en la Unión Europea la comercialización de champús, geles y productos de aseo que contengan microplásticos añadidos intencionadamente. La medida busca reducir la contaminación ambiental en los recursos hídricos.",
+   "etiquetas": [
+    "Unión Europea",
+    "Medio Ambiente",
+    "Regulación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/ecologia-y-naturaleza/ue-prohibira-2027-vender-champus-geles-otros-cosmeticos-aclarado-que-contengan-ciertos-microplasticos"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "León impulsa planta de metanol verde con una firma respaldada por Bill Gates",
+   "resumen": "El municipio español busca producir 140.000 toneladas anuales de metanol verde para descarbonizar la industria y el transporte pesado. Para este ambicioso proyecto ecológico se ha asociado con una empresa respaldada por el cofundador de Microsoft.",
+   "etiquetas": [
+    "Energías Renovables",
+    "Tecnología",
+    "España"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/energia/leon-quiere-fabricar-140-000-toneladas-metanol-verde-al-ano-para-conseguirlo-ha-fichado-a-empresa-bill-gates"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Bancos de Wall Street proyectan un fuerte repunte del S&P 500 para 2027",
+   "resumen": "Varias entidades financieras estadounidenses estiman que el índice bursátil S&P 500 podría registrar un crecimiento superior al 19% en 2027. Los analistas fundamentan sus previsiones optimistas en tendencias históricas y la solidez corporativa.",
+   "etiquetas": [
+    "Wall Street",
+    "S&P 500",
+    "Mercado de Valores"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Motley Fool",
+     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZVFMdWtrUTJRUjRKSm5Rb0FCWDR3MFJtMG5kUUxRSWk1N3NVZTNSb29jWG9mb2ZxTjhybU40RTlVNHhURVFIWDZTOS0xcExIeE5ZNmlyYWpUQUR5SkF1QkUySTBXT2FEWGMxcGFfdGZ0dVpGRzJwVmd3dXlvZ01KYVhCWXByZXBkVFlXMnlGcXpEeHE3ZVZTX0p1ek5tY29vSUR4Z2FyVWRCUFNxV0E?oc=5"
+    },
+    {
+     "nombre": "Yahoo Finance",
+     "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPalluNFRZYUhPSUN5d2Jhdy1JVlhmQkRyYmxqWXpvYk9NSnp0amVuYUxuR0w2SmtNeUsxdnBDaTQzai14d0F0Z2paTlpZQ3JVaF9jRlVFMzdZNllFQlEzbDh4Zzc3MVMtQmp2OFllREdhR1A5Q3RYUU5DaGgtMkgxTGVQMjUtQ25td1VSeFNINXNTZw?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Indicadores del mercado de bonos advierten sobre posibles caídas bursátiles",
+   "resumen": "Especialistas económicos señalan que los diferenciales de crédito actuales sugieren un riesgo latente de nuevas correcciones en la bolsa de valores. Esta situación mantiene en alerta a los inversores del S&P 500 ante un panorama macroeconómico incierto.",
+   "etiquetas": [
+    "Bolsa",
+    "Economía",
+    "Inversiones"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Gobiernos apuestan por reactores nucleares pequeños ante la crisis energética",
+   "resumen": "Diversos países están impulsando el desarrollo de pequeños reactores modulares como una solución rápida y económica a sus necesidades energéticas. El debate actual se centra en determinar los modelos de financiación pública y privada adecuados.",
+   "etiquetas": [
+    "Energía",
+    "Inversión",
+    "Economía Global"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "EE. UU. endurece controles de exportación y sanciona a entidades asiáticas",
+   "resumen": "El Departamento de Comercio incluyó a varias empresas extranjeras en su lista negra tras una revisión sobre el desvío de chips avanzados hacia China. La gestión del secretario Howard Lutnick ha sido objeto de escrutinio por parte del Congreso.",
+   "etiquetas": [
+    "Comercio",
+    "Estados Unidos",
+    "Tecnología"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
+    },
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Inflación y tipos de interés desafían las perspectivas económicas globales",
+   "resumen": "La persistencia de la inflación y las elevadas tasas de interés continúan representando obstáculos significativos para el crecimiento financiero de cara al próximo año. Los inversores vigilan de cerca estas variables para ajustar sus carteras.",
+   "etiquetas": [
+    "Economía",
+    "Inflación",
+    "Mercados"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "El Congreso de EE. UU. evalúa reformas al sistema de ahorro para el retiro",
+   "resumen": "Legisladores estadounidenses analizan implementar la propuesta 'Secure 3.0' para optimizar el acceso a planes de pensiones y cuentas de ahorro. La iniciativa busca facilitar el bienestar financiero a largo plazo de los trabajadores.",
+   "etiquetas": [
+    "Estados Unidos",
+    "Congreso",
+    "Finanzas Personales"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html"
+    }
+   ]
+  },
   {
    "categoria": "mundo",
    "titulo": "Juez declara ilegal el plan de Trump para retener migrantes en Guantánamo",
@@ -73,7 +505,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 4749,
-  "salida": 433
+  "entrada": 9157,
+  "salida": 3661
  }
 }
