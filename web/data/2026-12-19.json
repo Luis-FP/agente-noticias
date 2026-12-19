@@ -1,8 +1,29 @@
 {
  "fecha": "2026-12-19",
- "generado": "2026-12-19T10:54-05:00",
+ "generado": "2026-12-19T12:51-05:00",
  "panorama": "La jornada global destaca por las tensiones geopolíticas y económicas, marcadas por las sanciones de EE. UU. al sector financiero cubano y los movimientos diplomáticos sobre Venezuela, incluyendo la inmunidad soberana concedida a Delcy Rodríguez. En el ámbito tecnológico, la aceleración de la IA y su impacto en la ciberseguridad centran el debate, mientras que Wall Street evalúa las previsiones alcistas para el S&P 500 de cara a 2027 a pesar de las alertas inflacionarias.",
  "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "Rumania derriba dron ruso tras ataques a buques en el mar Negro",
+   "resumen": "Rumania derribó un dron que violó su espacio aéreo tras acusar a Rusia de atacar a tres buques mercantes en el mar Negro. El Gobierno movilizó aviones F-16 tras la incursión de los objetos no identificados.",
+   "etiquetas": [
+    "Rumania",
+    "Rusia",
+    "mar Negro"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/rumania-acusa-a-rusia-de-ataques-a-tres-buques-en-el-mar-negro/a-80266793?maca=spa-rss-sp-all-1122-rdf"
+    },
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/mundo/rumania-acusa-rusia-ataques-tres-buques-mar-negro_1_2276143.html"
+    }
+   ],
+   "ultima_hora": "12:51"
+  },
   {
    "categoria": "mundo",
    "titulo": "EE. UU. impone nuevas sanciones al sector financiero cubano",
@@ -505,7 +526,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 9157,
-  "salida": 3661
+  "entrada": 5663,
+  "salida": 169
  }
 }
