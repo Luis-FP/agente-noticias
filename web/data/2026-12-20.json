@@ -1,8 +1,67 @@
 {
  "fecha": "2026-12-20",
- "generado": "2026-12-20T12:55-05:00",
+ "generado": "2026-12-20T17:46-05:00",
  "panorama": "La jornada global estuvo marcada por la persistencia de tensiones geopolíticas y ciberataques, con Ucrania atacando el puente de Crimea e inteligencia vinculando a actores externos con sabotajes industriales en Europa. En América Latina, Venezuela acaparó la atención con avances en alianzas sanitarias y portales económicos, mientras que en los mercados financieros globales dominaron las advertencias inflacionarias, la subida de tipos de interés en Japón y la cautela de Wall Street ante el auge de la inteligencia artificial.",
  "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "Senado de EE. UU. aprueba control a la venta de chips",
+   "resumen": "El Senado estadounidense aprobó proyectos de ley para controlar la venta de semiconductores avanzados. La medida busca evitar que la tecnología de inteligencia artificial caiga en manos de países rivales.",
+   "etiquetas": [
+    "chips",
+    "EE. UU.",
+    "senado"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/eeuu-senado-aprueba-control-a-venta-de-chips-tras-escándalo-de-nvidia/a-80268587?maca=spa-rss-sp-all-1122-rdf"
+    },
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+    },
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+    }
+   ],
+   "ultima_hora": "17:46"
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Ataques con drones causan decenas de muertos en Sudán",
+   "resumen": "La ONU informó que ataques con drones contra un campamento de desplazados en Sudán dejaron decenas de víctimas mortales. Entre las personas fallecidas se encuentran varios niños.",
+   "etiquetas": [
+    "Sudán",
+    "ataque",
+    "ONU"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/%C3%A1frica/20261220-ataques-con-drones-dejan-decenas-de-muertos-incluidos-ni%C3%B1os-en-un-campamento-de-desplazados-en-sud%C3%A1n"
+    }
+   ],
+   "ultima_hora": "17:46"
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Hutíes reivindican ataques contra infraestructura saudita",
+   "resumen": "Los rebeldes hutíes de Yemen asumieron la autoría de ataques contra puertos e instalaciones en Arabia Saudita. Afirmaron que se trata de una respuesta a los recientes bombardeos de la coalición en su contra.",
+   "etiquetas": [
+    "Yemen",
+    "Arabia Saudita",
+    "hutíes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/hutíes-reivindican-ataques-contra-puertos-e-instalaciones-sauditas/a-80268479?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ],
+   "ultima_hora": "17:46"
+  },
   {
    "categoria": "bolsa",
    "titulo": "Senado de EE.UU. aprueba restricciones a exportaciones de chips",
@@ -319,7 +378,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 4760,
-  "salida": 152
+  "entrada": 5922,
+  "salida": 395
  }
 }
