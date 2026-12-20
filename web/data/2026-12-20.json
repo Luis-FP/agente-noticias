@@ -1,0 +1,304 @@
+{
+ "fecha": "2026-12-20",
+ "generado": "2026-12-20T11:09-05:00",
+ "panorama": "La jornada global estuvo marcada por la persistencia de tensiones geopolíticas y ciberataques, con Ucrania atacando el puente de Crimea e inteligencia vinculando a actores externos con sabotajes industriales en Europa. En América Latina, Venezuela acaparó la atención con avances en alianzas sanitarias y portales económicos, mientras que en los mercados financieros globales dominaron las advertencias inflacionarias, la subida de tipos de interés en Japón y la cautela de Wall Street ante el auge de la inteligencia artificial.",
+ "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "Ucrania ataca el puente de Crimea y bombardeos en Zaporiyia dejan muertos",
+   "resumen": "El ejército ucraniano lanzó un ataque masivo con más de 200 drones y misiles contra el puente de Crimea, mientras bombardeos rusos en Zaporiyia causaron cuatro muertos y decenas de heridos. La escalada militar mantiene en alerta a la región ante la persistencia de los enfrentamientos armados.",
+   "etiquetas": [
+    "Ucrania",
+    "Rusia",
+    "Crimea"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-20/ucrania-ataca-el-puente-de-crimea-con-mas-de-200-drones-y-misiles.html"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/europa/20261220-en-directo-ataques-rusos-dejan-cuatro-muertos-en-zaporizhia-y-mosc%C3%BA-reporta-otros-tres-en-ataques-atribuidos-a-ucrania"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Inteligencia de EE. UU. vincula a Rusia con la explosión en una fábrica serbia",
+   "resumen": "Informes de inteligencia señalan a Rusia como responsable de las explosiones registradas en una fábrica de explosivos en Serbia que dejaron al menos 13 muertos. El incidente agrava las preocupaciones sobre acciones híbridas y de sabotaje en suelo europeo.",
+   "etiquetas": [
+    "Rusia",
+    "Serbia",
+    "Inteligencia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261220-inteligencia-de-ee-uu-apunta-a-rusia-como-responsable-de-explosi%C3%B3n-en-f%C3%A1brica-de-serbia"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Informe revela red de vigilancia estatal ilegal en Hungría",
+   "resumen": "Un reporte de seguridad nacional desclasificado expuso que los servicios de inteligencia húngaros llevaron a cabo espionaje ilegal contra figuras de la oposición y el líder político Peter Magyar. El caso pone bajo lupa las prácticas de control político del gobierno de Viktor Orbán.",
+   "etiquetas": [
+    "Hungría",
+    "Viktor Orbán",
+    "Espionaje"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/cómo-viktor-orbán-logró-crear-una-red-de-vigilancia-estatal-en-hungría/a-80267116?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "El Vaticano acoge con esperanza los acuerdos de tregua entre Rusia y Ucrania",
+   "resumen": "El representante del Vaticano, Robert Prevost, expresó su deseo de que los altos al fuego parciales sean respetados por Moscú y Kiev. La Santa Sede confía en que estos entendimientos abran paso a un diálogo definitivo para alcanzar una paz justa.",
+   "etiquetas": [
+    "Vaticano",
+    "Ucrania",
+    "Rusia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/papa-acoge-con-esperanza-las-treguas-acordadas-por-ucrania-y-rusia/a-80267914?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Jordania ejecuta en la horca a los autores de un ataque contra una iglesia",
+   "resumen": "Las autoridades de Jordania aplicaron la pena de muerte a nueve convictos, incluidos los tres responsables del atentado mortal perpetrado contra una iglesia en octubre. Esta medida constituye la ejecución masiva más grande registrada en el reino desde 2017.",
+   "etiquetas": [
+    "Jordania",
+    "Terrorismo",
+    "Seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-20/jordania-ejecuta-a-los-tres-autores-del-ataque-mortal-contra-una-iglesia-el-pasado-octubre.html"
+    },
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/nueve-personas-ejecutadas-en-jordania-por-cargos-de-terrorismo/a-80267285?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Venezuela sella alianza con empresa italiana GKSD para salud e infraestructura",
+   "resumen": "El gobierno venezolano formalizó un acuerdo estratégico con el grupo italiano GKSD Investment Holding enfocado en el desarrollo del sector salud y la construcción de infraestructura hospitalaria. Esta cooperación busca modernizar la red médica del país sudamericano.",
+   "etiquetas": [
+    "Venezuela",
+    "GKSD",
+    "Salud"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Ministerio del Poder Popular de Economía y Finanzas",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPT2RYM2FjeEk3X29rX0Z0M3FHMWNQY1FHa2JKbHJoZWJZZmpYQXJJS3RBbzZMRENCdEJyT1prcTFKZzZXeU15UjJJOVV1ckpjMXhfVVcyM05ET2pwTlJ4azl4WW1zYUJBZlBiX2hGRkZwTEMwQURLd1ExVEF1WWQyNUhRbEZYMExDYmh4dkVpUHBuYWJnM3BFc1VMdWtmRExJTGlZSWpCdGtJMG5qMS1mZmRaV0dIWk1VMkp1MUEzcnhRemNhUGFjcWFuVldKZlE1VTJjWWxGRV8xSzEwN0hNRmx1aw?oc=5"
+    },
+    {
+     "nombre": "El Informador Venezuela",
+     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ3kxRF9EVjBTdmtlRFdCY0FpRFkzdGpmVTZQdjZKQ0JpVEc4UHEtak0zY1o4VVNpUGJaMnRGbVNsWFc0dzQxbm5MTEcxR3YzMjNmSUJLMUpsSXRDc0JHd1BmUkJIa3NpSE92ZzZ3VHpxeUpNWlJxT0NPTGpqdTlyeHdhUWExcUtqMDdvZHU0dG1KOGk2eElaQ295TDVxa0IzbWpMdHVyUURYSzdzb3FQZUtfb1JzdE56cVdDTWxWVzVNRWIwZ2c?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Canal de Panamá recibe tres nuevos remolcadores híbridos",
+   "resumen": "La empresa asturiana Armón realizó la entrega de los últimos tres remolcadores híbridos correspondientes a la primera serie de diez unidades destinada a las operaciones del Canal de Panamá. Con esta incorporación se refuerza la flota y la eficiencia operativa de la vía interoceánica.",
+   "etiquetas": [
+    "Canal de Panamá",
+    "Panamá",
+    "Infraestructura"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Puente de Mando",
+     "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ScTV1WEZYSXByVVYwNlI0MmVQMXNIVnNybGRBQzVoT09zVEtqaGg5bk5Mc0gwMDFWUGI1aGFwWHpOVUFmYzVnQ0s1SW5lTzRucTF1WXBiaDhnSGV0WXpkSGJWTkQ4Ull0LWZHdWZxRkQxSUQ2eE9kQk9NUQ?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Arzobispo de Panamá advierte contra la persistencia de actitudes autoritarias",
+   "resumen": "Monseñor José Domingo Ulloa señaló que superar una dictadura no es suficiente si se toleran conductas autoritarias en la sociedad actual. Asimismo, abogó por una reconciliación nacional basada estrictamente en la verdad y la justicia.",
+   "etiquetas": [
+    "Panamá",
+    "Iglesia Católica",
+    "Política"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/arzobispo-jose-domingo-ulloa-mensaje-invasion-el-chorrillo-justicia-20-de-diciembre_1_2276198.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "El déficit fiscal de Panamá alcanza los 4.154 millones de dólares al cierre de octubre",
+   "resumen": "Las finanzas públicas panameñas registraron un déficit fiscal de 4.154 millones de dólares durante los primeros diez meses del año. Los ingresos provenientes del Canal y de empresas estatales serán claves para cumplir con las metas de la ley de responsabilidad fiscal.",
+   "etiquetas": [
+    "Panamá",
+    "Economía",
+    "Finanzas"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/panama/2026/12/20/el-deficit-fiscal-de-panama-se-situa-en-4154-millones-de-dolares-al-cierre-de-octubre/"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "República Dominicana destaca con seis medallas en Olimpiada Mundial de Robótica",
+   "resumen": "La delegación dominicana obtuvo un total de seis preseas, incluyendo un oro y una plata, en la final internacional celebrada en Puerto Rico. El evento reunió a más de 1.200 jóvenes de 70 países en torno a la innovación tecnológica.",
+   "etiquetas": [
+    "República Dominicana",
+    "Robótica",
+    "Educación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/republica-dominicana/2026/12/20/la-republica-dominicana-gana-seis-medallas-en-la-final-internacional-de-la-olimpiada-mundial-de-robotica/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "OpenAI afirma haber resuelto un complejo problema matemático milenario",
+   "resumen": "La compañía anunció la resolución de uno de los problemas abiertos más difíciles de las matemáticas, superando un desafío que había desconcertado a los expertos durante décadas. El avance, de ser verificado por la comunidad científica, marcará un hito para la inteligencia artificial aplicada.",
+   "etiquetas": [
+    "OpenAI",
+    "Matemáticas",
+    "Inteligencia Artificial"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+    },
+    {
+     "nombre": "Hacker News",
+     "enlace": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "1Password elimina dispositivos Linux corporativos tras sufrir una brecha de seguridad",
+   "resumen": "La empresa de ciberseguridad decidió prohibir el uso de equipos con sistema operativo Linux en su infraestructura interna tras una filtración provocada por una entrevista de trabajo falsa. La maniobra evidencia la sofisticación de los ataques de ingeniería social contra desarrolladores.",
+   "etiquetas": [
+    "1Password",
+    "Ciberseguridad",
+    "Linux"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "enlace": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Estados Unidos construirá un centro espacial militar en Qatar",
+   "resumen": "El Pentágono avanzó en los planes para instalar una nueva base militar espacial en territorio qatarí, ubicado estratégicamente frente a las costas de Irán. El proyecto busca reforzar las capacidades de defensa y monitoreo en Oriente Medio.",
+   "etiquetas": [
+    "EE.UU.",
+    "Qatar",
+    "Defensa"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/magnet/eeuu-va-a-construir-centro-espacial-militar-qatar-carrera-espacio-tambien-se-libra-oriente-medio"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Europa impulsa megacentros de datos y plataforma de software común para IA",
+   "resumen": "La Unión Europea consolidó su hoja de ruta para desplegar diecinueve fábricas de inteligencia artificial y financiar una plataforma de software unificada. Con esta estrategia, el bloque busca reducir su dependencia tecnológica frente a potencias extranjeras.",
+   "etiquetas": [
+    "Europa",
+    "Inteligencia Artificial",
+    "Tecnología"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/aplicaciones/europa-tiene-19-fabricas-ia-marcha-sabe-cuanto-esta-dispuesta-a-pagar-software-que"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Japón eleva los tipos de interés a máximos de tres décadas y enciende alertas en Wall Street",
+   "resumen": "El banco central japonés incrementó su tasa de referencia al nivel más alto en 31 años, generando inquietud entre los inversores internacionales. Este movimiento en la política monetaria nipona repercute directamente en la estabilidad de los mercados financieros globales.",
+   "etiquetas": [
+    "Japón",
+    "Wall Street",
+    "Tipos de interés"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Seeking Alpha",
+     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVnpDejJ0RS1FTW8zZ2loMlAzYllaWHdoNkRiS3dhRHhIUG9hdnhvOVdzZEl5OUNDV2lrZXlZX2Z4dVJxZ3RNY3gzaENpaWdKeWZZLXg5LVZrQWMzZzFmWnNpM29Ua0VLVVRaajVZX1RCbXZPRUpXYnFUY3k5Wm1kRFdVd0ZEMG9hSFJjVVpnVWh3dVVRZ1hRUlFzWXRKUjJtdlB6N1BlVUpQRGsyYXhGdHN3?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Wall Street afronta presiones inflacionarias y evalúa las perspectivas para fin de año",
+   "resumen": "Los mercados accionarios estadounidenses experimentan volatilidad ante nuevos reportes de inflación que complican el panorama económico y las decisiones de la Reserva Federal. Los inversores debaten si la tradicional subida de fin de año logrará consolidarse frente a los datos macroeconómicos.",
+   "etiquetas": [
+    "Wall Street",
+    "Inflación",
+    "Reserva Federal"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Motley Fool",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSDJvajc0UV9TXy1YclpQSGtfMmV2VjNLQnBwakNnREZNbFBOSGN0b1dvSW5TcTNYUXRmY0F5TmhSZzdqQ2lObTRQaE9ZNEFTbl85YnpvbnRxRnJKUkM5V2FKbVJIcTJhV0pUQUxDRVp1YXJ2MU5Lc2tJUi1sbXptRzNjQnlpaEx4aVhyX1lrUEVnNEZPN0E4WHJ0dzZxNGgwMzNpZlJxajVLWVY0VFU2U3VWTUozZlFKSFNFM1Jpc29XUXNidmw2MjktSXF1dllaazdRZ3JtQmRDS0Y5NGRwOUp0eXZJdw?oc=5"
+    },
+    {
+     "nombre": "The Dark Side Of The Boom",
+     "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUXJBd0JFbllpVXZQZm9CMko1dF9RdXItY0tJTF92XzdwTWRlcl9HV19lOWFxRTk3MExNcWxHMnQwdTZlaE45bG0xZ2xONnJJcGEwUkxGYUJONUNQeXlnUllBNVA5NDBDNndGZGxjX204c0tuTHFVaWw4STQ4UDBwT3UtV0ozZw?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Bank of America señala a la ciberseguridad como refugio frente a la fiebre de la IA",
+   "resumen": "Analistas de BofA apuntan que las acciones del sector de ciberseguridad representan una apuesta sólida e independiente del ciclo de gasto en inteligencia artificial. La demanda por protección digital se mantiene alta debido a la persistencia de amenazas globales.",
+   "etiquetas": [
+    "Ciberseguridad",
+    "Wall Street",
+    "Acciones"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories"
+    }
+   ]
+  }
+ ],
+ "uso": {
+  "modelo": "gemini-3.5-flash-lite",
+  "entrada": 9878,
+  "salida": 2586
+ }
+}
