@@ -1,8 +1,29 @@
 {
  "fecha": "2026-12-20",
- "generado": "2026-12-20T11:09-05:00",
+ "generado": "2026-12-20T12:55-05:00",
  "panorama": "La jornada global estuvo marcada por la persistencia de tensiones geopolíticas y ciberataques, con Ucrania atacando el puente de Crimea e inteligencia vinculando a actores externos con sabotajes industriales en Europa. En América Latina, Venezuela acaparó la atención con avances en alianzas sanitarias y portales económicos, mientras que en los mercados financieros globales dominaron las advertencias inflacionarias, la subida de tipos de interés en Japón y la cautela de Wall Street ante el auge de la inteligencia artificial.",
  "noticias": [
+  {
+   "categoria": "bolsa",
+   "titulo": "Senado de EE.UU. aprueba restricciones a exportaciones de chips",
+   "resumen": "El Senado estadounidense aprobó nuevos proyectos de ley para endurecer el control sobre las exportaciones de semiconductores tras el escándalo de Nvidia. La medida incluye iniciativas clave como la ley de seguridad de chips y se remite ahora a la Cámara de Representantes.",
+   "etiquetas": [
+    "chips",
+    "EE.UU.",
+    "Nvidia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/mundo/norteamerica/senado-estados-unidos-aprueba-restricciones-exportaciones-nvidia_1_2276203.html"
+    },
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+    }
+   ],
+   "ultima_hora": "12:55"
+  },
   {
    "categoria": "mundo",
    "titulo": "Ucrania ataca el puente de Crimea y bombardeos en Zaporiyia dejan muertos",
@@ -298,7 +319,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 9878,
-  "salida": 2586
+  "entrada": 4760,
+  "salida": 152
  }
 }
