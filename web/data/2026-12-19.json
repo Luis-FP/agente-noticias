@@ -1,8 +1,54 @@
 {
  "fecha": "2026-12-19",
- "generado": "2026-12-19T17:30-05:00",
+ "generado": "2026-12-19T20:25-05:00",
  "panorama": "La jornada global destaca por las tensiones geopolíticas y económicas, marcadas por las sanciones de EE. UU. al sector financiero cubano y los movimientos diplomáticos sobre Venezuela, incluyendo la inmunidad soberana concedida a Delcy Rodríguez. En el ámbito tecnológico, la aceleración de la IA y su impacto en la ciberseguridad centran el debate, mientras que Wall Street evalúa las previsiones alcistas para el S&P 500 de cara a 2027 a pesar de las alertas inflacionarias.",
  "noticias": [
+  {
+   "categoria": "latam",
+   "titulo": "Ordenan detener operaciones de mina por derrame en Santiago",
+   "resumen": "La justicia chilena ordenó suspender por diez días las operaciones de una mina tras un derrame de extrema gravedad en el río Mapocho. La empresa Anglo American se disculpó por la emergencia ambiental en la capital.",
+   "etiquetas": [
+    "Chile",
+    "medio ambiente",
+    "minería"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/chile/2026-12-20/kast-decreta-la-alerta-sanitaria-en-santiago-por-un-derrame-en-el-rio-mapocho-de-extrema-gravedad.html"
+    },
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/america/america-latina/2026/12/19/la-justicia-chilena-ordeno-detener-por-diez-dias-las-operaciones-de-una-mina-por-la-contaminacion-de-un-rio-de-santiago/"
+    }
+   ],
+   "ultima_hora": "20:25"
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Familiares de presos políticos levantan campamento en Caracas",
+   "resumen": "Los allegados de detenidos levantaron su protesta frente a la embajada de Estados Unidos tras el indulto oficial a más de mil personas. Sin embargo, persisten reclamos por casos excluidos que siguen sin resolución.",
+   "etiquetas": [
+    "Venezuela",
+    "derechos humanos",
+    "política"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/mundo/suramerica/familiares-presos-politicos-levantan-campamento_1_2276182.html"
+    },
+    {
+     "nombre": "Tal Cual",
+     "enlace": "https://talcualdigital.com/noticias/hermanos-guevara-tienen-22-anos-presos-y-siguen-quedando-excluidos-de-los-indultos/"
+    },
+    {
+     "nombre": "Tal Cual",
+     "enlace": "https://talcualdigital.com/noticias/familiares-de-presos-politicos-levantan-campamento-frente-a-embajada-de-eeuu-la-lucha-sigue/"
+    }
+   ],
+   "ultima_hora": "20:25"
+  },
   {
    "categoria": "latam",
    "titulo": "Oficializan indulto y liberación de más de mil presos políticos en Venezuela",
@@ -568,7 +614,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 6040,
-  "salida": 297
+  "entrada": 3914,
+  "salida": 292
  }
 }
