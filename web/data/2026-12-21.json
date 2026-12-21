@@ -1,8 +1,79 @@
 {
  "fecha": "2026-12-21",
- "generado": "2026-12-21T15:14-05:00",
+ "generado": "2026-12-21T16:50-05:00",
  "panorama": "Los mercados de Wall Street extienden sus ganancias impulsados por el sector tecnológico y las expectativas en torno a la inteligencia artificial, a pesar de la persistencia de la inflación y las altas tasas de interés. En el ámbito internacional, crecen las tensiones en Europa del Este con ataques al puente de Crimea y la investigación de sabotajes rusos en Serbia, mientras que América Latina sigue lidiando con crisis migratorias, los estragos climáticos de El Niño y los movimientos políticos en Venezuela y Panamá.",
  "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "La ONU elige a Catherine Pollard como secretaria general interina",
+   "resumen": "Ante el bloqueo del Consejo de Seguridad para suceder a António Guterres, la diplomática guyanesa asumirá el cargo de manera provisional por dos meses. La Asamblea General deberá ratificar la decisión.",
+   "etiquetas": [
+    "ONU",
+    "Naciones Unidas",
+    "Geopolítica"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/propuesta-catherine-pollard-como-secretaria-general-interina-de-la-onu/a-80273221?maca=spa-rss-sp-all-1122-rdf"
+    },
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-21/la-onu-busca-una-salida-a-su-crisis-con-la-guyanesa-catherine-pollard-como-lider-interina-durante-dos-meses.html"
+    },
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/america/2026/12/21/crisis-inedita-en-la-onu-ante-la-ausencia-de-un-acuerdo-politico-el-consejo-de-seguridad-nombro-a-una-secretaria-general-interina/"
+    }
+   ],
+   "ultima_hora": "16:50"
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Presidente panameño viajará a Mar-a-Lago y EE. UU. revoca visas",
+   "resumen": "El mandatario panameño sostendrá un encuentro con Donald Trump en Florida. En paralelo, Washington revocó las visas a exfuncionarios panameños y empresarios vinculados a la comunidad china.",
+   "etiquetas": [
+    "Panamá",
+    "Estados Unidos",
+    "Diplomacia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/jose-raul-mulino-viajara-mar-lago-invitacion-donald-trump-escudo-de-las-americas_1_2276386.html"
+    },
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/eeuu-revoca-visa-exadministrador-amp-exsecretario-de-energia-empresarios-comunidad-china_1_2276375.html"
+    },
+    {
+     "nombre": "En Mayúscula",
+     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMzYyUWpfWTEzcDlvMHpEeFJOY0ZOY1pPSktvV2tJc1FlX0FPQUV0N2ZHOGRPeVJkMHEyWW9wZUtFLUY2N2c0dzd2ODFaLUs4WmVlZXV1NVRYalBmVDRKNmhLeUlZWnV6QXU4U2Ffb3lFMFBZeXRpSzdPbnBMMDlsYU4weW1yY2YyM2pIbGZhSW1yLVlKa1FsZ2VwLWxBNjdNMFJVX2hlOUozWmtpM0FHTW9PRnIwd0RNU1A5MTJXdEZKd1ljekszYTNqTGZvcFl4bnBxRW1OMWlHYklvRmc?oc=5"
+    }
+   ],
+   "ultima_hora": "16:50"
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Anthropic cae por debajo de los dos billones de capitalización",
+   "resumen": "Las acciones de la compañía retrocedieron en su debut en el índice Nasdaq-100, borrando miles de millones de valoración. El movimiento ocurrió en una jornada donde el rendimiento del bono a 10 años superó el 5%.",
+   "etiquetas": [
+    "Anthropic",
+    "Nasdaq",
+    "Mercados"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories"
+    },
+    {
+     "nombre": "Benzinga",
+     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdE9QNTBiWEFQT3Y2RkYxM1ktWFQ4NThEQWx1dm9RQzdwWWJ1VzA4QmJ6bkF1MUJxak1YaXgxbnRwaHJoUDFFZGlrY3VkUlZkaWI3eUZyUGQ5UnZWVWpYTGh6VXZQZkFvMjZMRDRhLUdHMnRiM0s5TnpLMmpIcURPdVJ1NHQ5M2JlOURNWFB4TWtUcFpqb09CMkxrLXFMUkdLZG1BenZST3RUeW82dUhtSEdHWUg4bDNIUkZxUWU2a3h3b3NScUF6Wk5hTHVDdw?oc=5"
+    }
+   ],
+   "ultima_hora": "16:50"
+  },
   {
    "categoria": "mundo",
    "titulo": "Ucrania promete reanudar ataques tras rehabilitar circulación en puente de Crimea",
@@ -497,7 +568,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 9268,
-  "salida": 3524
+  "entrada": 7231,
+  "salida": 442
  }
 }
