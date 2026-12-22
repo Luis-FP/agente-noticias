@@ -1,8 +1,75 @@
 {
  "fecha": "2026-12-22",
- "generado": "2026-12-22T12:58-05:00",
+ "generado": "2026-12-22T15:02-05:00",
  "panorama": "Los mercados financieros de Wall Street sufrieron caídas arrastrados por el desplome de las acciones de chips tras la aprobación de nuevas restricciones comerciales de EE. UU. a China. En América Latina, la justicia argentina condenó a prisión al equipo médico responsable de la muerte de Diego Maradona, mientras en Panamá se intensifican los llamados gremiales y eclesiales ante los retos económicos y de seguridad. En el ámbito tecnológico, la Comisión Federal de Comercio (FTC) demandó a Roblox por engañar a los padres sobre la seguridad infantil.",
  "noticias": [
+  {
+   "categoria": "bolsa",
+   "titulo": "Wall Street cae arrastrado por restricciones a chips y tensiones en Oriente Medio",
+   "resumen": "Los mercados de valores de Estados Unidos sufrieron fuertes caídas este martes debido a las nuevas restricciones a la exportación de chips y al encarecimiento del petróleo. Las acciones tecnológicas y de semiconductores, especialmente Nvidia, lideraron los retrocesos en la sesión bursátil.",
+   "etiquetas": [
+    "Wall Street",
+    "Nvidia",
+    "bolsa de valores"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Yahoo Finance",
+     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQVgzLVF1VHV6Z1VJemJzbi0yVnVaWF91U0w3ME5ONjNLcE5WZHhSaC1hakY1NDJ2Zi1XdE9xall3NzNOX0I5cUxadEhpNFAzZ0tyTk84a2Exd2l4eVdPYUdEV1N0d1JpeE5vTFRJUWFpXzlobFB3T05uaUQzSVJBYW5qSW9tNDUyendqcHV6OVRCQTVfVkww?oc=5"
+    },
+    {
+     "nombre": "Nasdaq",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQejRpRFE2YktENXdPem9PeEZtUTBCRzZ5Njh5R0lBZ3FUUkxlcld1WHk1QW1sQ201T2lFSHdfOGNBS2piYnpQeE1TX2Q5UldXRlBCRHZWZ2M5LTBHWUI3ck1sX3lCbk1pV3JGZ1E5VGxvQ1JGZy1SLVBLMV9LT1BDQl95cDJjZU9PQ3FzRm5DMGFOWFFOOWs3Sy1fY20tUGJ5NHBWV0k1RWRia2NOQXBxLTA3OFpncHpHZWZR?oc=5"
+    },
+    {
+     "nombre": "Reuters",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5"
+    },
+    {
+     "nombre": "Seeking Alpha",
+     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcXBhU0dQTXJ4dUFYOV9pcE9xWGZQekhVclVlM0Y2NGZyc2VTV29TSFUxYUQwZDZpQmJ5QldwUGhQLTBwa2tqdmtqVVZYZndETG9oZ2hhdGNubXNFaWcwNzNFN09xQnN1WGF1eDhTZU9GQkhYbzljQlVqSTRwcUpQNGg4VWMwVm5MNjQwZDlwcWEyZ3BvV2pWT2RzUmhmSlRfTS1VTkw1UQ?oc=5"
+    },
+    {
+     "nombre": "The Economic Times",
+     "enlace": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNQlZlY20yOWhyeU5QTFVyX2JLVUpMRkthRjd2OXJ0YlVqc29zc2FJN3ozWVVoc1pJYjRfZldHZHJjSExqblk1SUdzTUE2TC1PbG8zamNreEludVRPajRscndWVjdja0ZveFZhdVVzT0FISVh0a1hnTmFkZ0xkc1FaOC1oeU53RXk1RDF2NHc4eHFrNVZaRG1uRkpIYWdweFpORzZGSk8tVFZfcmxGMlNBbnJETFpQemExWElNYTRYM0lLdU9Od2tfRW9qUTcycm1JenBNRUFQeVN6bll2OXl1ZUljblhrNGdxYW5lXzlSRzB6V2IzUFlBU2dVaVk5MG5wUTFBSEdONm4yUFozb3hObm5aLWtnTG8teW1RUzRwdzB0YXR2ZTRF0gGsAkFVX3lxTE81WHRRYmkzZUFzU0hrTVlIY21WRHpWNDl4S3hsRDVwRmlZUV8xUHNtTDE1UzBLdWlseU95WWVSRTV1MkFuSGRrTlVoSkJsci1wVzIyZ290b3lYaU8zR0FKM0hVbXhKd2hwSERRWWxpaVNCeE54dFV5VklBQXFhd1RpTFdsYkl1bURXbzNjamtHdFpzQkF0Ul9WM0JnSzRxZUlLellKYWdlODJjMHpWNXJpLTRvclp0WU9VYW5IVzRDYTFfYUFNc1d5NVFYOW9rOUpaYjM4RERwbXduaEhZQjk3YlY4RFZ1LWlSakZ1UnhfNW4wZUVjRmFZZnhHcFpQV19CSlhTcHM4cjFaQWtDNzdUdVptR3N5WEd5Z1dhZFFZYnhwQjBqU1ZwcWRhZA?oc=5"
+    }
+   ],
+   "ultima_hora": "15:02"
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Starship de SpaceX logra recuperar con éxito todas sus etapas en vuelo",
+   "resumen": "La compañía espacial completó una maniobra histórica al lograr que la nave Starship y su propulsor regresaran enteros a la Tierra en el mismo vuelo. El hito marca un avance trascendental para la industria aeroespacial y el transporte orbital.",
+   "etiquetas": [
+    "SpaceX",
+    "Starship",
+    "tecnología"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/ciencia/2026-12-22/regreso-de-la-nave-starship-de-spacex-decimosexto-vuelo-de-prueba-de-elon-musk.html"
+    }
+   ],
+   "ultima_hora": "15:02"
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Una avalancha de lodo en Perú deja al menos 23 muertos",
+   "resumen": "Un deslizamiento de tierra en la región peruana de Puno arrastró dos autobuses de pasajeros y causó la muerte de al menos 23 personas. La tragedia ocurre apenas seis días después de otro alud que dejó 25 fallecidos en el centro del país.",
+   "etiquetas": [
+    "Perú",
+    "desastre natural",
+    "víctimas"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/america/2026-12-22/una-avalancha-de-lodo-causa-al-menos-23-muertos-en-peru-la-segunda-en-menos-de-una-semana.html"
+    }
+   ],
+   "ultima_hora": "15:02"
+  },
   {
    "categoria": "mundo",
    "titulo": "Condenan a prisión al equipo médico de Maradona",
@@ -410,7 +477,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 9422,
-  "salida": 3218
+  "entrada": 6257,
+  "salida": 473
  }
 }
