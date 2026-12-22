@@ -1,8 +1,46 @@
 {
  "fecha": "2026-12-21",
- "generado": "2026-12-21T16:50-05:00",
+ "generado": "2026-12-21T22:29-05:00",
  "panorama": "Los mercados de Wall Street extienden sus ganancias impulsados por el sector tecnológico y las expectativas en torno a la inteligencia artificial, a pesar de la persistencia de la inflación y las altas tasas de interés. En el ámbito internacional, crecen las tensiones en Europa del Este con ataques al puente de Crimea y la investigación de sabotajes rusos en Serbia, mientras que América Latina sigue lidiando con crisis migratorias, los estragos climáticos de El Niño y los movimientos políticos en Venezuela y Panamá.",
  "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "Irán ataca base militar en Kuwait contra antimisiles de EE.UU.",
+   "resumen": "La Guardia Revolucionaria de Irán reivindicó el ataque contra una base militar en Kuwait. La ofensiva se produjo, según Teherán, en respuesta a la violación de su espacio aéreo.",
+   "etiquetas": [
+    "Irán",
+    "Kuwait",
+    "EE.UU."
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/irán-ataca-base-militar-en-kuwait-para-destruir-antimisiles-de-ee-uu/a-80273325?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ],
+   "ultima_hora": "22:29"
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Congreso de EE. UU. envía a Trump leyes de control de chips",
+   "resumen": "El Congreso estadounidense aprobó y envió al escritorio de Donald Trump un paquete de leyes para restringir la exportación de semiconductores. La medida surge tras un grave escándalo de seguridad en Nvidia.",
+   "etiquetas": [
+    "Nvidia",
+    "EE.UU.",
+    "chips"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+    },
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories"
+    }
+   ],
+   "ultima_hora": "22:29"
+  },
   {
    "categoria": "mundo",
    "titulo": "La ONU elige a Catherine Pollard como secretaria general interina",
@@ -568,7 +606,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 7231,
-  "salida": 442
+  "entrada": 6491,
+  "salida": 278
  }
 }
