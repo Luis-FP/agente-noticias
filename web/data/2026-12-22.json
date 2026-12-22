@@ -1,0 +1,416 @@
+{
+ "fecha": "2026-12-22",
+ "generado": "2026-12-22T12:58-05:00",
+ "panorama": "Los mercados financieros de Wall Street sufrieron caídas arrastrados por el desplome de las acciones de chips tras la aprobación de nuevas restricciones comerciales de EE. UU. a China. En América Latina, la justicia argentina condenó a prisión al equipo médico responsable de la muerte de Diego Maradona, mientras en Panamá se intensifican los llamados gremiales y eclesiales ante los retos económicos y de seguridad. En el ámbito tecnológico, la Comisión Federal de Comercio (FTC) demandó a Roblox por engañar a los padres sobre la seguridad infantil.",
+ "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "Condenan a prisión al equipo médico de Maradona",
+   "resumen": "Un tribunal en Argentina condenó a penas de hasta 10 años de prisión a seis profesionales de la salud por su responsabilidad en la muerte de Diego Armando Maradona. La sentencia cierra un largo proceso judicial sobre las negligencias médicas que rodearon el fallecimiento del astro del fútbol.",
+   "etiquetas": [
+    "Argentina",
+    "Maradona",
+    "Justicia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/el-médico-de-cabecera-de-maradona-condenado-a-10-años-de-prisión/a-80280498?maca=spa-rss-sp-all-1122-rdf"
+    },
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/cwzdd10431qdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261222-la-justicia-argentina-da-su-veredicto-sobre-las-circunstancias-de-la-muerte-de-diego-maradona"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "EE. UU. aprueba nuevas restricciones a la exportación de chips",
+   "resumen": "El Congreso estadounidense aprobó leyes para endurecer el control sobre la venta de semiconductores a China para proteger su liderazgo en inteligencia artificial. Pekín y la Unión Europea rechazaron las medidas, advirtiendo de represalias y afectaciones a la soberanía económica.",
+   "etiquetas": [
+    "Estados Unidos",
+    "China",
+    "Tecnología"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-22/el-congreso-de-ee-uu-aprueba-restricciones-al-comercio-de-chips.html"
+    },
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/cjn55zxkegr9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/ee-uu-endurece-los-controles-sobre-la-exportación-de-chips-a-china/a-80275046?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "El primer ministro israelí se reúne con Trump en Florida",
+   "resumen": "Gadi Eisenkot llegó a Florida para reunirse con el presidente Donald Trump en su residencia de Mar-a-Lago, con las guerras de Irán y Gaza como ejes centrales de la agenda. El encuentro busca estrechar lazos y redefinir la estrategia bilateral.",
+   "etiquetas": [
+    "Israel",
+    "Estados Unidos",
+    "Geopolítica"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/us/2026-12-22/trump-y-el-primer-ministro-israeli-eisenkot-hablaran-de-gaza-y-la-guerra-de-iran-en-su-reunion-en-florida.html"
+    },
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/gadi-eisenkot-llega-a-florida-para-entrevistarse-con-donald-trump/a-80280233?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Crisis ambiental en Chile por vertidos contaminantes",
+   "resumen": "Altas concentraciones de sustancias tóxicas de la minera Anglo American fueron vertidas en el principal río de Santiago de Chile, dejando la zona bajo alerta sanitaria. El gobierno chileno solicitó sanciones severas contra la multinacional.",
+   "etiquetas": [
+    "Chile",
+    "Medio ambiente",
+    "Minería"
+   ],
+   "fuentes": [
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/cm7556r1p36qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/cm0ll8lgpnjpo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Canciller alemán rechaza prohibir al partido ultraderechista AfD",
+   "resumen": "El canciller alemán Friedrich Merz descartó impulsar una comisión gubernamental para evaluar la ilegalización de la formación de ultraderecha AfD. El mandatario advirtió que el debate podría beneficiar electoralmente al partido y prefirió dejar la decisión en manos de los estados.",
+   "etiquetas": [
+    "Alemania",
+    "Política",
+    "Ultraderecha"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/merz-rechaza-impulsar-un-proceso-para-ilegalizar-el-partido-afd/a-80279558?maca=spa-rss-sp-all-1122-rdf"
+    },
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-22/merz-se-opone-a-crear-un-grupo-que-analice-la-ilegalizacion-de-afd.html"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Irán cierra servicios públicos por crisis energética",
+   "resumen": "Irán ordenó el cierre de oficinas gubernamentales, colegios y universidades por tercera vez en el mes debido a una severa escasez de combustible. La situación, agravada por sanciones y conflictos, genera apagones diarios en todo el país.",
+   "etiquetas": [
+    "Irán",
+    "Energía",
+    "Crisis"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-22/iran-cierra-oficinas-colegios-y-universidades-por-tercera-vez-en-un-mes-para-ahorrar-energia.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Grupo ASSA vende sus negocios de seguros a Chubb",
+   "resumen": "El conglomerado acordó la venta de sus operaciones de aseguradoras y reaseguradoras en seis países de América Central a la firma Chubb por 1.200 millones de dólares. La transacción multimillonaria está sujeta a la aprobación de los reguladores correspondientes.",
+   "etiquetas": [
+    "Panamá",
+    "Centroamérica",
+    "Economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/chubb-adquiere-negocios-seguros-assa-venta-millonaria_1_2276488.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Panamá conmemora la invasión de 1989 con llamados a la justicia",
+   "resumen": "Panamá recordó un nuevo aniversario de la intervención militar estadounidense de 1989 mediante llamados eclesiales y civiles a la reconciliación y la soberanía. Las autoridades locales insistieron en la importancia de mantener viva la memoria histórica.",
+   "etiquetas": [
+    "Panamá",
+    "Historia",
+    "Política"
+   ],
+   "fuentes": [
+    {
+     "nombre": "ADN Celam",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQelB5TUZKOEZNdUszVHBtc0MtZHVxNHZCRGtOZmJvNThaMnlsczZ0MkthRWQ0RVBMa0V4cmQtQU50aE12WnppanNaN1lqWjBiSWhhT3VkSGFJVkg2VFlJeDUtblEtX2w0ekxySEdmcWRzTFI2M0E2YWdheko2LVlJMlJhSFF0LVlKeVVRTzY3MU03TzFWVE50SmwtTFJqNjNyTmFVNFJpVE1FUkVoMHF3QjFxTFdSVTdieEtYWVk5YmhZS0pyb01Pc2d6NXdpUHVSYjlOSWt2VWloakFSRUdv?oc=5"
+    },
+    {
+     "nombre": "Pressenza - International Press Agency",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS0hPdGdacVpnekt2YmpWOUc3bVVPNWl2ck8zczBDQ2pacUMxN3JSR2wtZVliZ2FCV0VKcDdBcS1uTm5jYW5wclgzWnFmMEF5Y0VYZng1UzFiRXNjczg3Q1JseWIxS1hMR05yT1ZOSHY5aDV2MFRGLWhGaE9MdkZsdXlubV9yTlVxUUNiNnpLdlg5ZzBEU191N1dxQ3FCdkF0UFhWc3Zkb28tUlpiM0pVaExQd0VRWm5CakRvYkZUZlBDTktTcXZTWlZ2a0VSUXl5aUdVREhyc0xKNGdRYndv?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Gremios en Panamá urgen acciones ante la crisis hídrica",
+   "resumen": "Ocho organizaciones gremiales en Panamá exigieron pasar del diagnóstico a la ejecución de planes concretos frente al desabastecimiento de agua. Los sectores ofrecieron su soporte técnico mediante un Consejo Asesor para mitigar las urgencias del país.",
+   "etiquetas": [
+    "Panamá",
+    "Agua",
+    "Infraestructura"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/crisis-agua-panama-ocho-gremios-piden-acciones-urgentes_1_2276505.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Grupos armados usan drones masivamente en Colombia",
+   "resumen": "Guerrillas y disidencias incrementaron notablemente el uso de drones comerciales adaptados para atacar a la Fuerza Pública y a civiles en territorio colombiano. Las autoridades reconocen limitaciones operativas para frenar esta nueva modalidad de asedio aéreo.",
+   "etiquetas": [
+    "Colombia",
+    "Seguridad",
+    "Conflicto"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/colombia/2026/12/21/los-drones-de-los-grupos-armados-le-quitaron-al-estado-colombiano-el-dominio-del-aire/"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Alerta en Argentina por reclutamiento de ciudadanos para la guerra",
+   "resumen": "Ciudadanos argentinos en situación de vulnerabilidad han sido contactados en las calles bajo engaños para ser reclutados como combatientes en Rusia. El gobierno argentino ya contabiliza múltiples casos bajo investigación oficial.",
+   "etiquetas": [
+    "Argentina",
+    "Rusia",
+    "Guerra"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/argentina/2026-12-22/un-argentino-sin-techo-es-reclutado-para-la-guerra-de-rusia-se-llevaron-a-mi-hijo-con-enganos.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "El Salvador prevé caídas agrícolas por el fenómeno de El Niño",
+   "resumen": "Asociaciones de exportadores salvadoreños estiman reducciones significativas en las cosechas de café y azúcar debido al impacto del calor extremo asociado a El Niño en 2027. El gremio busca amortiguar el golpe mediante monitoreo y precios internacionales favorables.",
+   "etiquetas": [
+    "El Salvador",
+    "Agricultura",
+    "Clima"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/el-salvador/2026/12/22/exportadores-salvadorenos-preven-caidas-en-cafe-y-azucar-por-el-fenomeno-de-el-nino-en-2027/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "FTC demanda a Roblox por engañar sobre seguridad infantil",
+   "resumen": "La Comisión Federal de Comercio de EE. UU., junto con los estados de Pensilvania y Utah, presentaron una demanda contra Roblox y su consejero delegado. Acusan a la plataforma de prácticas comerciales engañosas al ocultar los riesgos reales de contacto entre menores y adultos.",
+   "etiquetas": [
+    "Roblox",
+    "Ciberseguridad",
+    "Regulación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
+    },
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Gigantes tecnológicos chinos eligen chips alternativos a Nvidia",
+   "resumen": "Empresas chinas como ByteDance, Alibaba y Tencent han comprometido la adquisición masiva de procesadores de inteligencia artificial alternativos ante las sanciones occidentales. La medida busca asegurar potencia de cálculo local frente a los controles de exportación de EE. UU.",
+   "etiquetas": [
+    "China",
+    "Inteligencia Artificial",
+    "Semiconductores"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/robotica-e-ia/china-ha-encontrado-quien-sustituir-chips-para-ia-nvidia-intel"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Google admite que la búsqueda por IA reduce el tráfico a webs",
+   "resumen": "Google reconoció en una publicación que sus funciones de búsqueda impulsadas por inteligencia artificial disminuyen considerablemente las visitas a editores y sitios web externos. Esta caída del tráfico web genera preocupación entre creadores de contenido y medios digitales.",
+   "etiquetas": [
+    "Google",
+    "Inteligencia Artificial",
+    "Internet"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Uber y WeRide expanden su alianza de vehículos autónomos a Londres",
+   "resumen": "La compañía WeRide introducirá sus vehículos autónomos GXR en las calles de Londres en las próximas semanas gracias a su alianza estratégica con Uber. El despliegue marca un nuevo avance en la expansión comercial del transporte sin conductor en Europa.",
+   "etiquetas": [
+    "Uber",
+    "Transporte",
+    "Tecnología"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Cognition lleva su agente de programación Devin a dispositivos móviles",
+   "resumen": "La empresa tecnológica adaptó su agente de inteligencia artificial Devin para funcionar en iPhone y iPad. Con esta herramienta, los desarrolladores pueden delegar tareas de código y fusionar software directamente desde entornos móviles.",
+   "etiquetas": [
+    "Inteligencia Artificial",
+    "Software",
+    "Apple"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Wall Street retrocede ante el desplome de acciones de chips",
+   "resumen": "Los principales índices bursátiles de Wall Street cerraron a la baja arrastrados por fuertes caídas en las acciones de Nvidia y otros fabricantes de semiconductores. Los inversores reaccionaron negativamente a las nuevas restricciones a la exportación de tecnología hacia China.",
+   "etiquetas": [
+    "Wall Street",
+    "Acciones",
+    "Tecnología"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories"
+    },
+    {
+     "nombre": "The Journal Record",
+     "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEFfVlBPVkFSZmlQbjdhRW5zWDBBeEZDNHpnVGpRNy1id0JzUV9TU19EZ3JDODhsaWRFOVpWbGVvVURveXc5akFvZFg0d1cxQmR2OXNLZEFjdUw0OGtnRUxoRzBvV0tzRjNEMWNGUmgzMVJqZExiV01GVHBpTkVzVThxZmpESFkwWjYwZEYtUXh5aTROMVE?oc=5"
+    },
+    {
+     "nombre": "Reuters",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5"
+    },
+    {
+     "nombre": "Reuters",
+     "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5"
+    },
+    {
+     "nombre": "Idaho State Journal",
+     "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQMkdBT214WEVZcmxna3QyU3lZcDZsa2NXZWY3dkhWNHRrTUV5aU1UcG5nOWtxaU8tcnQtVjZjbUdmMkdmTzRQOEc4dGNHUGI5Tm84R2xnM25Ncmlxb1Q2M2xLaWQ2bzVQeUNOM3RmYTZDMHo3OWlGV3FhOGhzMDF1Rzg5cUpkcEdnWENoV2pBMmhzMGVLYmR5amJiU01IZHluZG9qb1RERkwzbGNqZldMWW9sdDZzWV9sX1BHUzBzVmxha1U1VUxGTnZ5TXBqZlVqQnd4R2tsc0dxelAwd0ZtNkxyZzEwNldkUTktdTEzVFNPSWVjRW9jZzBzbERkWVk?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "S&P Global rebaja la calificación crediticia de Nvidia",
+   "resumen": "La agencia S&P Global recortó la nota de crédito de Nvidia debido a investigaciones en curso y al riesgo de potenciales violaciones de los controles comerciales. Aunque los fundamentos financieros siguen sólidos, la firma advirtió sobre incertidumbres regulatorias.",
+   "etiquetas": [
+    "Nvidia",
+    "Bolsa",
+    "Finanzas"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "El rendimiento del bono del Tesoro de EE. UU. se mantiene elevado",
+   "resumen": "Los rendimientos de la deuda soberana estadounidense continuaron cotizando por encima del umbral del 5% en una semana de operaciones reducidas por festivos. Los mercados permanecen atentos a los próximos indicadores de inflación publicados por la Reserva Federal.",
+   "etiquetas": [
+    "Estados Unidos",
+    "Bonos",
+    "Economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "El frenesí de inversión en IA impacta en los tipos hipotecarios",
+   "resumen": "Analistas advierten que la alta demanda de financiación impulsada por la infraestructura de inteligencia artificial podría mantener las tasas hipotecarias en torno al 7%. La economía de los consumidores estadounidenses comienza a reflejar los costos indirectos del auge tecnológico.",
+   "etiquetas": [
+    "Inversión",
+    "Inteligencia Artificial",
+    "Economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "EE. UU. restringe reembolsos de créditos fiscales a inmigrantes",
+   "resumen": "La administración de Donald Trump limitó el acceso a cuatro créditos fiscales reembolsables, afectando potencialmente a cientos de miles de declarantes. La medida recorta beneficios destinados a familias trabajadoras con estatus migratorio específico.",
+   "etiquetas": [
+    "Estados Unidos",
+    "Impuestos",
+    "Inmigración"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html"
+    }
+   ]
+  }
+ ],
+ "uso": {
+  "modelo": "gemini-3.5-flash-lite",
+  "entrada": 9422,
+  "salida": 3218
+ }
+}
