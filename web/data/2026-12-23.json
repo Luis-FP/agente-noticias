@@ -1,8 +1,46 @@
 {
  "fecha": "2026-12-23",
- "generado": "2026-12-23T12:54-05:00",
+ "generado": "2026-12-23T14:41-05:00",
  "panorama": "Los mercados financieros reaccionan ante el avance de la inflación subyacente en Estados Unidos y las tensiones comerciales por restricciones a los chips, mientras Rusia intensifica los bombardeos sobre Ucrania previo a una tregua navideña. En América Latina, la crisis ambiental por vertidos industriales en Chile y los deslizamientos fatales en Perú marcan la agenda, destacando también los avances en el Canal de Panamá para asegurar su suministro hídrico.",
  "noticias": [
+  {
+   "categoria": "bolsa",
+   "titulo": "El rendimiento del bono del Tesoro a 10 años supera el 5% por la inflación",
+   "resumen": "Los inversores reaccionan ante el indicador de inflación preferido de la Reserva Federal, que superó las expectativas. Esto impulsó el rendimiento de los bonos del Tesoro estadounidense a diez años por encima del 5,03%.",
+   "etiquetas": [
+    "bonos",
+    "inflación",
+    "Reserva Federal"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
+    }
+   ],
+   "ultima_hora": "14:41"
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Paraguay declara catástrofe climática por inundaciones con al menos 24 muertos",
+   "resumen": "El Gobierno paraguayo decretó el estado de catástrofe climática durante 120 días debido a las graves inundaciones que afectan al país. La medida habilita el despliegue de las Fuerzas Armadas para tareas de rescate y asistencia humanitaria.",
+   "etiquetas": [
+    "Paraguay",
+    "inundaciones",
+    "catástrofe climática"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261223-paraguay-declara-la-cat%C3%A1strofe-clim%C3%A1tica-durante-120-d%C3%ADas-por-las-inundaciones-que-dejan-al-menos-26-muertos"
+    },
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/mundo/suramerica/paraguay-decreta-catastrofe-climatica-inundaciones-balance-24-fallecidos_1_2276697.html"
+    }
+   ],
+   "ultima_hora": "14:41"
+  },
   {
    "categoria": "mundo",
    "titulo": "Rusia intensifica ataques a Ucrania antes de tregua navideña",
@@ -486,7 +524,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 9541,
-  "salida": 3784
+  "entrada": 6040,
+  "salida": 316
  }
 }
