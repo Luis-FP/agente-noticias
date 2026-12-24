@@ -1,8 +1,54 @@
 {
  "fecha": "2026-12-23",
- "generado": "2026-12-23T14:41-05:00",
+ "generado": "2026-12-23T21:55-05:00",
  "panorama": "Los mercados financieros reaccionan ante el avance de la inflación subyacente en Estados Unidos y las tensiones comerciales por restricciones a los chips, mientras Rusia intensifica los bombardeos sobre Ucrania previo a una tregua navideña. En América Latina, la crisis ambiental por vertidos industriales en Chile y los deslizamientos fatales en Perú marcan la agenda, destacando también los avances en el Canal de Panamá para asegurar su suministro hídrico.",
  "noticias": [
+  {
+   "categoria": "bolsa",
+   "titulo": "Wall Street cierra al alza impulsado por Nvidia y tregua comercial",
+   "resumen": "Los índices de Wall Street concluyeron la jornada con ganancias gracias al repunte de Nvidia y la extensión por seis meses de la tregua comercial entre Estados Unidos y China. Los inversores mantuvieron la cautela ante los datos de inflación mientras evaluaban las restricciones a la exportación de chips.",
+   "etiquetas": [
+    "Wall Street",
+    "Nvidia",
+    "guerra comercial"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Reuters",
+     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5"
+    },
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+    },
+    {
+     "nombre": "U.S. News & World Report",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSDlRVU1rcEUyLWtfLW1WWHB3SGQzTTg5bWJDNE15UTN2Q210UXMtWjVjS0VFTVJnS2xieEJSenpOTnB5eDZYYkhyOU5ESHZ3NmM5RWVGMk5wM3ZCSnN6UDJvTXR6dHB4YXdhWlJHellfNEc3Znd5NmZNOHNoS1VBM0V5UFFCMjBFYVFXOEZSRnlYWFVQSUdkaFBhZk9YcFVKaUFVV3JmVW4wcFh2U1BoZVZUWGVZWUgy?oc=5"
+    }
+   ],
+   "ultima_hora": "21:55"
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Sam Altman propone crear una agencia federal para la seguridad de la IA",
+   "resumen": "El director ejecutivo de OpenAI advirtió que los modelos de inteligencia artificial están superando la capacidad humana en áreas críticas. Por ello, instó a establecer límites regulatorios y crear una nueva agencia federal que supervise el desarrollo tecnológico.",
+   "etiquetas": [
+    "Sam Altman",
+    "regulación IA",
+    "OpenAI"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+    },
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories"
+    }
+   ],
+   "ultima_hora": "21:55"
+  },
   {
    "categoria": "bolsa",
    "titulo": "El rendimiento del bono del Tesoro a 10 años supera el 5% por la inflación",
@@ -524,7 +570,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 6040,
-  "salida": 316
+  "entrada": 7034,
+  "salida": 314
  }
 }
