@@ -1,8 +1,25 @@
 {
  "fecha": "2026-12-24",
- "generado": "2026-12-24T12:43-05:00",
+ "generado": "2026-12-24T14:39-05:00",
  "panorama": "Los mercados financieros de Estados Unidos cerraron al alza en una jornada navideña impulsados por la prórroga de la tregua comercial entre Washington y Pekín. En América Latina, Venezuela cumple seis meses de los devastadores terremotos mientras persisten llamados internacionales por los presos políticos, y en Europa, la justicia de Países Bajos prohibió la venta de las gafas inteligentes de Meta por vulneración de la privacidad.",
  "noticias": [
+  {
+   "categoria": "latam",
+   "titulo": "Trump confirma que firmará ley que restringe chips de IA a China",
+   "resumen": "El presidente de Estados Unidos aseguró que no vetará la nueva regulación sobre semiconductores. La medida abrirá una fuerte batalla comercial con Pekín.",
+   "etiquetas": [
+    "chips",
+    "China",
+    "Estados Unidos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/us/2026-12-24/trump-asegura-que-firmara-la-ley-que-restringe-el-comercio-de-chips-para-inteligencia-artificial-con-china.html"
+    }
+   ],
+   "ultima_hora": "14:39"
+  },
   {
    "categoria": "mundo",
    "titulo": "Ucrania y Rusia reportan infracciones mutuas tras el inicio de la tregua navideña",
@@ -366,7 +383,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 9497,
-  "salida": 2588
+  "entrada": 5620,
+  "salida": 127
  }
 }
