@@ -1,0 +1,372 @@
+{
+ "fecha": "2026-12-24",
+ "generado": "2026-12-24T12:43-05:00",
+ "panorama": "Los mercados financieros de Estados Unidos cerraron al alza en una jornada navideña impulsados por la prórroga de la tregua comercial entre Washington y Pekín. En América Latina, Venezuela cumple seis meses de los devastadores terremotos mientras persisten llamados internacionales por los presos políticos, y en Europa, la justicia de Países Bajos prohibió la venta de las gafas inteligentes de Meta por vulneración de la privacidad.",
+ "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "Ucrania y Rusia reportan infracciones mutuas tras el inicio de la tregua navideña",
+   "resumen": "Autoridades ucranianas y rusas se acusan mutuamente de violar el alto el fuego con ataques de artillería y drones. A pesar de los incidentes, Kiev no considera que la tregua se haya roto por completo.",
+   "etiquetas": [
+    "Ucrania",
+    "Rusia",
+    "Guerra"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-24/la-tregua-avanza-en-ucrania-pese-a-las-violaciones-denunciadas-por-kiev-y-moscu.html"
+    },
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/ucrania-y-rusia-se-acusan-mutuamente-de-violar-la-tregua/a-80292340?maca=spa-rss-sp-all-1122-rdf"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261224-empieza-tregua-rusia-ucrania-con-pocas-expectativas-de-que-se-cumpla"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Un atentado suicida en un funeral deja 27 muertos en Pakistán",
+   "resumen": "Un hombre detonó su chaleco explosivo durante una oración fúnebre en la zona fronteriza con Afganistán. El ataque provocó medio centenar de heridos y fue condenado por las autoridades paquistaníes.",
+   "etiquetas": [
+    "Pakistán",
+    "Terrorismo",
+    "Afganistán"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-24/varios-muertos-en-un-atentado-suicida-durante-un-funeral-en-pakistan.html"
+    },
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/ataque-suicida-en-funeral-deja-al-menos-27-muertos-en-pakistán/a-80291564?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Trump rebaja expectativas de intervención militar en Cuba por falta de petróleo",
+   "resumen": "El presidente estadounidense descartó una acción militar inminente en la isla debido a la ausencia de recursos petroleros. Washington evalúa vías alternativas para presionar un cambio político.",
+   "etiquetas": [
+    "Cuba",
+    "Estados Unidos",
+    "Política"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-trump-rebaja-las-expectativas-de-una-intervenci%C3%B3n-militar-en-cuba-y-destaca-que-la-isla-no-tiene-petr%C3%B3leo"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Finaliza el divorcio del presidente del Grupo SK en Corea del Sur por US$700 millones",
+   "resumen": "La justicia confirmó el acuerdo económico que pone fin a una disputa legal de nueve años. El fallo representa uno de los mayores acuerdos de divorcio en la historia del país asiático.",
+   "etiquetas": [
+    "Corea del Sur",
+    "Grupo SK",
+    "Economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/cqz00m8npv77o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Brasil implementa semana laboral reducida y dos días de descanso",
+   "resumen": "Entró en vigor la normativa que limita la jornada semanal a 42 horas y garantiza dos días libres sin afectar los salarios. La medida busca mejorar las condiciones laborales en el país sudamericano.",
+   "etiquetas": [
+    "Brasil",
+    "Trabajo",
+    "Economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-navidad-antes-de-tiempo-en-brasil-los-trabajadores-tienen-ahora-derecho-a-dos-d%C3%ADas-de-descanso-a-la-semana"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Venezuela conmemora seis meses del doble terremoto en medio de la crisis humanitaria",
+   "resumen": "Se cumple medio año del sismo que devastó La Guaira, donde los afectados continúan viviendo en carpas y con cifras oficiales de fallecidos congeladas. Organizaciones y la Iglesia han exigido mayor asistencia y justicia para las víctimas.",
+   "etiquetas": [
+    "Venezuela",
+    "Terremoto",
+    "La Guaira"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Panamá América",
+     "enlace": "https://www.panamaamerica.com.pa/trazo-del-dia/trazo-del-dia-24-de-diciembre-de-2026-1283823"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261223-seis-meses-del-doble-terremoto-la-dolorosa-navidad-de-los-venezolanos-que-sobrevivieron"
+    },
+    {
+     "nombre": "NTN24",
+     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRnZzbXVMbWNTdTVUV01vV0hJSGJhVFB5ek5kUXRBWEFXbGVpSURpMzhONFp1T2NDTmwzRzlXOThQX3hHWjNqVjF3dC02cDFIb29WYnEyTUtGc0wtYkpKRDViR3dCUG1oY2lSUXd1RGZjWmk4OS1jczBZbzdXb1B3b2FJYWxNYWtXNWhMUXBwVFZDaVBGekFRaTZJTzA3ZS1rWUZDbTRncU9zM3hyRVpScE5VNWdxdVJrUmdfX1NMYzlMWV9LYUxNZkREcDBkWjlUZ012YV9MU2pGZlBEelHSAd4BQVVfeXFMUFBaOEFobWhvR0V2VXhXNDJ1al9FUi1RVzJRUGcxT1RCOS1FbUZfb1FnQUhXV2cySDNNX1dncjc1WExWTkZmVnVLWDJkRmQyVUd4c041dGVVbDFhSmxnUEthZzhZcEhWTDFRNUpqV1JaN21DUE1WWWRZR3VSZjFJWktxb216MkNTeGItU2pHUHUtcktUbVFRR0M5TkhkclRFaVY4QjFIR3NPMVZhbjFVYUZjd1JEUlNnRnhXZWRTaUU1aHR3NUhHQTB0WTdiZ201N3BNOWY1RmtHak5KRkxn?oc=5"
+    },
+    {
+     "nombre": "Facebook",
+     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOTFuTFQxS2cxaHhGMk1tLVg5d3lIOVoxUDNfS1NrM3NZLWRlZ21xWFNXMmplN194S2dfUEd4Y1Ffb0ZmMEFkYVBiRzFtUGt6NzhCbGNFTTZnZXdpUEc4eWd4Ym1CWGJaV1JvVWxlN1ZvWkptMW9qR05VaUJLTkhjLVJnb3gxWklldkNCSDN0ZjBGMEpyY3hveXRBNVAteWszb283UWpybjJNSElsQlBJcHY0NDJWLV84QWZudGR0NWF2WlZYd0VGWXBfQU1nOWNZeEZ1OC1Uc1FGX3VSYUtvQkluVGJoRHJD?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "La OEA exige la liberación de presos políticos en Venezuela, Cuba y Nicaragua",
+   "resumen": "El organismo internacional reclamó la excarcelación de cientos de personas detenidas por motivos políticos en la región. La petición se da en vísperas de las celebraciones navideñas para las familias afectadas.",
+   "etiquetas": [
+    "OEA",
+    "Derechos Humanos",
+    "Latinoamérica"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Efecto Cocuyo",
+     "enlace": "https://efectococuyo.com/internacionales/oea-pide-liberar-todos-los-presos-politicos/"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Alud en el sur de Perú deja más de 50 muertos y decenas de desaparecidos",
+   "resumen": "Un deslizamiento de tierra provocado por lluvias torrenciales afectó gravemente a la región andina. Los equipos de rescate continúan la búsqueda de sobrevivientes entre los escombros.",
+   "etiquetas": [
+    "Perú",
+    "Desastre natural",
+    "Clima"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261223-tragedia-por-un-alud-en-per%C3%BA-deja-ya-m%C3%A1s-de-50-muertos-y-60-desaparecidos"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "El Canal de Panamá proyecta mayor actividad de carga para 2027",
+   "resumen": "La administración de la vía interoceánica prevé un repunte en el transporte de contenedores y productos energéticos para el próximo año. El canal se prepara para afrontar retos climáticos extremos.",
+   "etiquetas": [
+    "Panamá",
+    "Canal de Panamá",
+    "Economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Mundo Marítimo",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdEVRSTJBNUJ6d1E2WUExY3lwaXdRZjgzWjIyOEFtNmt3VjFBR19aa1JtVFl5TUZkYjFqQzlKVlR3d19VQ0VndVpBbzdNQllhajdfM0Z4UGxrbGtJZ3FscHBNbHQ2NTlmVFNHT05YTG1NMjdPSjV5SDBtd2E5VVVPSFNpd1g2Y1JhVmFKbG1BcWpRZFB4WGJPOElaYmxuNkNDWmtHM2FWRnk0Unp3bTdfcUNaZVV2eWkyZl9uaU5Rd2ZJS3EyMHV4cg?oc=5"
+    },
+    {
+     "nombre": "PortalPortuario",
+     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWGdZdTlvWUVUVmJ4S3haRDlkWjF3SHpDZnNrMHJFU210OUs0MURXNzhic3QzeXIwcVZhZ19jLWw5aElEb2dXVUM3eHEzYXFhU0dKMVF2MDFZcWMxeHpFWUo0TWtESlZsc2VYS0Z0a3V4amtwanpKZmhhQzVramsybTFzX0ZqUEdUc1BQcEx2eGU2RC13UHpKV1ZDYVlkVFYzNTlNMEZBc2F1cm5C?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Remesas familiares en El Salvador crecen un 2,9% hasta noviembre",
+   "resumen": "El Banco Central de Reserva reportó un máximo histórico de 9.289 millones de dólares en ingresos por remesas. No obstante, el ritmo de crecimiento se desaceleró frente al ejercicio anterior.",
+   "etiquetas": [
+    "El Salvador",
+    "Remesas",
+    "Economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/el-salvador/2026/12/24/las-remesas-familiares-a-el-salvador-alcanzan-un-maximo-de-usd-92895-millones-hasta-noviembre/"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Rescatan con vida a 26 mineros atrapados por una riada en Bolivia",
+   "resumen": "Un grupo de trabajadores fue rescatado tras quedar bajo tierra debido a las intensas lluvias en el norte de La Paz. Las precipitaciones en la zona ya han dejado varios fallecidos.",
+   "etiquetas": [
+    "Bolivia",
+    "Minería",
+    "Clima"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/america/2026-12-24/rescatados-con-vida-26-mineros-que-quedaron-atrapados-bajo-tierra-por-una-riada-en-bolivia.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Conceden casa por cárcel al exministro venezolano Pedro Tellechea",
+   "resumen": "El exfuncionario y expresidente de Pdvsa recibió una medida cautelar de arresto domiciliario junto a otros implicados. La decisión judicial forma parte de los procesos recientes en el sector petrolero.",
+   "etiquetas": [
+    "Venezuela",
+    "Pedro Tellechea",
+    "Justicia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Efecto Cocuyo",
+     "enlace": "https://efectococuyo.com/politica/quien-es-pedro-tellechea-el-exministro-venezolano-que-recibio-casa-por-carcel/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Tribunal de Países Bajos prohíbe la venta de gafas inteligentes de Meta",
+   "resumen": "Un juzgado de Ámsterdam ordenó la suspensión cautelar de la comercialización de los dispositivos en el país europeo. La corte determinó que la tecnología incumple las normativas de privacidad al grabar sin consentimiento.",
+   "etiquetas": [
+    "Meta",
+    "Países Bajos",
+    "Privacidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "enlace": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+    },
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/otros-dispositivos/paises-bajos-prohibe-gafas-inteligentes-meta-vulnerar-privacidad"
+    },
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+    },
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Roblox pagará US$75 millones para resolver demanda sobre seguridad infantil en Texas",
+   "resumen": "La plataforma de videojuegos aceptó un acuerdo financiero con el estado para cerrar litigios sobre protección de menores. Como parte del pacto, deberá implementar filtros más estrictos contra depredadores en línea.",
+   "etiquetas": [
+    "Roblox",
+    "Texas",
+    "Ciberseguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "SpaceX admite restricciones en la velocidad de Starlink en Ucrania",
+   "resumen": "La compañía espacial reconoció haber limitado el servicio en territorio ucraniano tras detectar su uso en operaciones con drones militares. La medida contó con el visto bueno de agencias de defensa estadounidenses.",
+   "etiquetas": [
+    "SpaceX",
+    "Starlink",
+    "Ucrania"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/espacio/spacex-admite-que-freno-starlink-ucrania-supuestamente-se-estaban-saltando-normas-ucrania-niega"
+    },
+    {
+     "nombre": "Ars Technica",
+     "enlace": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Jensen Huang anuncia que Nvidia operará también como empresa de modelos de IA",
+   "resumen": "El director ejecutivo de Nvidia confirmó que la compañía desarrollará sus propios modelos fundacionales de inteligencia artificial. Este movimiento intensifica la competencia en el sector tecnológico avanzado.",
+   "etiquetas": [
+    "Nvidia",
+    "Inteligencia Artificial",
+    "Jensen Huang"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "enlace": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Wall Street cierra al alza en la víspera de Navidad impulsado por tregua comercial",
+   "resumen": "Los principales índices bursátiles de Estados Unidos registraron ganancias en una sesión reducida por festivos. El mercado reaccionó positivamente a la extensión del acuerdo comercial entre Washington y Pekín.",
+   "etiquetas": [
+    "Wall Street",
+    "Bolsa",
+    "Economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Yahoo! Finance Canada",
+     "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYXZBSFVOOG82M3RvV0lCMVBwSXdHN1JVOVFOVkhHaGthcnhIVEVfUUJfVm1nckRCdWNMMVlGcVRnVV9qMFU5MVI5cWE1ZU1IUS1mTnBJWlBBSXlLNTlGeEFVdnFEQi1XdFpmdjBwdjNJdEpHVW1aTG5nUnpvMUN2N2tNTU0?oc=5"
+    },
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html"
+    },
+    {
+     "nombre": "Benzinga",
+     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTmxtV0dXOFA5UWwxN05PaWNBczk2VmNJN3ZiSEhHbkUyUHZkeGlGVThVWFo0cldEVWhrSmFsaXZPNlVDY0RQZHM4NHJHUzJVM3RoVHRTRWhpbDVpaEhzQmZVZ2puU3QyNW1Ud1pranVoZEkxdVVCdXA2TzJNQnZlTV9uR3doV3l6RVo1eVZVeWFNTU9HbzIwSFU3YjlwME5FUGpSMU5sc2huY3JXbTVBMl85VzIyTGljdWZCN0NuU2FLLWN5V2V3RGFQY2F1Z2tNMGF3?oc=5"
+    },
+    {
+     "nombre": "Reuters",
+     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5"
+    },
+    {
+     "nombre": "Seeking Alpha",
+     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN2lLYnJCWFFnWGQ1XzhyM3hUa21MOUtDTHVVNVAzMHMwZ0E5T3dCV0xfODBXNDZGTk1pclZZM3pnVTlBQmRqd3VYVXVWS1g4MC03anVyX0FackVlZ0F5R3J1SEhQNzVzaWJYeEhPaVNxMDVYU2FjZ194T09Tbk80ZWNFRDRiMmg3dzRKcEczQUtSZmZZQ0QwajhLUjVTWDNxR1ljaVdWQm5TSWhpSnNCYg?oc=5"
+    },
+    {
+     "nombre": "24/7 Wall St.",
+     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPXzVaVUQydTIxN3VqTmlfNHB3eXpCNnFMZzRqRHVNRWFSaGhJeXJtdk80eVZIMFlNdWdoRjFkOGxhalpDYkx6UUVpTHZ3eklIcTJpQllKTUlmZzkyYU9VQzRUOGRJZGg0NVI0SlM0MWFuRkdyMDdRbTZ3V0lvWk1XWENvaDNFMVItVkF6SnZRTW80SWd1Vms0SUF5RHcxNU9meU9nal9WXzJ1X0g2cTRjT0F6TDFXS0JKbWVIaExETQ?oc=5"
+    },
+    {
+     "nombre": "Seeking Alpha",
+     "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsTzdVZXp0YTlRMmRoOG1YNy0zY2JhWFdSSGgwSWFKTDRDbzZpWDBRTHlrUnd0bVc5OExmSm9zQUMzdnZyTEdTekpkLWRLbGZqUTlwUkQwYzRMYzMxblNCdjhoenlCNW81UFFuVGdMUXpVbG9MVXFuZG5B?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Expertos señalan a la ciberseguridad como prioridad de inversión ante ataques impulsados por IA",
+   "resumen": "Analistas financieros recomiendan incrementar la exposición a empresas de seguridad informática para 2027. El uso de inteligencia artificial por parte de ciberdelincuentes está acelerando la vulnerabilidad corporativa.",
+   "etiquetas": [
+    "Ciberseguridad",
+    "Inteligencia Artificial",
+    "Inversión"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
+    },
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html"
+    }
+   ]
+  }
+ ],
+ "uso": {
+  "modelo": "gemini-3.5-flash-lite",
+  "entrada": 9497,
+  "salida": 2588
+ }
+}
