@@ -1,8 +1,29 @@
 {
  "fecha": "2026-12-25",
- "generado": "2026-12-25T12:45-05:00",
+ "generado": "2026-12-25T14:27-05:00",
  "panorama": "La actualidad internacional destaca por las tensiones en torno a Finlandia tras el derribo de un misil ruso y la firma inminente en Estados Unidos de la ley que restringe las exportaciones de chips a China. En América Latina, Venezuela y Cuba centran la atención política con llamados a la defensa y conmemoraciones por tragedias recientes, mientras que los mercados bursátiles de EE.UU. analizan la evolución económica de cara al cierre de año.",
  "noticias": [
+  {
+   "categoria": "latam",
+   "titulo": "Apagones masivos afectan a once estados de Venezuela en Navidad",
+   "resumen": "Al menos once estados de Venezuela registraron apagones y fallas eléctricas durante la Nochebuena. La crisis de suministro eléctrico dejó a varias regiones a oscuras en plena celebración navideña.",
+   "etiquetas": [
+    "Venezuela",
+    "apagones",
+    "crisis"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Diario Versión Final",
+     "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXhWaHJlVEtBbENPX2RCMWNKYmkwVHJrckZMMF8yeVA2Rjl5c2wtSDQ3di1jVjVKQXJ6c1J3QkVaTklhVEtKX1RmbE9nanZkRGNRSjdBd1VRd3J6Mzd2X3ZjMExiMzV6aWNnZmtIaWE2M2xFZ2VtV2JSU2NWM0V0ZS0yX3l0RDBfWnI4TU1sTzhCUEUzOHJZcjdETVE2c1kyRm1v?oc=5"
+    },
+    {
+     "nombre": "Banca y Negocios",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMlFDRHVLQUJrQ20yaHJxaXRTckkwSHlUanhMTEFDWkJCU2tRMnRwbXdiQjJvVkx1dGdGcnVVdzRaYTZYbGRLelZnRVBNQlBUb0YxSXZZNzhsN1g4dnFDWGtOcm5YV0NqaFVRemR6akh3TjQ0VEs0MzMtYWNzNXZuOXRYWUd2dkUzWmp0dlZNcFZmQnpYUFhMdVl5UG1saGY0ODFOSVdoTEtPZE9pamJDRE92NHNUVHNRbVVFMzZPUXdqSzlIZVRYSQ?oc=5"
+    }
+   ],
+   "ultima_hora": "14:27"
+  },
   {
    "categoria": "mundo",
    "titulo": "Finlandia confirma que el objeto derribado en su espacio aéreo era un misil ruso",
@@ -410,7 +431,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 9244,
-  "salida": 3322
+  "entrada": 4966,
+  "salida": 142
  }
 }
