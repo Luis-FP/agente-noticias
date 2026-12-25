@@ -1,8 +1,25 @@
 {
  "fecha": "2026-12-25",
- "generado": "2026-12-25T14:27-05:00",
+ "generado": "2026-12-25T18:33-05:00",
  "panorama": "La actualidad internacional destaca por las tensiones en torno a Finlandia tras el derribo de un misil ruso y la firma inminente en Estados Unidos de la ley que restringe las exportaciones de chips a China. En América Latina, Venezuela y Cuba centran la atención política con llamados a la defensa y conmemoraciones por tragedias recientes, mientras que los mercados bursátiles de EE.UU. analizan la evolución económica de cara al cierre de año.",
  "noticias": [
+  {
+   "categoria": "bolsa",
+   "titulo": "Wall Street enfrenta nuevos riesgos por posibles alzas de tasas",
+   "resumen": "La bolsa estadounidense afronta nuevos riesgos de cara a 2027. Los inversores se preparan ante la posibilidad de que la Reserva Federal implemente dos aumentos de tasas.",
+   "etiquetas": [
+    "Wall Street",
+    "Reserva Federal",
+    "tasas"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Stocks Down Under",
+     "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yMHFQcUhiMTFuMy1QV2FzMnlIaFFHWkI0VTRhWHFwMU15TXVibDRHUTBIM0RFWXhpVGVKRjV4Q05HaGd4VzNad2hJRGVPRGVMNWtTa21fb1JFOW9XOFZ6alZ1V2hxRU53SXRHX1pOeUZXZw?oc=5"
+    }
+   ],
+   "ultima_hora": "18:33"
+  },
   {
    "categoria": "latam",
    "titulo": "Apagones masivos afectan a once estados de Venezuela en Navidad",
@@ -431,7 +448,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 4966,
-  "salida": 142
+  "entrada": 5474,
+  "salida": 135
  }
 }
