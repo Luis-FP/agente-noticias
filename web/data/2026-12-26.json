@@ -1,8 +1,42 @@
 {
  "fecha": "2026-12-26",
- "generado": "2026-12-26T11:52-05:00",
+ "generado": "2026-12-26T13:21-05:00",
  "panorama": "La jornada está marcada por la escalada de tensiones geopolíticas en torno a Cuba ante la presencia de buques militares estadounidenses y la persistencia de los conflictos en Ucrania y Gaza tras las treguas navideñas. En América Latina, desastres naturales como El Niño golpean con fuerza a Ecuador y Paraguay, mientras Panamá impulsa su infraestructura con importantes avances en el metro y puertos. En el ámbito tecnológico y económico, los analistas evalúan el peso de los gigantes de semiconductores en Wall Street y la creciente presión de la regulación y la ciberseguridad.",
  "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "Ataques rusos en Kiev dejan un muerto y daños",
+   "resumen": "Nuevos ataques rusos en Kiev provocaron la muerte de una persona y dejaron miles de edificios sin calefacción. Las autoridades trabajan para evaluar los daños en la infraestructura.",
+   "etiquetas": [
+    "Ucrania",
+    "Rusia",
+    "Kiev"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/europa/20261226-ucrania-miles-de-edificios-sin-calefacci%C3%B3n-en-kiev-tras-la-reanudaci%C3%B3n-de-los-ataques-rusos"
+    }
+   ],
+   "ultima_hora": "13:21"
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Ataque con misil hutí en Riad deja muertos",
+   "resumen": "La caída de fragmentos de un misil lanzado por los hutíes contra Riad causó al menos dos muertes y 24 heridos. Entre las víctimas figuran ciudadanos extranjeros y locales.",
+   "etiquetas": [
+    "Arabia Saudí",
+    "Hutíes",
+    "Riad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/america/mundo/2026/12/26/al-menos-dos-muertos-y-24-heridos-por-la-caida-de-fragmentos-de-un-misil-lanzado-por-los-huties-contra-riad/"
+    }
+   ],
+   "ultima_hora": "13:21"
+  },
   {
    "categoria": "mundo",
    "titulo": "Rusia reanuda bombardeos en Ucrania tras tregua navideña",
@@ -589,7 +623,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 8837,
-  "salida": 4530
+  "entrada": 5045,
+  "salida": 260
  }
 }
