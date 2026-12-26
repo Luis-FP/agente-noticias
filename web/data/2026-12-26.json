@@ -1,8 +1,58 @@
 {
  "fecha": "2026-12-26",
- "generado": "2026-12-26T13:21-05:00",
+ "generado": "2026-12-26T17:59-05:00",
  "panorama": "La jornada está marcada por la escalada de tensiones geopolíticas en torno a Cuba ante la presencia de buques militares estadounidenses y la persistencia de los conflictos en Ucrania y Gaza tras las treguas navideñas. En América Latina, desastres naturales como El Niño golpean con fuerza a Ecuador y Paraguay, mientras Panamá impulsa su infraestructura con importantes avances en el metro y puertos. En el ámbito tecnológico y económico, los analistas evalúan el peso de los gigantes de semiconductores en Wall Street y la creciente presión de la regulación y la ciberseguridad.",
  "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "Israel asegura haber matado al jefe militar de Hezbolá cerca de Beirut",
+   "resumen": "El ejército israelí abatió a Bilal Abu Issa en un bombardeo aéreo en las inmediaciones de Beirut. El ataque representa la acción de mayor entidad contra la milicia libanesa en el último año.",
+   "etiquetas": [
+    "Israel",
+    "Hezbolá",
+    "Medio Oriente"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/medio-oriente/20261226-israel-atac%C3%B3-y-elimin%C3%B3-al-jefe-del-estado-mayor-de-hezbol%C3%A1-en-un-bombardeo-cerca-de-beirut"
+    }
+   ],
+   "ultima_hora": "17:59"
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Crece la tensión militar entre Estados Unidos y Cuba",
+   "resumen": "Un buque de guerra estadounidense y aviones cisterna fueron avistados cerca de Cuba en medio de crecientes tensiones. El presidente cubano Miguel Díaz-Canel advirtió que el país mantendrá su preparación defensiva ante cualquier agresión.",
+   "etiquetas": [
+    "Cuba",
+    "Estados Unidos",
+    "Tensiones militares"
+   ],
+   "fuentes": [
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261226-cuba-bajo-presi%C3%B3n-qu%C3%A9-significan-los-movimientos-militares-de-ee-uu"
+    },
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/cuba/2026/12/26/el-dictador-diaz-canel-asegura-que-cuba-no-se-rendira-ante-una-eventual-agresion-de-estados-unidos/"
+    },
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/cuba/2026/12/26/al-menos-19-aviones-cisterna-de-estados-unidos-se-desplazan-hacia-florida-en-medio-de-tension-con-cuba/"
+    }
+   ],
+   "ultima_hora": "17:59"
+  },
   {
    "categoria": "mundo",
    "titulo": "Ataques rusos en Kiev dejan un muerto y daños",
@@ -623,7 +673,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 5045,
-  "salida": 260
+  "entrada": 5773,
+  "salida": 306
  }
 }
