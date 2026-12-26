@@ -1,8 +1,536 @@
 {
  "fecha": "2026-12-26",
- "generado": "2026-12-26T02:48-05:00",
- "panorama": "",
+ "generado": "2026-12-26T11:52-05:00",
+ "panorama": "La jornada está marcada por la escalada de tensiones geopolíticas en torno a Cuba ante la presencia de buques militares estadounidenses y la persistencia de los conflictos en Ucrania y Gaza tras las treguas navideñas. En América Latina, desastres naturales como El Niño golpean con fuerza a Ecuador y Paraguay, mientras Panamá impulsa su infraestructura con importantes avances en el metro y puertos. En el ámbito tecnológico y económico, los analistas evalúan el peso de los gigantes de semiconductores en Wall Street y la creciente presión de la regulación y la ciberseguridad.",
  "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "Rusia reanuda bombardeos en Ucrania tras tregua navideña",
+   "resumen": "Ataques rusos con misiles y drones sobre Ucrania tras concluir la tregua navideña dejaron al menos cuatro muertos y múltiples daños en infraestructuras civiles. Los bombardeos afectaron zonas de Kiev, Zaporiyia y Donetsk, reavivando el conflicto en plena temporada festiva.",
+   "etiquetas": [
+    "Rusia",
+    "Ucrania",
+    "Guerra"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html"
+    },
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/ataques-rusos-dejan-cuatro-muertos-y-20-heridos-en-ucrania/a-80297390?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Avistan buque de guerra de EE. UU. frente a las costas de Cuba",
+   "resumen": "Un buque de la Armada estadounidense fue avistado frente a las costas de Cuba en medio de crecientes tensiones y especulaciones sobre la presión militar de Washington. La presencia del barco ocurre mientras crecen las advertencias y el cerco sobre la isla.",
+   "etiquetas": [
+    "Estados Unidos",
+    "Cuba",
+    "Geopolítica"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261226-un-buque-de-guerra-de-ee-uu-es-avistado-frente-a-las-costas-de-cuba-en-medio-de-la-presi%C3%B3n-de-washington"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261226-un-buque-de-guerra-de-ee-uu-fue-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar"
+    },
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "El Niño provoca estragos y récords de inundaciones en Suramérica",
+   "resumen": "Las intensas lluvias asociadas al fenómeno de El Niño han dejado al menos 17 muertos en Ecuador y han elevado el río Paraguay a un nivel histórico de 9,03 metros en Asunción. Estos desastres climáticos afectan gravemente a decenas de miles de familias en la región.",
+   "etiquetas": [
+    "Ecuador",
+    "Paraguay",
+    "Clima"
+   ],
+   "fuentes": [
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/c9622zv2yyd0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/c65y178j7zx5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261226-informe-desde-asunci%C3%B3n-r%C3%ADo-paraguay-alcanza-r%C3%A9cord-hist%C3%B3rico-por-estragos-de-el-ni%C3%B1o"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Ataques aéreos israelíes golpean edificaciones residenciales en Gaza",
+   "resumen": "Bombardeos israelíes afectaron tres localidades en la Franja de Gaza, dejando un panorama de destrucción en edificaciones residenciales. La ofensiva se produjo después de que las autoridades ordenaran la evacuación de los residentes en las zonas alcanzadas.",
+   "etiquetas": [
+    "Israel",
+    "Gaza",
+    "Conflicto"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261226-ataques-a%C3%A9reos-israel%C3%ADes-en-gaza-golpean-edificios-residenciales-en-tres-localidades"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/medio-oriente/20261226-israel-bombardea-y-devasta-tres-puntos-de-gaza-despu%C3%A9s-de-ordenar-la-evacuaci%C3%B3n-de-los-residentes"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Ofensiva de Boko Haram deja 56 soldados muertos en Chad",
+   "resumen": "Un ataque perpetrado por el grupo yihadista Boko Haram en la provincia de Lago Chad causó la muerte de al menos 56 militares. El Ejército de Chad aseguró haber abatido a unos 200 terroristas durante los combates subsiguientes.",
+   "etiquetas": [
+    "Chad",
+    "Boko Haram",
+    "Terrorismo"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/ofensiva-de-boko-haram-en-chad-deja-al-menos-56-soldados-muertos/a-80297890?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Sudán denuncia agresión etíope tras ataque de fuerzas rebeldes",
+   "resumen": "El Gobierno de Sudán calificó como una declaración de guerra un ataque de fuerzas rebeldes presuntamente lanzado desde territorio etíope. Por su parte, Adís Abeba rechazó las acusaciones y afirmó mantenerse neutral en el conflicto interno sudanés.",
+   "etiquetas": [
+    "Sudán",
+    "Etiopía",
+    "Frontera"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/ejército-de-sudán-denuncia-ataque-de-fuerzas-rebeldes-desde-etiopía/a-80297684?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Grupo armado iraquí proiraní reivindica ataque contra Kuwait",
+   "resumen": "La milicia proiraní Kataeb Hezbolás se atribuyó la responsabilidad de un ataque dirigido contra Kuwait. La acción armada se ejecutó como respuesta a operaciones recientes de Estados Unidos en territorio iraquí.",
+   "etiquetas": [
+    "Irak",
+    "Kuwait",
+    "Oriente Medio"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/grupo-armado-iraquí-proiraní-reivindica-ataque-contra-kuwait/a-80296627?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Culmina la excavación del túnel de la Línea 3 del Metro de Panamá",
+   "resumen": "La tuneladora Panamá finalizó con éxito la excavación del túnel subterráneo que atravesará el Canal para conectar la Línea 3 del sistema de transporte masivo. Esta infraestructura clave mejorará la conectividad y movilidad para miles de usuarios.",
+   "etiquetas": [
+    "Panamá",
+    "Infraestructura",
+    "Metro"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Geoengineer.org",
+     "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RZ3pMUEtoV0pKbkt3aC1LNWtDYmJSTlQ5OXBJQnlkNllWek1iTER3ZE8ySjRDS1BEQzlQNnZxa0hVMVdZbEpjaGd1bHoxYzhiVThsalJDTkVCU0I5U2VqdXBMV1BVcUFZeEpVbk5B?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "México incauta más de una tonelada de cocaína en el Pacífico",
+   "resumen": "Las autoridades mexicanas confiscaron 1,2 toneladas de cocaína en aguas del Pacífico, acumulando más de 100 toneladas decomisadas en el mar desde octubre de 2024. El operativo refuerza las acciones de seguridad marítima del actual gobierno.",
+   "etiquetas": [
+    "México",
+    "Narcotráfico",
+    "Seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/mundo/mexico-incauta-1-2-toneladas-cocaina-pacifico_1_2276993.html"
+    },
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/guatemala/2026/12/26/guatemala-un-ataque-armado-deja-un-muerto-y-un-herido-en-zacapa-durante-el-segundo-estado-de-sitio/"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Presidente de Panamá veta proyectos de ley y frena subsidios estatales",
+   "resumen": "El mandatario panameño vetó cinco proyectos de ley aprobados por la Asamblea, entre los que destaca el financiamiento estatal para los carnavales. La decisión busca replantear el uso de los fondos públicos en celebraciones oficiales.",
+   "etiquetas": [
+    "Panamá",
+    "Política",
+    "Presupuesto"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONndMVEF2ckRfMlFjVktSUHpWeFVIQTQwZjVib1NoenF6VVBYR01nM0xsRUozSExVcXROcEd1RDJHRjc2ckVldTA3NC1XdHZlOHZqYXN6SlNMeGxFc2x1Z1k2c0NROU5mOXZLdmpTbW5rc3ZwcTh6Sk5tbGdBcHJUTFZ5QTFnWWpoVTFvT0ZFZkJmd3RWN1VMSnJaNUpBVkxXVWlZX0tqdktaaVJteVhBNm12SmtZZWNNVnRHaDZWN0ZOeWx5eWprT0NyRXZ4LUF0YllKUU11YUFIR3NIN2k5S3AtMkXSAf8BQVVfeXFMUDJEWmVsNVJOV1ktRTBMMDllSDN6dFhKalBhY0tLVm5iakNMX1lQSnBsZERKWHl2d0dHNFV3a05XRzg3RnB1bWNzTUMzeTd4cXNhMm1PRUpjNFMxdkVrZ2ZsVmxUZF9aZFY1UmxieTgzVEZXVV9GUkk2QkVUNEtleFJNOWZuSTRBU2hQaHVNaWNNaEw0b2NfWjRCMUVpenhLOHNxaUlXZkhlWlZVUFJNLVNVS2xEUXpCaFdvYk9rcEFHR1l1MV9ZYmp2Y3VxcnpHbUlPQUd0ZmFOSTZoUjJEWUhUeTJVdHIyLVNjTlVRcUV0VmFUQjQySnZwT1hkMXBF?oc=5"
+    },
+    {
+     "nombre": "KTBS 3",
+     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVDhBemFBMzg5R1RxcHg4YnJUZWdHWWpSWE05UUQ0X21ZSUdwRXdpTjZmdnJvM2RwcllSQzBVZmg0eU1PZGw1amVlRlcwYmp5ZGtMY18temVTY2dFa05qd0JucEV3ZFVhUmNzMlJSd0duVWRlX1I0U0h5NmRrRFJLb2FUUU42RnkwSjFVNS1jYUpqUlZBdDQ0OEM3cGlXblMwUVVrdG1WYlF5MzkzeEwtNUJWSFJvaUMxM0FlNnFZVnRucE1iejN1RGRJMVh6M2ZuWjliTVFIaTVxUXNoTXl3eFFDRG9XMGh4ZmVZ?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Puertos de Panamá superan los 9,3 millones de TEU a noviembre",
+   "resumen": "El movimiento de contenedores en los puertos panameños registró un crecimiento del 3,1% durante los primeros once meses del año. Este incremento consolida la posición logística del país en el comercio marítimo internacional.",
+   "etiquetas": [
+    "Panamá",
+    "Economía",
+    "Puertos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "PortalPortuario",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX3Q0U2xaQWs4TDdocVN2eTEzeThiT2lTRDdhRE1Ob0JKTUptcHdENHNQVzBqODhiOV80SDl2dWhQMFVxWHA2UzhfNTU1ZVA2OW9OSHlvWUtURC14aGVTUzVrVEFQUFAyVkF4U21OZnBxcWlUZXltUzJfMjRTdXNQbnpYUy1MWE5MSFJTMHJyejM3VUZGdFBQcmFaVDlKcmpud0N1VGlkME5GWV81ekw3eDRiTEktWGpTNXdQQ2xVWnhwTXNHNWlJ?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Masacre en Honduras deja cinco muertos durante reunión familiar",
+   "resumen": "Un enfrentamiento armado desatado durante una reunión familiar en el municipio hondureño de Patuca dejó cinco personas fallecidas y cuatro heridas. La Policía Nacional abrió una investigación para esclarecer los motivos de este violento suceso.",
+   "etiquetas": [
+    "Honduras",
+    "Violencia",
+    "Seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/honduras/2026/12/26/masacre-en-honduras-cinco-personas-mueren-y-cuatro-resultan-heridas-durante-una-reunion-familiar-en-olancho/"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Estudio revela severa crisis sanitaria y escasez de médicos en Cuba",
+   "resumen": "Una investigación publicada en The Lancet expone que la disponibilidad de medicamentos en Cuba se redujo a la mitad y el sistema perdió a 34.000 médicos en cuatro años. El derrumbe sanitario oficial genera un incremento notable en las muertes evitables.",
+   "etiquetas": [
+    "Cuba",
+    "Salud",
+    "Crisis"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/cuba/2026/12/26/la-crisis-de-salud-en-cuba-que-redujo-a-la-mitad-la-disponibilidad-de-medicamentos-y-dejo-34000-medicos-menos-en-cuatro-anos/"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Cox elige a Panamá como su centro de operaciones en América",
+   "resumen": "La compañía Cox anunció que priorizará sus inversiones en el continente americano de cara al año 2029. Para ello, establecerá a Panamá como el eje central y base de sus operaciones regionales.",
+   "etiquetas": [
+    "Panamá",
+    "Empresas",
+    "Inversión"
+   ],
+   "fuentes": [
+    {
+     "nombre": "SNIP Noticias",
+     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYkJiRXdpcmxzbG5pZ2VoMWxROGpNeWdsNDJlZE9KLVA0NkZfNHhWWG1jMmZ4SUNDcHJZMTlwNTd2N2tPN0JoSmo1QmVCZ1hwb1BuaGpvYkMwRk4zRFU3dnNCbXUxSUFQM2ZEYTA3M1NmLWYtZ0hXYUhWSUxaRDQyRm5ZT1oyT3liUEdwR0RleTIwV0lTeHZqVS1fV21KZGF3WXdRd0JVTkRaZGhydC1acmpnWFRBUENPYWxqRXJtMnE0VEtpRVZyekQ3UXJuM0gweEFxVnV3?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Panamá aprueba por ley la gratuidad de medicamentos para enfermedades raras",
+   "resumen": "Una nueva legislación establece el acceso gratuito a tratamientos farmacológicos para los pacientes diagnosticados con enfermedades raras en Panamá. La medida busca garantizar la cobertura médica a los sectores más vulnerables.",
+   "etiquetas": [
+    "Panamá",
+    "Salud",
+    "Ley"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQ3pScTZDUnNweXA3NXpLcEFIbE1vQlZUdkViRmRDcU80eHNPdlNMdF9fZXRGUHBpNFlRcjdkRnhoMGdLMTBiTlE2T0stejlQdk14S292bGxhRjdpSkI2UjF4TWsyOFBfODZfSWc1VGhfR0tuZ1RxaEZKSHRtNzRXSm9lbTJnLXJ2cVBLTHpNY1JJMGVvZkRRUHVQYzFKS2s2TV92UWNiLXQ5S2c3aEhaUTBDamJNN0lQT3NpMWVRalJfdG01amdxNGY0N19Vd0RQV2Q4ddIB7wFBVV95cUxOQ0QyVDhiLTVOOVVCdmNfOXY3QVgtS3RYU0FlZzVSUUlTa0puSmFZRUxtZVRVQ1U3eElVVW8xRVByVk9tWlNEX3dOSlU5V0UwQXRfVFQ2UkI2akRoWVR6T1ZkSHZONTRnblVmalJ3VGhUM244c1R0NDQ1d2xBZHkyT3pVUGNXR19MdmswNlUtLURIb21LeU55anBpNzRudXJMcVU2N2cxTmZac0FOM1JaLXNtRENINWpLUGpxUVB5ZlJHamRHRl9WYzlVcUp5TURSOVJBeGI4WHFIc3lkdnBxX3ZwbUxxNHc4clNTM3VQSQ?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Tráfico de cruceros en Panamá crece más del 23% hasta noviembre",
+   "resumen": "El movimiento de pasajeros de cruceros en Panamá superó los 665.000 registros al cierre del undécimo mes del año, lo que representa un aumento interanual del 23,2%. Esto dinamiza el turismo y la economía de servicios en el país.",
+   "etiquetas": [
+    "Panamá",
+    "Turismo",
+    "Economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVUF0Y1lsYmNpTFdjRDFCMkVGR0g5TFVaQVRoOG5QV1drN0xQaTBzOUJSYTFjdHpvX1ByajJNdVp3WG0zZVJCZ3hLN1NDbDdYYTFsY3ZCc0lkQjNQRjYyVUljX2R6cW50d2Q1UEdUbVJISG1XTUdfdXlteWRkYVl1U1RXalRXN2JjYmd1RWJ1TnFObnNPcWtTa0F2T1d6Ri1IeG1WTHNkQklHam92ckEyZ0k5N3RWUFpPcVV1UnFvWkttLXZ6THFLTXRtSFViNGZmTGJhOEx1cDBLTk8zSm9IaGNmbjgyUUg5RU5ldFZmdlHSAYsCQVVfeXFMTjk0WVFfNG5SS21PLWdXUWVXbzVQeFRnb29mNjhUVHFGZGZqWEhERW03RVN2YVF4YUNzQWtTaThxLVBnLVJUR1l2TGVOQ0VZbm1MbTdvbGp4b2lDdzZmeUNBYnJjcHdoN05HcldqZFdoRWFSODRtMTJ1Um42Z2Zfa211SnNrMjRTaHZHbzh4Y3NYcnFMb2kxaEdkLV9YWC1kdDEwR0RhQVlucGhTTnhST09tR0pVZnBJdkhLenp3enNCLUVoRU9xbUJGaFdqU2dYOGRaQUt5Q0d0N1Y0NFg1RWV0OVRTMmZfUHd4N2JpWnVwWnlPWnE3bVJIWVlBdGRkbGYwdjFURHliTS1v?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Fuertes vientos provocan cortes eléctricos en cuatro provincias de Panamá",
+   "resumen": "La empresa Naturgy informó sobre interrupciones en el suministro eléctrico en cuatro provincias debido a los fuertes vientos registrados en el país. Las cuadrillas técnicas trabajan en la zona para restablecer el servicio a los afectados.",
+   "etiquetas": [
+    "Panamá",
+    "Servicios",
+    "Clima"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/fuertes-vientos-provocan-interrupciones-electricas-cuatro-provincias-naturgy_1_2276981.html"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Gobierno de EE. UU. autoriza planes para la minería en aguas profundas",
+   "resumen": "La administración estadounidense certificó los planes de una empresa para avanzar en la minería de los fondos marinos. La medida reaviva la polémica sobre la regulación ambiental y las reglas que regirán esta nueva industria.",
+   "etiquetas": [
+    "Estados Unidos",
+    "Minería",
+    "Regulación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "La ESA cancela módulo lunar tras la pausa de la NASA en la estación",
+   "resumen": "Ante la decisión de la NASA de poner en pausa su estación lunar, la Agencia Espacial Europea (ESA) optó por cancelar uno de sus módulos y reubicar el material construido. Este cambio altera los plazos y estrategias para las misiones tripuladas a la Luna.",
+   "etiquetas": [
+    "NASA",
+    "ESA",
+    "Espacio"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/espacio/nasa-puso-pausa-su-estacion-lunar-europa-se-ha-cansado-esperar-esa-han-cancelado-uno-sus-modulos-reubicara-que-se-habia-construido"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Investigadores renuncian en masa por el ritmo descontrolado de la IA",
+   "resumen": "Durante 2026 se consolidó la tendencia de dimisiones por motivos de seguridad entre científicos e investigadores de inteligencia artificial. Los expertos temen que el desarrollo tecnológico supere los mecanismos de control ante la carrera hacia la superinteligencia.",
+   "etiquetas": [
+    "Inteligencia Artificial",
+    "Seguridad",
+    "Tecnología"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Barcelona frena la instalación masiva de centros de datos",
+   "resumen": "Mientras regiones como Aragón acogen numerosos centros de datos, Barcelona ha decidido frenar temporalmente su aprobación para estudiar el impacto territorial y urbanístico. Estas instalaciones se han convertido en infraestructuras polémicas por su alto consumo de recursos.",
+   "etiquetas": [
+    "España",
+    "Centros de datos",
+    "Tecnología"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/robotica-e-ia/aragon-se-llena-centros-datos-barcelona-frena-seco-ano-para-pensar-donde-le-caben"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Windows 11 prepara compatibilidad nativa NVMe para mejorar la velocidad en SSD",
+   "resumen": "Microsoft implementará un controlador NVMe nativo en Windows 11 capaz de ofrecer mejoras significativas de rendimiento en unidades de almacenamiento sólido. Esta optimización llega años después de su despliegue inicial en entornos de servidores.",
+   "etiquetas": [
+    "Microsoft",
+    "Windows 11",
+    "Software"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/aplicaciones/microsoft-lleva-15-anos-frenando-ssd-windows-11-prepara-su-driver-nvme-nativo-65-velocidad"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Iberia e Ikea sufren incidentes de ciberseguridad en plena campaña navideña",
+   "resumen": "Empresas como Ikea han confirmado incidentes de seguridad informática que complican las operaciones durante las fiestas navideñas. Las autoridades europeas advierten sobre el incremento de ciberataques orientados al fraude y al robo de datos personales.",
+   "etiquetas": [
+    "Ciberseguridad",
+    "Ikea",
+    "Fraude"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/seguridad/iberia-e-ikea-confirman-pesadilla-navidad-ambos-ciberataques-dejan-expuestos-datos-clientes"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Empresas alertan sobre el alto coste de los agentes de IA frente a empleados",
+   "resumen": "Directivos del sector retail señalan que la integración y mantenimiento de agentes de inteligencia artificial en atención telefónica resulta actualmente más costosa que contratar personal humano. El debate surge en medio de la automatización acelerada de los servicios.",
+   "etiquetas": [
+    "Inteligencia Artificial",
+    "Empleo",
+    "Empresas"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/robotica-e-ia/eva-ivars-ceo-afflelou-espana-hoy-sale-caro-poner-agente-ia-al-telefono-que-contratar-a-persona"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Nvidia y Micron sostienen el crecimiento de beneficios del S&P 500",
+   "resumen": "Las previsiones indican que gigantes tecnológicos como Nvidia y Micron continuarán impulsando el crecimiento de las ganancias corporativas del índice S&P 500 durante un año más. Sin embargo, los inversores ya evalúan los riesgos futuros tras este ciclo alcista.",
+   "etiquetas": [
+    "S&P 500",
+    "Nvidia",
+    "Bolsa"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Super Micro solicita duplicar su volumen de acciones emitidas",
+   "resumen": "Super Micro Computer ha solicitado autorización a sus accionistas para emitir más del doble de su cantidad actual de acciones. La medida busca dotar de mayor flexibilidad financiera a la compañía en un mercado altamente competitivo.",
+   "etiquetas": [
+    "Super Micro",
+    "Acciones",
+    "Mercados"
+   ],
+   "fuentes": [
+    {
+     "nombre": "24/7 Wall St.",
+     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcmQ1eWVpWFZfYnFwb3NzUWF1VlpEcnRrd3B4Q2VIaC1xeXk0WEdCZ3dPR2l6amlMMmFXcWszWjFnSFJUWXJlQ1IxWlFDOGxYQXpxVV92NkEtci0zZ0diTVlmNFNraExFTUxNTk12OXA4UkZMYTEwTEZrdGp6eDZ2eFlwdXQwSDdDWjcyVFdJbWEyX3NBYXNpOW5tRTZNMWVNYkl2S0RpYlBzODk3TldNZTZhVHc?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Hijos de Warren E. Buffett mantienen el control accionarial en Berkshire Hathaway",
+   "resumen": "El patrimonio de Warren E. Buffett se ha consolidado oficialmente como propietario de acciones de Berkshire Hathaway que representan casi el 30% del poder de voto. Con ello, los herederos aseguran el control estratégico de la corporación a corto plazo.",
+   "etiquetas": [
+    "Berkshire Hathaway",
+    "Warren Buffett",
+    "Accionistas"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Informe financiero advierte sobre riesgos de ciberataques a bancos centrales en 2027",
+   "resumen": "Un análisis de escenarios económicos de la entidad Syz Group para 2027 advierte sobre posibles amenazas de ataques cibernéticos a bancos centrales y el impacto financiero de los fármacos para la pérdida de peso en el consumo masivo. Estas proyecciones buscan anticipar los riesgos globales para los mercados.",
+   "etiquetas": [
+    "Bancos",
+    "Ciberataques",
+    "Economía global"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Analistas prevén un potencial alcista del 69% para las acciones de Coinbase",
+   "resumen": "Informes de Wall Street proyectan un incremento significativo en la cotización de las acciones de Coinbase de cara a 2027. Las expectativas están respaldadas por la evolución del mercado de criptoactivos y su adopción institucional.",
+   "etiquetas": [
+    "Coinbase",
+    "Criptomonedas",
+    "Wall Street"
+   ],
+   "fuentes": [
+    {
+     "nombre": "24/7 Wall St.",
+     "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc0hiQ3F2QWpMQ0tlVXVzcUNiSzY5YjZNXzJvaWpEazNqM1BteVZGRllZNnBWT3hXR2xpOHcwVkdfcDJVSmhlUWtndFp4MkhOU3czVy1kM0NQLXZaa1JrT1NJM3pmMld6X3A2NWtCRGV3ellmX0tVUDhIT2lVZ1BYMWpIOEY5ZDBzSVAyaWV5cHIydU5udzBiVQ?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Wall Street anticipa un fuerte repunte bursátil para SpaceX en 2027",
+   "resumen": "Los analistas financieros pronostican un rally alcista del 56% para las acciones de SpaceX de cara al año 2027. El optimismo se fundamenta en el crecimiento del sector aeroespacial y los contratos estratégicos de la compañía de Elon Musk.",
+   "etiquetas": [
+    "SpaceX",
+    "Wall Street",
+    "Inversión"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Yahoo Finance",
+     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObHRyTFNaTGFOcnI0ZUpOOTFtZV9FM2ZPZmNpNkpBVWJ5ZjV3akVTb1VyVWlQbU9xYXFKY2M0akdJMTJEQ2NlOG9lM0hSOEZwWEJVNW9WSlFWZWFrdW1rd01YLW0tODVBN2g4b21zYUVxN0hJbzY1VlliT3NRa1pQR2w5bWJPNlVpMlR6bTZlLS1FYjdYZmo4?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Analistas de Wall Street recortan precios objetivo para las acciones de Nvidia",
+   "resumen": "Firmas financieras han ajustado a la baja los precios objetivo de las acciones de Nvidia ante cuestionamientos sobre la sostenibilidad de sus valoraciones récord. A pesar de los recortes, el debate persiste sobre si es momento de vender o mantener los títulos.",
+   "etiquetas": [
+    "Nvidia",
+    "Acciones",
+    "Wall Street"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Yahoo Finance",
+     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXdHOWI3NUJFTUhTN2FicENSRlFzY0JSS2owdXNjb19NQ2lwWGx5ZUVMSm9yYS1LNTV0aGZhTWYtcWZBZXBUVTVHZk5ueWJHYTFLSU5QUWtaN1JuZ09TYXpMNmlOeDFWd3NQR2t3UDk5dk9iSHo5N2liTUJqZUswMWd5T2gtTHdMZUVwRnZqT29meDRhT3QtZGQ5ckdwYms?oc=5"
+    }
+   ]
+  },
   {
    "categoria": "mundo",
    "titulo": "China advierte de caos y contramedidas por ley de chips de EE. UU.",
@@ -61,7 +589,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 4745,
-  "salida": 433
+  "entrada": 8837,
+  "salida": 4530
  }
 }
