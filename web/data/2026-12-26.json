@@ -1,0 +1,67 @@
+{
+ "fecha": "2026-12-26",
+ "generado": "2026-12-26T02:48-05:00",
+ "panorama": "",
+ "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "China advierte de caos y contramedidas por ley de chips de EE. UU.",
+   "resumen": "El Ministerio de Comercio de China advirtió sobre un inminente caos económico global y prometió contramedidas firmes si se promulga la restricción de semiconductores. Donald Trump reconoció previamente que esta legislación podría desencadenar una guerra comercial a gran escala.",
+   "etiquetas": [
+    "China",
+    "EEUU",
+    "chips"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/china-prevé-caos-si-trump-firma-la-ley-de-restricción-de-chips/a-80296674?maca=spa-rss-sp-all-1122-rdf"
+    },
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "ultima_hora": "02:48"
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Arabia Saudí sufre impacto económico por ataques hutíes",
+   "resumen": "Arabia Saudí registra su mayor sacudida económica en un lustro debido a la crisis en el estrecho de Ormuz y los ataques hutíes. El crecimiento caerá notablemente y obligará a recortar o posponer los megaproyectos del régimen.",
+   "etiquetas": [
+    "Arabia Saudi",
+    "economia",
+    "ataques"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-26/arabia-saudi-sufre-la-mayor-sacudida-economica-en-un-lustro-por-ormuz-y-los-ataques-huties.html"
+    }
+   ],
+   "ultima_hora": "02:48"
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Incendio en asilo de ancianos deja 14 muertos en Brasil",
+   "resumen": "Al menos catorce personas murieron y siete resultaron heridas tras un incendio en la residencia de ancianos Lírio do Campo en Santa Catarina. Las autoridades locales confirmaron que el centro quedó completamente destruido por las llamas.",
+   "etiquetas": [
+    "Brasil",
+    "incendio",
+    "tragedia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/america/america-latina/2026/12/26/tragedia-en-brasil-al-menos-14-muertos-y-siete-heridos-tras-un-incendio-en-una-residencia-de-ancianos/"
+    }
+   ],
+   "ultima_hora": "02:48"
+  }
+ ],
+ "uso": {
+  "modelo": "gemini-3.5-flash-lite",
+  "entrada": 4745,
+  "salida": 433
+ }
+}
