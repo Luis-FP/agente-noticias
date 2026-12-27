@@ -1,8 +1,332 @@
 {
  "fecha": "2026-12-27",
- "generado": "2026-12-27T02:45-05:00",
- "panorama": "",
+ "generado": "2026-12-27T12:23-05:00",
+ "panorama": "La tensión geopolítica se concentra en las crecientes fricciones entre Estados Unidos y Cuba ante despliegues militares en el Caribe, mientras Oriente Medio sufre una nueva escalada tras los ataques israelíes en Líbano que eliminaron a altos cargos de Hezbolá. En los mercados financieros, Wall Street evalúa las perspectivas del repunte de fin de año y las minutas de la Reserva Federal ante posibles movimientos en las tasas de interés.",
  "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "Israel mata al jefe de Estado Mayor de Hezbolá en Líbano",
+   "resumen": "El ejército israelí abatió al jefe militar de Hezbolá en un bombardeo cerca de Beirut. El gobierno libanés denunció el ataque como una flagrante violación de su soberanía.",
+   "etiquetas": [
+    "Israel",
+    "Hezbolá",
+    "Líbano"
+   ],
+   "fuentes": [
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/ck2003991qd9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261227-israel-retoma-ataques-contra-l%C3%ADbano-y-mata-a-jefe-del-estado-mayor-de-hezbol%C3%A1"
+    },
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/presidente-libanés-denuncia-escalada-peligrosa-tras-ataque-israelí/a-80300740?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Incrementan la presión militar de Estados Unidos frente a Cuba",
+   "resumen": "El Pentágono desplegó aviones cisterna en Florida y un buque de guerra fue avistado cerca de las costas cubanas. Estas acciones ocurren en medio de advertencias y crecientes tensiones bilaterales.",
+   "etiquetas": [
+    "Estados Unidos",
+    "Cuba",
+    "Pentágono"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-ee-uu-despliega-una-veintena-de-aviones-cisterna-en-florida-en-medio-de-la-tensi%C3%B3n-con-cuba"
+    },
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-ret%C3%B3rica-mayor-presi%C3%B3n-o-intervenci%C3%B3n-las-opciones-de-trump-frente-a-cuba"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Serbia celebra elecciones presidenciales con los estudiantes como favoritos",
+   "resumen": "Los votantes serbios acuden a las urnas en unos comicios marcados por la transición política. La Lista de Estudiantes parte con ventaja tras su éxito en las recientes parlamentarias.",
+   "etiquetas": [
+    "Serbia",
+    "Elecciones",
+    "Política"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261227-serbia-va-a-las-urnas-con-candidato-de-la-lista-de-estudiantes-como-favorito"
+    },
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-27/la-lista-estudiantil-parte-como-favorita-en-las-elecciones-presidenciales-de-serbia.html"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/europa/20261227-serbia-celebra-elecciones-presidenciales-en-medio-de-una-transici%C3%B3n-pol%C3%ADtica-y-con-baja-participaci%C3%B3n"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Ucrania confirma el uso de su misil balístico FP-7 en Rusia",
+   "resumen": "Kiev utilizó por primera vez su misil balístico contra un objetivo militar en territorio ruso. El presidente Volodímir Zelenski destacó que esto cumple la meta fijada para el desarrollo armamentístico nacional.",
+   "etiquetas": [
+    "Ucrania",
+    "Rusia",
+    "Guerra"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/ucrania-confirma-uso-de-misil-fp-7-en-ataque-a-fábrica-rusa/a-80301086?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Fiscalía polaca confirma la caída temporal de un dron ruso",
+   "resumen": "Las autoridades polacas verificaron que una aeronave no tripulada rusa violó el espacio aéreo de la OTAN durante más de dos minutos. El incidente genera inquietud sobre la seguridad en la frontera oriental.",
+   "etiquetas": [
+    "Polonia",
+    "OTAN",
+    "Rusia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/fiscalía-polaca-confirma-caída-de-dron-ruso-en-el-sureste-del-país/a-80300425?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Caricom ofrece mediación entre Cuba y Estados Unidos",
+   "resumen": "El bloque caribeño propuso actuar como intermediario para evitar una confrontación militar regional ante el despliegue estadounidense. La iniciativa generó divisiones internas entre los miembros del organismo.",
+   "etiquetas": [
+    "Caricom",
+    "Cuba",
+    "Estados Unidos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/cuba/2026/12/27/la-caricom-ofrece-mediar-entre-cuba-y-estados-unidos-ante-el-riesgo-de-una-confrontacion-militar-regional/"
+    },
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/mundo/caribe/caricom-bloque-regional-caribe-ofrece_1_2277094.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Incendio en un asilo de ancianos deja 14 muertos en Brasil",
+   "resumen": "Un trágico fuego en la residencia Lírio do Campo, en el estado de Santa Catarina, causó la muerte de catorce adultos mayores. El gobierno federal expresó su luto ante la tragedia.",
+   "etiquetas": [
+    "Brasil",
+    "Incendio",
+    "Santa Catarina"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261226-luto-en-brasil-14-adultos-mayores-fallecidos-tras-un-incendio-en-una-casa-de-retiro"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Venezuela proyecta nuevas conexiones aéreas internacionales",
+   "resumen": "El Ministerio de Transporte anunció la gestión de nuevas rutas comerciales hacia Italia, México y Estados Unidos para el primer trimestre de 2027. La medida busca ampliar la conectividad del país suramericano.",
+   "etiquetas": [
+    "Venezuela",
+    "Aviación",
+    "Economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Instagram",
+     "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mZzJOWmJvSGFUUVhmcXFRTGM5b2xkVWRVSGliV242OEY3cGNubHdRM0ZDVUt6bWdqZklTUDlOOXRtaEtCTlByeXBXa2FxYTZJRUE?oc=5"
+    },
+    {
+     "nombre": "El Informador Venezuela",
+     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSzN4TldaQ08zWEd1cWxnalZ0c1ctbklNRUJNMzd1cG1YQUJ3Qi02SWRVTXk4QmlKMndiTzBJZDh2aTg2b2F6R3gtLVdHSG41NUdpZnVRb2hZbFZJX1lmbjZnTm1fTVBDQ0hfanhiXzBLcDFJTzRoRUNqbFBOb0VGVUM0QkwyNEhqOXpJZ1J4OWswX0JCX3YwTHU1NHEtSW8wdUFySFcwOFNyazJES0xoclVvTWNlRHlyclh3WA?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "El colón costarricense se consolida como la moneda más fuerte de la región",
+   "resumen": "La divisa de Costa Rica cerró el año con una apreciación del 12,78% frente al dólar. Este desempeño la situó por encima de otras monedas latinoamericanas según análisis financieros.",
+   "etiquetas": [
+    "Costa Rica",
+    "Economía",
+    "Tipo de cambio"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/costa-rica/2026/12/27/el-colon-costarricense-cerro-2026-como-la-moneda-mas-fuerte-de-america-latina-tras-apreciarse-un-1278/"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "FMI pide mayor vigilancia bancaria en Panamá",
+   "resumen": "El organismo internacional advirtió sobre la necesidad de reforzar los controles financieros frente a los riesgos en el sector de la construcción e hipotecas. Esto busca garantizar la estabilidad del sistema nacional.",
+   "etiquetas": [
+    "Panamá",
+    "FMI",
+    "Banca"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMFpzTDZua3NaM051a3J5d2N0NWcwdUdra1FsNU1VWENtcDZya1Zha001eXhXSlZWeVBPXzVERWZPTEFJUlVvWE0tdzJuR2JHbml4RExGZzRHZnhjck00dFBtT3UzdmJjZUh4T1pfdHBDZzlQVzdObTBTT3BrU0ZJcU8wOG94bC1KV1REOG51RnNOcXkxYThRVFNrNy13UmJPdUp6NHBTOTdsSFNYZU9wVEgtbjZZMzdySFBfcW1ybk03OU4zX2U2TU4wNUpxWTB3bVBZb0kzVXBVQWtROTlvdFF4SDVhZFh6bmFQZDgyMnhneGt50gGPAkFVX3lxTE9uY3BHWXEzTnp0cFVrQ2lTU0FERUFRMVpBT0ZhUmZhYWpGT1VnTE5CV1JfMmdzVXdNbnM0bDEzcTItSkR2UHNJd1lJb0ZaM0lYUWtab3RDM0ZHdHI0X2M1RmtpdUFYT1NRN21qYm5ZLXczOWRycHJLb0RYTzFWZ1NBVFliaXZuYmI4eE04U3ppZ09Sb2VYNEdJTldDX1Y2R0RCOUZCVEd4cy01UnZEQXRseGtaT245czV5ZG1aZTBrWVhCdHRoYTBMU0VqNGNBTlN3eVNKa21WY04tQnItX3hnMjN4MnVKeWYyMVRSNFVHR0hBS0pRa2JDaHBlNEtKRFN4ZWwyNkI2S0toSXRJZTA?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Amazon Web Services instalará sus operaciones en Panamá",
+   "resumen": "El gigante tecnológico Amazon confirmará la llegada de su infraestructura en la nube a territorio panameño a partir de 2027. Esto impulsará el desarrollo digital y tecnológico del país centroamericano.",
+   "etiquetas": [
+    "Panamá",
+    "AWS",
+    "Amazon"
+   ],
+   "fuentes": [
+    {
+     "nombre": "ElCapitalFinanciero.com",
+     "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcEg3QU1hZ3BGYnNPajdOQUxha0dkaFZ2ZWlXcEZneWpWU3dMT1dDcU9jM19KV2w2RFoyM0UzdmtfTFA5UGJhNTJNMi04Y2xTc3libFVuSlBEQjY2NU9HeW5PM1NmQ0JySm10dlcyb3hJTFlXTFVmYW03YmpnU3E4Q0RLVm93ODlsSDR5dVFTWFI?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Japón elige 'gyurareru' como la palabra del año por pérdida de empleo ante la IA",
+   "resumen": "El término define el fenómeno de ser desplazado laboralmente por sistemas de inteligencia artificial. Refleja la creciente preocupación social por el impacto de la automatización en el empleo.",
+   "etiquetas": [
+    "Japón",
+    "Inteligencia Artificial",
+    "Empleo"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "enlace": "https://www.nippon.com/en/articles/-/58275"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Vodafone sufre ciberataque que compromete datos de clientes",
+   "resumen": "La operadora móvil comunicó que una brecha de seguridad afectó información limitada de algunos usuarios. La compañía activó los protocolos de respuesta para mitigar el incidente.",
+   "etiquetas": [
+    "Vodafone",
+    "Ciberseguridad",
+    "Telecomunicaciones"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "WhatsApp implementa cifrado resistente a ordenadores cuánticos",
+   "resumen": "Meta anunció la actualización de los protocolos de seguridad en su aplicación de mensajería. La medida busca proteger las comunicaciones frente a futuras amenazas de la computación cuántica.",
+   "etiquetas": [
+    "WhatsApp",
+    "Criptografía",
+    "Ciberseguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/aplicaciones/whatsapp-cambia-cifrado-sus-mensajes-para-amenaza-que-no-existe-ordenador-cuantico"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Xerox registra repunte bursátil gracias a la desconfianza digital",
+   "resumen": "La histórica compañía de impresoras se disparó en bolsa impulsada por la búsqueda de alternativas en papel ante las recientes oleadas de ciberataques. Demuestra la persistencia de los soportes físicos en entornos corporativos.",
+   "etiquetas": [
+    "Xerox",
+    "Bolsa",
+    "Ciberseguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/empresas-y-economia/oleada-ciberataques-deja-como-ganadora-inesperada-a-empresa-120-anos-historia-xerox-sus-impresoras"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Wall Street evalúa la llegada del tradicional repunte navideño",
+   "resumen": "Los inversores vigilan de cerca el comportamiento de los mercados en la última semana del año para confirmar la tendencia alcista. Las expectativas se mantienen cautelosas ante factores macroeconómicos.",
+   "etiquetas": [
+    "Wall Street",
+    "Bolsa",
+    "Economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories"
+    },
+    {
+     "nombre": "Livemint",
+     "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTkJGZEJqY0JaLXlUTVhPMFh0VFF1SnB2X3E4c1RwaHVzcVAtVTY0MF9fY2JMWHFsS25YUzdJZXpxZDNDWDctd3liWHV2eXhXd21qQWx5ZVRYZDBBZU1ESjZNVDdkSHMweTF4eXA2WGVDblBldl84bGZFNHAtOEZjQ0F1NkpiSF9Ha28ybDg5SGxtMi1tQXJMbjNnOWdSb3BrRVF2c21wYjdHek5pdDY2UFE0NkRyNUlNQUkwSGdKN2o2aWdlOVU0VEo1WUhjQ2NxV2I5ZzZOQUtKMnN2Z0N5X241OF94SzJDUm50RzJURWZhZFZEb19GUXJ3NmpBNlJOTE5zVXYtOGvSAY4CQVVfeXFMUF9pQVRXYmo3T3Y2LTBjN245aGxKRUUzZUFNVmtOWDB4dXlwT0JTTUNHMXVUcHI1TjVjRzJiMkEwTEduWndJS3pub3BnSldRcG9xYkQtVWxwc2lNQld5MVZSVThpZjNvdTliYjV3SjA3ZGZyR2E3cUlDSU9USjB0MVRJdjcyT2MwcktEWEZYZ3dJRDFmNnJaRUJLdE94VDZOT0FXeGU0R0pSTTFxNWVJdDYxRVI2aU5wQWVwelJhTWZHbkpKM3pweEtKc3VOMHlTeVd6NjVURVZVRHlNeW9CdHpHZUR3ZmI4T2pzeEtDZDBlaTJ5aHhlN3Bhb3RlUmtOU0pmYUlQOUtHc1JyR19B?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Mercados atentos a las minutas de la Reserva Federal y tipos de interés",
+   "resumen": "Wall Street analiza los próximos movimientos de la política monetaria de Estados Unidos ante la posibilidad de nuevas subidas de tasas. Los inversores ajustan sus carteras según las señales de inflación.",
+   "etiquetas": [
+    "Reserva Federal",
+    "Tipos de interés",
+    "Wall Street"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Livemint",
+     "enlace": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQVFNmUFlWWWk2WWl2S1pSQmJJZ0h5UmtmWFFlUWxJbXotQncxTVA5NzlYa1djMWlzaWJTc2trTDVRcmRrLW0yNjZwaFI5cDA2eUlMdmZ0cTUyZmRJWWlsTTQzdUZMeXpYMTNYampVMjY3MVVQRXQ3SWc4WmR5QTJRU1Q1cmQtNzJwUm9hdHJaT2VxdDNBUXZZdEtHZ1NfbnMyMUJKYThkNF83QzlXMzA1SjhUamxNd1pUVnlhY2FPRGFxNU1LNTQ4SUpVSmZEUUVFQmF6VW1RVmd1MFRFTHF1UktFdnU0dFlJTlFkWEVfTlhrY1FkenFGQk9MYWJQUUNNVnhQVWJvclIyT0lxb1AxWTRySlFMZ9IBmwJBVV95cUxNemZrenRLV3ZDVXcyX3ZTNmJybmsyaklzd0p6SzVBSzZrUDZQLUdDRmtBTlRvWGlVaXZXaWREQk1Wc0wtekxFT1E3bnZQRzUtSnJlY3NMR0RNenJvaE1TRDB0LVNDWWhobXpqR3BYc1RJdFlFYkVGQWJwb1ExLXRITVlpUkdUY2hybndVbF82TVM5d3QteGFVdGx5Zkxwc0VpVGRjeGVsSUphV2stUkVOeXI0YkJTM0I5cTZYXzBXUGJRU0R1bDJiQ1pEaVhGb2VOZ096VHAyd0xNM0lpVUNLczhxek93ZXZhS19jM2VVQlNqRC0xNE1TLUFMYnpxenlMZTQ2bDA4OHJ1a1NuSEhVOHVNM3hLdEVfemxB?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Analistas prevén una capitalización de billones para Nvidia en 2027",
+   "resumen": "Las proyecciones de Wall Street estiman un valor bursátil récord para la fabricante de chips debido al auge continuado de la demanda en inteligencia artificial. Los expertos consideran que las expectativas actuales podrían quedarse cortas.",
+   "etiquetas": [
+    "Nvidia",
+    "Acciones",
+    "Wall Street"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Yahoo Finance",
+     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZzlpUzNsRWRrVi1WM0hPVzlRZWVkbkU5X2JwLWtHMmltcG9CQk1mdjNZQlJGNkY4MFgwQTA5MWxxUHctcm5JMkQtbzZ6ZGdyMmlCMG9FYmdjenNKZEdnamgwWlEzamhQOC01NncxNlhJRC1PdERydW5rTjFXSG5pVzBNTlJVUGczLWRrWFlBWDFHYThwRDBUQ09n?oc=5"
+    }
+   ]
+  },
   {
    "categoria": "mundo",
    "titulo": "Hezbolá confirma muerte de comandante y se registran protestas en Líbano",
@@ -44,7 +368,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 4890,
-  "salida": 300
+  "entrada": 8905,
+  "salida": 2450
  }
 }
