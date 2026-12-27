@@ -1,0 +1,50 @@
+{
+ "fecha": "2026-12-27",
+ "generado": "2026-12-27T02:45-05:00",
+ "panorama": "",
+ "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "Hezbolá confirma muerte de comandante y se registran protestas en Líbano",
+   "resumen": "Hezbolá confirmó la muerte de un alto comandante en un ataque israelí en el Monte Líbano. Tras las protestas vinculadas al grupo, el aeropuerto de Beirut suspendió sus vuelos durante horas.",
+   "etiquetas": [
+    "Hezbolá",
+    "Israel",
+    "Líbano"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/hezbolá-confirma-muerte-de-un-alto-comandante-en-un-ataque-israelí/a-80299562?maca=spa-rss-sp-all-1122-rdf"
+    },
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/america/mundo/2026/12/27/el-aeropuerto-de-beirut-suspendera-los-vuelos-de-este-domingo-durante-horas-tras-las-protestas-de-hezbollah/"
+    }
+   ],
+   "ultima_hora": "02:45"
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Inversión masiva en IA de hiperescaladores genera déficit de flujo de caja",
+   "resumen": "Wall Street señala que el segundo acto del repunte de la inteligencia artificial pertenece a los hiperescaladores con 1,4 billones en gasto de capital para 2027. Esto generará un enorme déficit de flujo de caja para las compañías.",
+   "etiquetas": [
+    "Wall Street",
+    "Inteligencia Artificial",
+    "inversión"
+   ],
+   "fuentes": [
+    {
+     "nombre": "BigGo Finance",
+     "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DUnB2TTB5Nm4xTXRHV0JMbHJIcGxoYjRZYlc1WjlMR2t0YTM5UDNscmNCeG5Wb3dPeTZ0N1U1UUhhUVFtX0JmOW54MnBrZ3NyalhwNWhrQkRaWTNtNG1say1XLU1INXFHUFQ4Z0JtWnZrYTY3a1E?oc=5"
+    }
+   ],
+   "ultima_hora": "02:45"
+  }
+ ],
+ "uso": {
+  "modelo": "gemini-3.5-flash-lite",
+  "entrada": 4890,
+  "salida": 300
+ }
+}
