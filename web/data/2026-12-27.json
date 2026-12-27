@@ -1,8 +1,25 @@
 {
  "fecha": "2026-12-27",
- "generado": "2026-12-27T12:23-05:00",
+ "generado": "2026-12-27T13:34-05:00",
  "panorama": "La tensión geopolítica se concentra en las crecientes fricciones entre Estados Unidos y Cuba ante despliegues militares en el Caribe, mientras Oriente Medio sufre una nueva escalada tras los ataques israelíes en Líbano que eliminaron a altos cargos de Hezbolá. En los mercados financieros, Wall Street evalúa las perspectivas del repunte de fin de año y las minutas de la Reserva Federal ante posibles movimientos en las tasas de interés.",
  "noticias": [
+  {
+   "categoria": "latam",
+   "titulo": "LATAM y United retomarán vuelos a Venezuela en enero",
+   "resumen": "Aerolíneas internacionales como LATAM y United anunciaron el reinicio de sus operaciones aéreas hacia Venezuela para el próximo mes de enero. La medida forma parte de la reactivación y gestión de nuevas rutas internacionales en el país.",
+   "etiquetas": [
+    "Venezuela",
+    "vuelos",
+    "aerolíneas"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Monitoreamos",
+     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNa21wLW1WVW1lUTl1a1U3MDRlVnh1RzZ1R1h0TG1IUGQ2Zjl1RDRGek4tSm05LWFlT2xjQXVIU3o0ekFndEpjRldkeGdXd3pkLTZZZ294RkctTU1nSl8xdWwwcC04N0tsaTBVR3lXRWFhM0FuU1FnM2VvT2lpUjhjSWdDTS1zRmx6S0xpenlfTFRjdU9tT3Q5THdiX3N0Ml9yazZJbU9yU3hBQ1A2ZmtqZkJ4ZEpnYU9zM2NCVHhXeWpEck0?oc=5"
+    }
+   ],
+   "ultima_hora": "13:34"
+  },
   {
    "categoria": "mundo",
    "titulo": "Israel mata al jefe de Estado Mayor de Hezbolá en Líbano",
@@ -368,7 +385,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 8905,
-  "salida": 2450
+  "entrada": 4311,
+  "salida": 144
  }
 }
