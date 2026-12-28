@@ -1,8 +1,58 @@
 {
  "fecha": "2026-12-28",
- "generado": "2026-12-28T16:29-05:00",
+ "generado": "2026-12-28T18:30-05:00",
  "panorama": "El presidente Donald Trump defendió un ataque militar de precisión contra Cuba bajo el argumento de destruir un programa de drones, lo que desató una ruptura diplomática de La Habana, condenas internacionales y tensiones en Wall Street con caídas en el Nasdaq y S&P 500. Mientras tanto, crecen las críticas en el Congreso estadounidense por la falta de aval legislativo para la operación, y en Europa se exige respeto al derecho internacional y contención militar.",
  "noticias": [
+  {
+   "categoria": "latam",
+   "titulo": "Consejo de Seguridad de la ONU convoca reunión urgente por Cuba",
+   "resumen": "La ONU celebrará una reunión de emergencia para abordar la reciente operación militar de Estados Unidos en territorio cubano. La Habana solicitó formalmente el encuentro y rompió relaciones diplomáticas con Washington.",
+   "etiquetas": [
+    "ONU",
+    "Cuba",
+    "Estados Unidos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/cuba/2026/12/28/reunion-de-emergencia-en-la-onu-por-la-operacion-militar-de-estados-unidos-en-cuba/"
+    },
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/mundo/consejo-seguridad-onu-celebrara-reunion_1_2277283.html"
+    }
+   ],
+   "ultima_hora": "18:30"
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Wall Street cierra a la baja tras el ataque militar a Cuba",
+   "resumen": "Los mercados bursátiles de Estados Unidos retrocedieron este lunes. La caída estuvo impulsada por la incertidumbre generada tras el ataque militar contra instalaciones en Cuba.",
+   "etiquetas": [
+    "Wall Street",
+    "Bolsa",
+    "Cuba"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Qazinform",
+     "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSEZQMmVqbGpTd01lYnNGSzRMVGdESWxpVWNKd1pueFFoTXA5eUtWQlJubXI0Q29EUkU4WWp4YjRENFZEWGdZSkpwdTdGRW10LXBiR1RhNUg5c01mdkxualNrblZWcmtnRXBtdEZEaVJIXzlybWdBX3ljYUl5ZTJfdtIBgAFBVV95cUxNUjRDWjhuZ2UteWZZQlRfMFhHRlVJRC0xdEpfTEdEUHBoa0xEakNFZTZua3hBdmFqSW1tTDFvU0FoX2I5dU1DcG5YQWNJRDNZcHJ5MnJPT05KSXhGZGVRNHhGVUdSei04NGxiaWlfRGpwb210WERLTVphbnJZRGhiZg?oc=5"
+    },
+    {
+     "nombre": "The Business Journal",
+     "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xYlJnY3pSQktlTEl6UHFjbl9SVF8xUDN1LWhEd0p5TzlDN1Z5dGFZdVFQaWVDcWNDQzBuRXJpRXVzY29oanZDZWNyS0tWUnJLV19hTi1yZjFNV2ZQNGhSeTZiN3lkTldRajNkQVBONkU?oc=5"
+    },
+    {
+     "nombre": "Reuters",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5"
+    },
+    {
+     "nombre": "Seeking Alpha",
+     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWThoLVlqVFJqUExyV1lzZzlvbUtVRkl6VEt5LURlTFpidXg2TDhrVHZTSjgtbGJ6VHZlaVozc3EyR0FELXhlZTk4ZUxlaXF4YTd2ZFJqQkhhT1R3QnA3NmQ2WlNQZlYyOFFvTHBwZnE0eElCREh2Q2QwazZrN19pclpnLXI2eEx1UGl3T05HbC11bkRLU0xZ?oc=5"
+    }
+   ],
+   "ultima_hora": "18:30"
+  },
   {
    "categoria": "mundo",
    "titulo": "EE. UU. lanza ataque militar contra Cuba y la isla rompe relaciones",
@@ -461,7 +511,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 9391,
-  "salida": 2816
+  "entrada": 5092,
+  "salida": 279
  }
 }
