@@ -1,8 +1,376 @@
 {
  "fecha": "2026-12-28",
- "generado": "2026-12-28T03:49-05:00",
- "panorama": "",
+ "generado": "2026-12-28T16:29-05:00",
+ "panorama": "El presidente Donald Trump defendió un ataque militar de precisión contra Cuba bajo el argumento de destruir un programa de drones, lo que desató una ruptura diplomática de La Habana, condenas internacionales y tensiones en Wall Street con caídas en el Nasdaq y S&P 500. Mientras tanto, crecen las críticas en el Congreso estadounidense por la falta de aval legislativo para la operación, y en Europa se exige respeto al derecho internacional y contención militar.",
  "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "EE. UU. lanza ataque militar contra Cuba y la isla rompe relaciones",
+   "resumen": "Estados Unidos ejecutó una ofensiva militar en La Habana que destruyó instalaciones castrenses, acción justificada por Donald Trump como la eliminación de una amenaza de drones. Tras el bombardeo, el gobierno cubano rompió relaciones diplomáticas con Washington y denunció una violación a su soberanía.",
+   "etiquetas": [
+    "Estados Unidos",
+    "Cuba",
+    "Donald Trump"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html"
+    },
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html"
+    },
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261228-trump-sobre-cuba-no-permitir%C3%A9-que-nos-pongan-en-peligro"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Putin admite la gravedad del incidente del misil derribado en Finlandia",
+   "resumen": "El presidente ruso, Vladímir Putin, admitió la gravedad de la incursión y derribamiento de un misil ruso en territorio finlandés, atribuyéndolo a un fallo técnico. Moscú aseguró que hará lo posible para evitar que se repita un suceso similar.",
+   "etiquetas": [
+    "Rusia",
+    "Finlandia",
+    "Vladímir Putin"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/europa/20261228-finlandia-asegura-que-putin-admiti%C3%B3-la-gravedad-del-caso-del-misil-ruso-derribado-en-territorio-finland%C3%A9s"
+    },
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/putin-promete-que-no-se-repetirá-un-incidente-como-el-de-finlandia/a-80309587?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "China y Rusia condenan el ataque de EE. UU. contra Cuba",
+   "resumen": "Pekín y Moscú rechazaron categóricamente la ofensiva militar estadounidense en territorio cubano, calificándola como una grave violación del derecho internacional. China instó a detener acciones que amenazan la paz y seguridad en América Latina.",
+   "etiquetas": [
+    "China",
+    "Rusia",
+    "Cuba"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-ataque-de-ee-uu-contra-cuba-rusia-y-china-condenan-la-ofensiva-y-dividen-posturas-en-am%C3%A9rica-latina-y-europa"
+    },
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-28/china-insta-a-ee-uu-a-detener-un-ataque-a-cuba-que-amenaza-la-paz-y-seguridad-en-america-latina.html"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Europa cuestiona la legalidad del ataque estadounidense a Cuba",
+   "resumen": "El gobierno alemán exigió explicaciones a Washington y puso en duda la legalidad de los bombardeos, mientras la Unión Europea exigió en un inusual consenso una desescalada militar. Los socios europeos reclamaron contención a todas las partes para evitar una mayor crisis.",
+   "etiquetas": [
+    "Alemania",
+    "Union Europea",
+    "Cuba"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/berlín-pone-en-duda-la-legalidad-del-ataque-de-trump-contra-cuba/a-80309521?maca=spa-rss-sp-all-1122-rdf"
+    },
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-28/europa-exige-el-respeto-al-derecho-internacional-en-un-inusual-consenso-que-incluye-a-la-ultraderecha-de-le-pen.html"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Demócratas critican la acción militar de Trump en Cuba sin aval del Congreso",
+   "resumen": "Los líderes del Congreso estadounidense condenaron el operativo en Cuba por carecer de autorización legislativa y advirtieron medidas ante el aventurerismo militar. Las críticas se intensifican de cara a la nueva mayoría demócrata que asumirá en enero.",
+   "etiquetas": [
+    "Estados Unidos",
+    "Congreso",
+    "Cuba"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/us/2026-12-28/los-democratas-cargan-contra-trump-por-su-operacion-en-cuba-sin-el-aval-del-congreso.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Díaz-Canel rechaza el ataque de EE. UU. y descarta negociar bajo opresión",
+   "resumen": "El presidente cubano, Miguel Díaz-Canel, calificó de cobarde e ilegal la ofensiva estadounidense y afirmó que jamás renunciarán al derecho de defender su soberanía. Asimismo, desmintió la existencia de conversaciones con el gobierno de Donald Trump en las actuales circunstancias.",
+   "etiquetas": [
+    "Cuba",
+    "Miguel Diaz-Canel",
+    "Estados Unidos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/mundo/miguel-diaz-canel-condena-ataque-estados-unidos-jamas-renuncia-derecho-soberano-defensa_1_2277254.html"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-en-directo-trump-lanza-un-ataque-de-precisi%C3%B3n-contra-cuba"
+    },
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/mundo/cuba-rompe-relaciones-diplomaticas-eeuu-estados-unidos-ataque-militar_1_2277195.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Panamá se ofrece como sede para un diálogo entre Estados Unidos y Cuba",
+   "resumen": "El gobierno panameño expresó su profunda preocupación por los enfrentamientos militares en La Habana y ofreció su territorio como sede diplomática de diálogo. Panamá exhortó a ambas naciones a priorizar los canales pacíficos para rebajar las tensiones en la región.",
+   "etiquetas": [
+    "Panama",
+    "Cuba",
+    "Estados Unidos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Republica.com",
+     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOHh0YzQxUEFpZmVpUm5aaW1WMVZLWjBLMWFYb0tFdG9KQzFIMGVYbXRCUzNCeHhIa0RoM0ZUMlg2eDdRaXNRY0dtT20yMEMzeXdISUc0QWhWZEZMbG1NU3FuNmdCV3VYcEhVNVc3TVBCcC1uSXpqQm9oQXNmMHMyeGhVaHpBRDB4U2JNQUZsMVkzYmJmMFpJZlZucWo4N1JzZ2tiajNHSWg?oc=5"
+    },
+    {
+     "nombre": "Infobae",
+     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONnJEZEp2UHoycjI5M1dzYkh2UzBoMjZfTk0wcFBJQjFMZWNLeThUa0NCZHZkd1BSeDBEVTF0SktwakhKdlQwRzdrdF9GTlBzaTNtalhfTXNkWEc1alppMi1wNl9jZXlUZHhmcU8zOC03TWJKbmFCZXRXcmNIUmkyVmVJQ2RrTUZSanVzRE9LX2kzQ1hFZGlmeXlYUnlUeUV0Z0x3dGFTYTNlUzljNTc1eHBfOU5EcUNHNTlLVHJQbWhpcnpKUkFUYlNMWi1mNU4xUGRSZmxhc2hORnfSAfYBQVVfeXFMUHhFS2lvZmRCUXVWcjh0NFJZMjBVVDZ2czl4Rmxlcjl4ZWlKTXMxRG0zUl8zU2p5cUVaVVN4VlM5aGozajF3d0t3QnUxR055VXpEbFgxM25ScEdoRUp0aHRlQlJjdmdZRGI5ZGJtX2V0N3htcUFfbU5yQWJsQ2pYUEdQRXpCal9iZllJWFh2ZmhERHVSYzFjREowaDNLLV9ZTWNNdXFuMFh4UEY2REpGOEFFOU9ZN1FhVy14MlNqNEp1MWJZUTExZlpsWDhVNzloQzgySkp4SUxFVElHOWVoNV9DU3R1WjNfSGp1Y0Z0WEJuNUZoS1B3?oc=5"
+    },
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/estados-unidos-ataca-cuba-panama-ofrece-territorio-expresa-preocupacion-situacion-dialogo_1_2277194.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Aerolíneas suspenden vuelos hacia Cuba por restricciones en el espacio aéreo",
+   "resumen": "Compañías como Copa Airlines y Wingo anunciaron la cancelación temporal de sus conexiones hacia y desde La Habana debido a la situación de seguridad. Las restricciones aéreas se multiplicaron tras las operaciones militares y los cierres de espacio aéreo dictados en la isla.",
+   "etiquetas": [
+    "Cuba",
+    "Copa Airlines",
+    "Wingo"
+   ],
+   "fuentes": [
+    {
+     "nombre": "AlbertoNews",
+     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVURwcXR3V3dJbVpWVzJoUVVtaFpOdTF5YUFFaE4tb2dKZ2lCYXgzcEZZVFBWN3d5N2dROHJMZ0dWR29mZ2Jib2lxNk9na3JrYkhmWl80MWR3aU5HUjBEaEJ2UG1seUx0ZElhNDZycHQxSHY3dC1RS0F6UXg3eHNQZi1hOVU5TVdLQ3EwMTdwNTNwNjNCd2VHNVhSdkY4MnZHbmdEMUZpaGJRNUJZVENrY2tSdFRZaDkyM2c?oc=5"
+    },
+    {
+     "nombre": "Aviation Club Center",
+     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVUtfS0dzajlocVpoT0hhOG9vWTZyR1k2cFFDUDU4cVVFdUQyRFV3Q1lmdU5GM1Ryd2ZaR2U3ZjhzWUZxZHA4bVVIdndsWWxTWi02bWd4MzhpTDZkOWhSeEFBa1RqVEVDMUpUQ0RsV21NSnpxcG9oTGxvRTRuVkoycHIzYnJsNUdMQ0tYSjlxUkp2WnRvblZhVHk1WnRxbWdrWExrX3N0R1FDSzd0X3ZLZ1J3ZWxkMmlsbDFsZUh6ZDJETkttVzV5UDZneXpRZXRzWnZoVmhhUmJXM2x0ZUE?oc=5"
+    },
+    {
+     "nombre": "Mi Diario",
+     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUXpFWEp4YWZQZGNSdU5Sc253b01MdDNjRmJ5NVphdnRFTGx2aDNYMXM3Y2JmOUdZTzZGbU9jWkpFVE9zWnRneXpfaDM5XzM1V1k1NkpXekhxMk5GYkpGWUpLTENUS2Rhb215cy1hc1lPdjFCQmNMcGVaTzlBS0RLV2R0TEx5bktjckNLcDB0NDJQdFo5cmlka2Z0bm40Z1VIV25sUnVUSkd5T001VC1saGptQkQ2Ym80ZUUyX3pKUkc3dw?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Gobierno de Venezuela guarda silencio mientras diplomáticos cubanos condenan el ataque",
+   "resumen": "Mientras la administración de Delcy Rodríguez mantuvo inicial cautela institucional frente al bombardeo, el embajador de Cuba en Caracas repudió la agresión estadounidense. La representación diplomática de la isla recibió muestras de respaldo de sectores locales frente a la escalada.",
+   "etiquetas": [
+    "Venezuela",
+    "Cuba",
+    "Caracas"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Efecto Cocuyo",
+     "enlace": "https://efectococuyo.com/politica/embajador-de-cuba-en-venezuela-afirma-que-el-interinato-le-envio-palabras-de-apoyo-tras-el-ataque-de-eeuu/"
+    },
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/us/2026-12-28/el-gobierno-de-delcy-rodriguez-guarda-silencio-tras-el-ataque-de-estados-unidos-a-cuba.html"
+    },
+    {
+     "nombre": "Facebook",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSmxYRWY5eXFtXzV3ODFtX3V6c0M1dG1GbzZaY2NlLTIxNTJPemhDYVItdGpqZzM3bTV6NkRrZEZfb254S1A1S1IwOUdEZ1RhSUJBTFJuakJDZHpFWHgtbzEtQkxoMkN6LWRFbkxtcGVsTlR6YjRvUmg5NmYtYmRudHgzYTdHc1djUWFwdFJ5VFhqNmpLNDBJWnByTmd5QmlWc0NTUWFJc2RKS3AtaVlEZWt1QkpxSUlwem9QeFFxdkhaT01HLV9MR0FrQVdoVGFVYTFxQVZKM2dGaVR1TTR3a3lSZVR5dw?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Excanciller Ritter advierte que el ataque a Cuba vulnera la Carta de la ONU",
+   "resumen": "El exministro de Relaciones Exteriores señaló que la incursión militar infringe normativas internacionales al prohibir el uso de la fuerza entre estados signatarios. La advertencia subraya el impacto jurídico global de la acción ordenada por Washington.",
+   "etiquetas": [
+    "Derecho Internacional",
+    "Cuba",
+    "Estados Unidos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/excanciller-ritter-ataque-estados-unidos_1_2277237.html"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Trump permitirá que el proyecto de ley de control de exportaciones de IA sea ley",
+   "resumen": "El presidente Donald Trump anunció que no firmará formalmente la legislación para limitar el acceso de China a microchips avanzados de inteligencia artificial, pero permitirá su promulgación. La medida busca endurecer el control tecnológico sin la rúbrica directa del mandatario.",
+   "etiquetas": [
+    "Inteligencia Artificial",
+    "Donald Trump",
+    "China"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+    },
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/robotica-e-ia/muse-acaba-activar-cuentas-correo-asi-puedes-tener-tu-propio-email-vuele"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Springer Nature sufre un ciberataque que mantiene sus webs inactivas",
+   "resumen": "Plataformas editoriales científicas como Nature y BioMed Central permanecen fuera de servicio tras sufrir un ciberataque detectado en vísperas navideñas. La compañía editorial aún no ha ofrecido detalles sobre el alcance del incidente ni fecha de recuperación.",
+   "etiquetas": [
+    "Ciberseguridad",
+    "Springer Nature",
+    "Tecnologia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack"
+    },
+    {
+     "nombre": "Ars Technica",
+     "enlace": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Singapur procesa penalmente a Megaspeed por transferencia ilegal de servidores",
+   "resumen": "Las autoridades judiciales de Singapur presentaron cargos penales contra la empresa Megaspeed por el traslado irregular de servidores con chips de Nvidia tasados en 162 millones de dólares. El caso se procesa de manera independiente a las investigaciones abiertas en Estados Unidos.",
+   "etiquetas": [
+    "Singapur",
+    "Nvidia",
+    "Megaspeed"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Ingeniero de Anthropic confirma inclusión de código malicioso en Claude Desktop",
+   "resumen": "Un desarrollador de Anthropic confirmó la existencia de un componente problemático en la aplicación Claude Desktop que generó amplio revuelo en la comunidad técnica. El incidente abrió un debate sobre la seguridad en las herramientas de escritorio basadas en modelos avanzados.",
+   "etiquetas": [
+    "Anthropic",
+    "Ciberseguridad",
+    "Claude"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "enlace": "https://twitter.com/addyosmani/status/2137276318526148657"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Wall Street cierra a la baja arrastrado por el ataque a Cuba y restricciones de chips",
+   "resumen": "Los principales índices bursátiles de Estados Unidos, como el Nasdaq y el S&P 500, retrocedieron debido a que la operación militar en Cuba redujo el apetito por el riesgo de los inversores. A esto se sumó la preocupación por las nuevas leyes de control de exportaciones tecnológicas hacia China.",
+   "etiquetas": [
+    "Wall Street",
+    "Nasdaq",
+    "Cuba"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Reuters",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5"
+    },
+    {
+     "nombre": "WSJ",
+     "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUpkeFRleENEbUVaajFwcGFHVmo0UndTY0NfREYxLXBOUVBOenRpTmY2aU1aZ092ZEhJWjcyX2stRHRyQzRTYlFiYkpGd0xUQTNzM2YxY2dsS3pZZi1JTDU2alVRWXRuV0NvdU5TMXBiQm9fS05vRjBKQ0U5cmVIXzAyWEtPZ21vYmRoTXVGd0hxei0xVTFtbGV5NA?oc=5"
+    },
+    {
+     "nombre": "Yahoo Finance",
+     "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS0dVRXptOTk3bmIwbnc3a05ka2xxR25YSjJXYXdFaEU5SE0zcU9PUUh4bzY1MW40RVhfODNtcFNBMl9TMFpaa0IzSXJhc0tDbW1TelNzM1dTT05nSG5pckhRSjYweFhBZVVlTkNGQzBOUzZwS3hBdEkwdk9kb3Rmb3QzaEpoSlh4VFppVDk5ZEMzYzNsVGc?oc=5"
+    },
+    {
+     "nombre": "Yahoo Finance UK",
+     "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdm0wX0pUME9nenpIWGdPYVh6dGVkZTJGbVlpbjJUR0NkWmctRlhKSjFzWU5fTzZhQzFxcXNoQ3JEV0hFQkJhdFFQeHpWTmV5MEZyQVgtVEpoV0pxVy1oOFBrLXlYZHRScllCVGRuQXpIb3J2R1c2b295YVBBZjFQR1AtRkNSQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Trump arremete contra la Reserva Federal y la califica como el mayor enemigo del país",
+   "resumen": "El presidente Donald Trump intensificó sus críticas públicas contra la Reserva Federal exigiendo recortes de tasas, pese a la autonomía del organismo bancario central. Analistas financieros advierten que Wall Street desoye las presiones políticas sobre la política monetaria.",
+   "etiquetas": [
+    "Reserva Federal",
+    "Donald Trump",
+    "Economia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories"
+    },
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "La FAA prohíbe vuelos comerciales estadounidenses sobre espacio aéreo cubano",
+   "resumen": "La Administración Federal de Aviación vetó el tráfico aéreo civil en la región insular tras los ataques militares, obligando a aerolíneas como American Airlines a desviar rutas. La medida impacta de lleno en la conectividad comercial y turística entre Estados Unidos y el Caribe.",
+   "etiquetas": [
+    "FAA",
+    "Aviacion",
+    "Cuba"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Precios del gas natural caen por clima templado y temores de excedentes",
+   "resumen": "Los futuros de gas natural sufrieron descensos ante previsiones meteorológicas más cálidas y la incertidumbre en rutas de exportación por el Golfo de México. Los riesgos logísticos derivados de la tensión en Cuba generan temores de un excedente temporal de oferta.",
+   "etiquetas": [
+    "Gas Natural",
+    "Mercados",
+    "Commodities"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories"
+    }
+   ]
+  },
   {
    "categoria": "mundo",
    "titulo": "Estados Unidos lanza un ataque de precisión contra Cuba",
@@ -93,7 +461,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 6122,
-  "salida": 461
+  "entrada": 9391,
+  "salida": 2816
  }
 }
