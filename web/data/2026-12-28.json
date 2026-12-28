@@ -1,0 +1,99 @@
+{
+ "fecha": "2026-12-28",
+ "generado": "2026-12-28T03:49-05:00",
+ "panorama": "",
+ "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "Estados Unidos lanza un ataque de precisión contra Cuba",
+   "resumen": "El presidente Donald Trump anunció que las Fuerzas Armadas de Estados Unidos ejecutaron un ataque de precisión contra una instalación militar en Cuba. La operación tuvo como objetivo eliminar el programa de drones y misiles de la isla.",
+   "etiquetas": [
+    "Cuba",
+    "Estados Unidos",
+    "ataque militar"
+   ],
+   "fuentes": [
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/cr200pdvzd2jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-en-directo-trump-lanza-un-ataque-de-precisi%C3%B3n-contra-cuba"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-trump-asegura-que-ee-uu-lanz%C3%B3-un-ataque-de-precisi%C3%B3n-contra-la-habana-cuba"
+    },
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html"
+    },
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html"
+    },
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/mundo/cazas-furtivos-f-35-estados-unidos-cuba_1_2277158.html"
+    },
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/mundo/estados-unidos-destruyo-instalaciones-militares-puerto-la-habana-cuba_1_2277156.html"
+    },
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
+    }
+   ],
+   "ultima_hora": "03:49"
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Mistral AI sufre un ciberataque tras el incidente de Vodafone",
+   "resumen": "La empresa Mistral AI sufrió un acceso no autorizado a sus sistemas, un incidente que fue notificado en Nochebuena. Este ataque se suma a la reciente brecha de seguridad confirmada por Vodafone en el Reino Unido.",
+   "etiquetas": [
+    "ciberseguridad",
+    "Mistral AI",
+    "Vodafone"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/seguridad/intruso-entro-mistral-ai-noviembre-empresa-aviso-nochebuena-que-se-sabe-que-no-ataque-a-vibe"
+    },
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/telecomunicaciones/vodafone-confirma-ciberataque-acceso-no-autorizado-a-datos-casi-25-000-clientes-reino-unido"
+    }
+   ],
+   "ultima_hora": "03:49"
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Singapur acusa a Megaspeed por transferencia ilegal de servidores de Nvidia",
+   "resumen": "La fiscalía de Singapur presentó cargos contra la empresa Megaspeed por delitos financieros relacionados con el contrabando de servidores con tecnología de Nvidia hacia China. El caso involucra transacciones millonarias consideradas producto del delito.",
+   "etiquetas": [
+    "Nvidia",
+    "Singapur",
+    "mercados"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+    }
+   ],
+   "ultima_hora": "03:49"
+  }
+ ],
+ "uso": {
+  "modelo": "gemini-3.5-flash-lite",
+  "entrada": 6122,
+  "salida": 461
+ }
+}
