@@ -1,8 +1,236 @@
 {
  "fecha": "2026-12-29",
- "generado": "2026-12-29T03:48-05:00",
- "panorama": "",
+ "generado": "2026-12-29T13:49-05:00",
+ "panorama": "La tensión internacional se concentra en las consecuencias del ataque militar de Estados Unidos contra Cuba, condenado en una reunión de emergencia del Consejo de Seguridad de la ONU mientras la diplomacia global evalúa el impacto del conflicto. En los mercados financieros, Wall Street registra pérdidas y cautela ante la combinación de incertidumbre geopolítica, temores sobre inteligencia artificial y descensos en grandes tecnológicas. Por su parte, la región latinoamericana y Panamá debaten los riesgos humanitarios y comerciales derivados de la escalada en el Caribe.",
  "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "Rusia y Ucrania pactan el intercambio de 1.400 prisioneros",
+   "resumen": "El presidente Donald Trump y representantes de ambos bandos confirmaron la devolución de 700 capturados por cada lado. Este proceso de intercambio humanitario se concretará los días 30 y 31 de diciembre con mediación internacional.",
+   "etiquetas": [
+    "Rusia",
+    "Ucrania",
+    "Donald Trump"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/europa/20261229-rusia-y-ucrania-preparan-un-nuevo-intercambio-de-1-400-prisioneros-antes-de-fin-de-a%C3%B1o"
+    },
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/donald-trump-anuncia-nuevo-intercambio-de-prisioneros-en-ucrania/a-80316765?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Finlandia y la OTAN refuerzan la vigilancia tras intrusión de misiles",
+   "resumen": "Tras la segunda entrada de proyectiles en suelo europeo en un mes, Vladimir Putin atribuyó el incidente a un fallo técnico. El líder ruso prometió al presidente finés que hará lo posible para evitar que se repita.",
+   "etiquetas": [
+    "Finlandia",
+    "OTAN",
+    "Rusia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-29/finlandia-y-la-otan-refuerzan-la-vigilancia-tras-la-entrada-del-tercer-misil-en-suelo-europeo-en-apenas-un-mes.html"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Bombardeos rusos en Zaporiyia dejan cuatro muertos y nueve heridos",
+   "resumen": "Nuevos ataques rusos impactaron la región ucraniana de Zaporiyia provocando víctimas mortales y heridos de gravedad. La ofensiva coincide con las advertencias previas de Volodímir Zelenski sobre una intensificación de los bombardeos.",
+   "etiquetas": [
+    "Ucrania",
+    "Rusia",
+    "Zaporiyia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/ucrania-bombardeos-rusos-dejan-al-menos-cuatro-muertos-en-zaporiyia/a-80317097?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Panamá pide en la ONU respetar el derecho internacional ante la crisis",
+   "resumen": "El embajador panameño alertó en el Consejo de Seguridad sobre los riesgos humanitarios y comerciales de la escalada entre EE. UU. y Cuba. Panamá advirtió que el conflicto podría afectar la navegación marítima y la estabilidad económica global.",
+   "etiquetas": [
+    "Panamá",
+    "Cuba",
+    "ONU"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/ataque-eeuu-cuba-panama-pide_1_2277388.html"
+    },
+    {
+     "nombre": "Mi Diario",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQalhNWXU2cnV2THhyNVRaSERVSVd4MHNqa1d0Z2h5R0tqdVBmX3B2NDRfVmJ2b0Vtb25odnJFbFVPQVlqVE80Qk9PdmNDSXlrSnZZSjVkYzdCZFgzZEJlX0xQQXNDS29Uck1WU2FoX1J5Qy0yMkM0V1RPTnNYU2VreUhlc1FsMFd4ck5jMUNqNjV3M21CMkZiejJMZGk1eF9qUkxoQkktcnFwTnp3V0dfLTZFa25DMUhTTGVWTDliU2JkT1Vwd0RJ?oc=5"
+    },
+    {
+     "nombre": "AlbertoNews",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbEJpeEZ2SnFMY0VyRm93Sk5oNWlEX2hraWNTN29DUnF5aHhYWml0UjFuMmNOX2JFVGdWOU95dGVaTnVIM2hma3dwbTc2ZWpXbS1tYVpIcjE1SnQtTUcxNm1PRjdMV2JBT2hwc29EYXZ3YWczXzAxV05wOEFVX1BQTGtGaTBPMXlfNFVIb0NONzVvUVMxOHlKdVhadnZ0ZXhma2xmY0hKaEhzSnpiOHdTUEl3R1BSeGI1cE15MFpPV21WNjlLMFozeW1LYw?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Gobierno de Panamá entrega más de 1.000 millones a la Caja de Seguro Social",
+   "resumen": "El Estado ejecutó el aporte anual establecido por ley para garantizar la liquidez financiera de la institución. Los fondos están destinados a asegurar el pago oportuno de las pensiones de los asegurados.",
+   "etiquetas": [
+    "Panamá",
+    "Caja de Seguro Social",
+    "Economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/fondo-unico-solidario-gobierno-entrega-aporte-caja-de-seguro-social_1_2277374.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Panamá refuerza operativos antidrogas y monitorea tensiones regionales",
+   "resumen": "Las autoridades panameñas decomisaron paquetes ilícitos en puertos y aeropuertos como parte de sus controles de seguridad recientes. Paralelamente, la cancillería aboga por el diálogo ante la crisis entre Washington y La Habana.",
+   "etiquetas": [
+    "Panamá",
+    "Seguridad",
+    "Narcotráfico"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/panama/2026/12/29/panama-suma-nuevos-operativos-antidrogas-en-aeropuerto-puertos-y-en-la-provincia-de-bocas-del-toro/"
+    },
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/ataque-estados-unidos-cuba-panama-aboga-dialogo-prepara-evaluacion-gafilat_1_2277372.html"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Google confirma el robo de código de sus modelos Gemini 4",
+   "resumen": "Un atacante vulneró un entorno de pruebas en la nube de Google utilizando credenciales de un empleado. La filtración permitió extraer código fuente de los modelos de inteligencia artificial Gemini 4 Hydrogen y Carbon.",
+   "etiquetas": [
+    "Google",
+    "Gemini",
+    "Ciberseguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "enlace": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado"
+    },
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Sony actualiza política de privacidad de PlayStation para entrenar IA",
+   "resumen": "La compañía incorporó nuevas normativas que le permiten utilizar datos personales de las cuentas de PlayStation para entrenar sus sistemas de inteligencia artificial. La medida generó críticas debido a que los usuarios no disponen de una opción para rechazar el uso de sus datos.",
+   "etiquetas": [
+    "Sony",
+    "PlayStation",
+    "Inteligencia Artificial"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "enlace": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+    },
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "EE. UU. negocia la venta de sistemas de vigilancia espacial a Arabia Saudí",
+   "resumen": "Arabia Saudí busca adquirir tecnología espacial avanzada por hasta 12.000 millones de dólares para la detección de misiles. Estados Unidos dio un paso inicial para concretar la millonaria transacción comercial de defensa.",
+   "etiquetas": [
+    "Arabia Saudí",
+    "Estados Unidos",
+    "Defensa"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/espacio/arabia-saudi-quiere-sus-propios-ojos-espacio-estados-unidos-esta-dispuesto-a-venderselos-12-000-millones-dolares"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Wall Street abre a la baja arrastrado por tecnológicas y valores de viajes",
+   "resumen": "Los mercados bursátiles estadounidenses retrocedieron debido al nerviosismo inversor en torno a la inteligencia artificial y el sector de viajes. La cautela se apodera de los operadores en una semana reducida por festividades.",
+   "etiquetas": [
+    "Wall Street",
+    "Nasdaq",
+    "S&P 500"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Reuters",
+     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5"
+    },
+    {
+     "nombre": "AP News",
+     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOG5oR3N3ZnRqaU5oQVdOWldqOVdZdGdNZi14U19aSzAyVnZvQU03SnFiVy1YUHZIMEJTcDQ4eU9ZUnFMSWR0M3dYekNkRlN3WjR2UWlnY29yVW5yOVBuUnJlS29hdWN0UGdVd0F0dGRLUE9EYlpxak9iM0hJSTd5eHNpV2ZxWFZtREsweTc5WHNYSFlxZExRZVdB?oc=5"
+    },
+    {
+     "nombre": "Idaho State Journal",
+     "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOTUZxakphal9oNGgxekFjZ0U2bkZ0WVVjaGN3bDZXUy1fdU02SnJDekNQby1icVM4U3dERjNFVmtQMTVNaktOdGR3MXY4TjRCakc2UzRGdnRSNkxPX2VRT1FfSVU5OWUxelFtdHpnLUlTamVNWUctcDNfOE13TjF5ZmhSeTJWNW5hZk1uRnpsWWZqNDh0cWxvNXBBYzk2RzJKVmdDME05NkFudkNiYk5vR1g0MlNwOVVQSFlGckU3WkFtMWxJSEI0ZnBfN3E0QUduWXNaR2lZcFhsUkM5aWdhQzBwOHpVVnhCME1NUW1JNXh2LVFaRGhxdlo2eTFmcndXRDlZ?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Congreso de EE. UU. citará a declarar a directores ejecutivos de IA en febrero",
+   "resumen": "El comité de Energía y Comercio de la Cámara de Representantes convocó a los principales líderes de empresas de inteligencia artificial. Los directores deberán testificar a principios de febrero sobre regulación y el impacto tecnológico.",
+   "etiquetas": [
+    "Congreso",
+    "Inteligencia Artificial",
+    "Estados Unidos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Aptiv es excluida del índice S&P 500 tras fuerte caída bursátil",
+   "resumen": "Las continuas pérdidas en el valor de las acciones de Aptiv motivaron su salida del principal selectivo de Wall Street. La compañía fue reubicada en el índice de menor capitalización S&P SmallCap 600.",
+   "etiquetas": [
+    "Aptiv",
+    "S&P 500",
+    "Bolsa"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories"
+    }
+   ]
+  },
   {
    "categoria": "latam",
    "titulo": "Paraguay sufre graves inundaciones con 33 muertos",
@@ -40,7 +268,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 5390,
-  "salida": 283
+  "entrada": 9249,
+  "salida": 1838
  }
 }
