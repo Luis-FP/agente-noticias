@@ -1,8 +1,42 @@
 {
  "fecha": "2026-12-29",
- "generado": "2026-12-29T13:49-05:00",
+ "generado": "2026-12-29T15:57-05:00",
  "panorama": "La tensión internacional se concentra en las consecuencias del ataque militar de Estados Unidos contra Cuba, condenado en una reunión de emergencia del Consejo de Seguridad de la ONU mientras la diplomacia global evalúa el impacto del conflicto. En los mercados financieros, Wall Street registra pérdidas y cautela ante la combinación de incertidumbre geopolítica, temores sobre inteligencia artificial y descensos en grandes tecnológicas. Por su parte, la región latinoamericana y Panamá debaten los riesgos humanitarios y comerciales derivados de la escalada en el Caribe.",
  "noticias": [
+  {
+   "categoria": "latam",
+   "titulo": "Investigan apuestas sospechosas en Polymarket antes del ataque a Cuba",
+   "resumen": "Una firma de análisis detectó patrones extraños y cuentas creadas antes del bombardeo sobre La Habana. Las apuestas fueron cerradas poco después de la ofensiva militar.",
+   "etiquetas": [
+    "Polymarket",
+    "Cuba",
+    "apuestas"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/us/2026-12-29/investigan-61-cuentas-de-polymarket-por-apuestas-sospechosas-antes-del-ataque-de-estados-unidos-a-cuba.html"
+    }
+   ],
+   "ultima_hora": "15:57"
+  },
+  {
+   "categoria": "latam",
+   "titulo": "EE. UU. detiene a empresario vinculado a Álex Saab y red de corrupción",
+   "resumen": "Walid Badih El Hage compareció ante un tribunal federal en Miami. El empresario enfrenta cargos por su conexión con tramas de corrupción ligadas al régimen venezolano.",
+   "etiquetas": [
+    "Venezuela",
+    "corrupción",
+    "EE. UU."
+   ],
+   "fuentes": [
+    {
+     "nombre": "Efecto Cocuyo",
+     "enlace": "https://efectococuyo.com/internacionales/eeuu-confirma-detencion-de-empresario-ligado-a-alex-saab-maduro-y-corrupcion-con-los-clap/"
+    }
+   ],
+   "ultima_hora": "15:57"
+  },
   {
    "categoria": "mundo",
    "titulo": "Rusia y Ucrania pactan el intercambio de 1.400 prisioneros",
@@ -268,7 +302,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 9249,
-  "salida": 1838
+  "entrada": 5336,
+  "salida": 260
  }
 }
