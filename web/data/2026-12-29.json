@@ -1,0 +1,46 @@
+{
+ "fecha": "2026-12-29",
+ "generado": "2026-12-29T03:48-05:00",
+ "panorama": "",
+ "noticias": [
+  {
+   "categoria": "latam",
+   "titulo": "Paraguay sufre graves inundaciones con 33 muertos",
+   "resumen": "Paraguay cierra el año golpeado por las peores inundaciones en décadas, dejando 33 muertos y 200.000 desplazados. El Gobierno de transición enfrenta esta catástrofe climática tras la reciente destitución de Santiago Peña.",
+   "etiquetas": [
+    "Paraguay",
+    "inundaciones",
+    "clima"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/america/2026-12-29/paraguay-cierra-el-ano-golpeado-por-las-peores-inundaciones-en-decadas-33-muertos-y-200000-desplazados.html"
+    }
+   ],
+   "ultima_hora": "03:48"
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "EE. UU. retira a fabricante chino de RAM de la lista de vetadas",
+   "resumen": "En plena crisis de memoria, Estados Unidos sacó al mayor fabricante chino de RAM de su lista de empresas vetadas. A pesar de la medida del Departamento de Defensa, los analistas no esperan un alivio inmediato en los precios.",
+   "etiquetas": [
+    "tecnología",
+    "EE. UU.",
+    "China"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/componentes/eeuu-saca-al-mayor-fabricante-chino-ram-su-lista-empresas-vetadas-no-esperamos-alivio-precios"
+    }
+   ],
+   "ultima_hora": "03:48"
+  }
+ ],
+ "uso": {
+  "modelo": "gemini-3.5-flash-lite",
+  "entrada": 5390,
+  "salida": 283
+ }
+}
