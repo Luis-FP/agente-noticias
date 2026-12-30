@@ -1,0 +1,492 @@
+{
+ "fecha": "2026-12-30",
+ "generado": "2026-12-30T18:16-05:00",
+ "panorama": "Los mercados de Wall Street prolongan sus caídas hacia el cierre del año afectados por la incertidumbre geopolítica, mientras las actas de la Reserva Federal muestran posturas más agresivas ante una inflación persistente. En el plano internacional, la tensión entre Estados Unidos y Cuba continúa acaparando la atención regional tras el ataque militar, generando reacciones encontradas en América Latina y divisiones diplomáticas.",
+ "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "Rusia y Ucrania inician tregua temporal de 48 horas en medio de intercambios de prisioneros",
+   "resumen": "Moscú y Kiev pusieron en marcha un cese de hostilidades de 48 horas por Año Nuevo tras una jornada de intensos bombardeos e intercambio de prisioneros. La tregua llega en un momento de contactos diplomáticos indirectos para buscar salidas al conflicto.",
+   "etiquetas": [
+    "Rusia",
+    "Ucrania",
+    "Guerra"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/comienza-tregua-entre-rusia-y-ucrania-marcada-por-ataques-previos/a-80323505?maca=spa-rss-sp-all-1122-rdf"
+    },
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-30/varios-muertos-en-un-intercambio-de-ataques-rusos-y-ucranios-horas-antes-del-inicio-de-la-tregua.html"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261230-rusia-y-ucrania-esperan-el-alto-el-fuego-de-a%C3%B1o-nuevo-entre-la-esperanza-y-el-escepticismo"
+    },
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/trump-habló-con-putin-y-parece-querer-terminar-la-guerra-en-ucrania/a-80322514?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Díaz-Canel descarta rendirse ante Estados Unidos tras el bombardeo en La Habana",
+   "resumen": "El presidente cubano rechazó ceder a la presión de Washington tras el ataque militar contra un astillero en la capital. La comunidad internacional y el papa León XIV han pedido un diálogo constructivo para evitar una mayor escalada en la isla.",
+   "etiquetas": [
+    "Cuba",
+    "Estados Unidos",
+    "Díaz-Canel"
+   ],
+   "fuentes": [
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/c6d99lxgevw9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261230-cuba-frente-a-trump-el-poder-de-los-castro-y-los-intereses-estrat%C3%A9gicos-en-la-isla"
+    },
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/león-xiv-pide-diálogo-entre-cuba-y-ee-uu-tras-el-ataque-de-trump/a-80322067?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Turquía comunica a Estados Unidos la salida de los misiles rusos S-400",
+   "resumen": "Ankara confirmó el traslado fuera de su territorio de los sistemas de misiles rusos, abriendo la puerta al levantamiento de sanciones por parte de Washington. El armamento habría sido enviado a Indonesia.",
+   "etiquetas": [
+    "Turquía",
+    "Estados Unidos",
+    "Rusia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-30/turquia-comunica-a-estados-unidos-que-los-misiles-rusos-s-400-ya-han-salido-de-su-territorio.html"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Decenas de muertos y graves inundaciones en Ecuador por el fenómeno de El Niño",
+   "resumen": "La provincia ecuatoriana de Manabí sufre graves estragos debido a aluviones provocados por El Niño que han dejado decenas de víctimas mortales y miles de damnificados. Las autoridades atienden la emergencia en las zonas más afectadas.",
+   "etiquetas": [
+    "Ecuador",
+    "El Niño",
+    "Clima"
+   ],
+   "fuentes": [
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/cx1llp0peeepo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "La moneda de Bolivia sufre la mayor depreciación global en 2026",
+   "resumen": "La economía boliviana atraviesa un periodo de aguda inflación, recesión y pérdida de valor de su moneda que pone a prueba al nuevo gobierno. Esta crisis marca el fin de los años de bonanza económica en el país sudamericano.",
+   "etiquetas": [
+    "Bolivia",
+    "Economía",
+    "Inflación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Venezuela salda su deuda con la CAF y asegura nuevos financiamientos",
+   "resumen": "El Banco de Desarrollo de América Latina (CAF) aprobó un nuevo ciclo de cooperación para Venezuela tras saldar sus compromisos financieros pendientes con el respaldo de Catar. Esto permitirá canalizar inversiones para el desarrollo del país a partir de 2027.",
+   "etiquetas": [
+    "Venezuela",
+    "CAF",
+    "Economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "EFE - Agencia de noticias",
+     "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLcEtXWno3YWxtZmIzRmJ1MFRxbVpyeGxqRUhFTEFMYngwQV82VUsyS1dGdV9DR29FYlpSSXFreFZGMVVuamtseV82WF9FUTNIandENzlQcmZSLU5RaHpwYV83elp5UFRLS183dXl4UHo1SG9BNGZBX3U3WkYwQQ?oc=5"
+    },
+    {
+     "nombre": "Instagram",
+     "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtT18wMjN3bVdIUXRYNTdjdTBQMHNjdWlKbWhEdEhnQ04weW9PUV9hX2x1amNRRnBqTXBPVnlMeFZzVUtKMlV5OUd0d0wwTU11RVE?oc=5"
+    },
+    {
+     "nombre": "Efecto Cocuyo",
+     "enlace": "https://efectococuyo.com/destacado-1/venezuela-salda-su-deuda-con-el-banco-de-desarrollo-de-america-latina-caf-con-respaldo-de-catar/"
+    },
+    {
+     "nombre": "CAF -banco de desarrollo de América Latina",
+     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMGhhQ3VFeWQxRm8wMVB6cUhmR1EydGdJWXQ5MElDSVVSTFZfZjZOWVp3VlI5NDhPS0kwUjhhTlFVSWFrSUIxSUVOMFBwZkdRc3FFa2lYekdiSDU3WHRpbzdEMTRQSTJzbmd2V01YWlFsX1FVclhuZ0M0VUtoOVFjYjBieklWSnpJdEYwLU1rZUZuV3dRTjRTeDZnV0k2VTF5N1AtbENoT3hQbXlRM1YwRzE5V0dJQlZ5V3ctSkFLZlR0LXpYdzJqMFhfcjlDZlJweG1uVkhFWFZlUEhuQnc?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Condenan a expresidente Ricardo Martinelli y tres exministros por el caso Odebrecht en Panamá",
+   "resumen": "La justicia panameña dictó sentencias de prisión de entre 53 y 128 meses por blanqueo de capitales vinculados a la trama de corrupción de Odebrecht. Entre los sancionados figuran ex altos cargos del Estado.",
+   "etiquetas": [
+    "Panamá",
+    "Ricardo Martinelli",
+    "Corrupción"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/caso-odebrecht-baloiza-marquinez-fallo-condena-ricardo-martinelli_1_2270875.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Cuba interrumpe vuelos de deportación desde EE. UU. en respuesta al ataque en La Habana",
+   "resumen": "El gobierno cubano suspendió la recepción de ciudadanos deportados tras las acciones militares estadounidenses en su territorio. Washington advirtió que buscará enviar a los afectados a terceros países bajo la doctrina regional.",
+   "etiquetas": [
+    "Cuba",
+    "Estados Unidos",
+    "Migración"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/us/migracion/2026-12-30/estados-unidos-enviara-a-terceros-paises-a-los-cubanos-que-ya-no-pueden-ser-deportados-a-su-pais.html"
+    },
+    {
+     "nombre": "Efecto Cocuyo",
+     "enlace": "https://efectococuyo.com/internacionales/trump-advierte-a-cuba-que-se-reserva-todas-las-opciones-con-respaldo-de-aliados-regionales/"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Polémica en Panamá tras cruce de declaraciones con Donald Trump sobre el Canal",
+   "resumen": "El presidente José Raúl Mulino corrigió públicamente a Donald Trump en Florida tras un comentario sobre la adquisición de la vía interoceánica. El incidente generó un amplio debate político interno en Panamá.",
+   "etiquetas": [
+    "Panamá",
+    "José Raúl Mulino",
+    "Canal de Panamá"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRHpDSF9hQWV6MmROdG9qOERoVUJCc1NIMUFna0prOFdnQWhtVVg2WEJVYjJkOHhpQ245QnBpNjAzYjRORVhjZzEwaGY1ckFPNDZGT3FSZUlVYk1iVFBJaVdPM0Z1LWYzOFJ5ZXMweVY5bENNUEQ0Q0pZWWFxdnlnNlhNaS1MSXpIMUhXUFlvWW9XYVJZaGs0RnNSdEFtY3pXbEwzX1ZpcWVLcWoxcEtvTG5jSVpVV0MwTGNqOXNYN1FucDVqTFBsWUNCWHhWemstOTVCZWIwWF_SAfMBQVVfeXFMTTloLVZqTFlod05uODk4S2pKb25HLW9oaHV1N3FRaXJDQUxrMy1kTjY3Nkx4Q29FTWtLem9QMm9iamhOSDBjeF80UlBjLXBvT2ZzekNwVUtIZ0FKQUxMS25Sd2FRVHdRYVRRc0J5VlVNOHdCM2NTMWQyMHpTd0V0WXFnX3Bma1Q1NjE0V3g0MndMa1JxRDRvRkZOWUp1UkFMQmhCWmtjUkhTRHBTeDFXYWw0cW8tNGl1UURDRW5uVkRteE5lX0p2R3NLQUVNcHpoTktrbnU2QURFTWtwQzkyV1VHS3J2UUFtemlXaDVmRXEyaGxR?oc=5"
+    },
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/reacciones-divididas-encuentro-mulino-trump-mar-a-lago-canal-de-panama_1_2277547.html"
+    },
+    {
+     "nombre": "Univision",
+     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUd4OHY5bmlxT1UxTHJ0YWVVazBlS2RTOE5CX0EzX3E4VDVScC1ub19RSVN1bTlvQTZDektka0xOeENuMUFlWlUyWkV1dG1yYjlBRHNyUng1MVpka3ZqcXdPcjB4V1ZKRzYwdnV5QU5Gbi02aTQ0dEx4bVo0TE5rTVp4V284RzV2MDZvRUFZSGM4T3dBSWtsVFA1cGtOaWIzVjJmZ1VBWFNucW94dXNtT0VFU2VTUQ?oc=5"
+    },
+    {
+     "nombre": "Alnavío",
+     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM1RtaTZUYUdqTS1kaFB5S0U0SV9FVlZlZWoyVF8wOXdKcHA3cXhvMk9SVTBzWEJpUzVLZXFCNzRHOUhON3ZjNVVTWEg1dW5kNGt2dUJjd1c2b0g1TVZhVGMzNi04YzcwNjFtWTFqb2drR3dBQk92THpIajNOczJNX2ltWXhEb1BWLTFGQjhFdzFIVUljcXZ2REVfVjJsNmkwblBQQVFn?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Panamá reporta reducción de pandillas y aumento en incautaciones de armas en 2026",
+   "resumen": "El Ministerio de Seguridad de Panamá destacó un descenso superior al treinta por ciento en las estructuras pandilleriles y un incremento en las confiscaciones de armamento. Las autoridades atribuyen estos resultados a los operativos sostenidos de seguridad.",
+   "etiquetas": [
+    "Panamá",
+    "Seguridad",
+    "Narcotráfico"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/seguridad-panama-2026-informe-gestion-minseg-homicidios-pandillerismo-armas-decomisadas_1_2277552.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Paraguay advierte sobre posible evacuación obligatoria de menores ante inundaciones",
+   "resumen": "Las autoridades paraguayas evalúan ordenar la salida de menores de edad en zonas de riesgo ante el avance crítico de las aguas. La medida enfrenta la resistencia de algunos pobladores reacios a abandonar sus hogares.",
+   "etiquetas": [
+    "Paraguay",
+    "Inundaciones",
+    "Emergencia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/mundo/suramerica/paraguay-advierte-justicia-ordenar-evacuar_1_2277611.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Protestas y modificaciones en listas de excarcelaciones generan tensión en prisiones de Venezuela",
+   "resumen": "Organizaciones civiles denunciaron cambios de última hora en los decretos de indulto que excluyeron a varios beneficiados, mientras presos de centros penitenciarios iniciaron huelgas de hambre. Exigen el cumplimiento efectivo de las medidas de liberación.",
+   "etiquetas": [
+    "Venezuela",
+    "Derechos Humanos",
+    "Prisiones"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Efecto Cocuyo",
+     "enlace": "https://efectococuyo.com/la-humanidad/acceso-a-la-justicia-alerta-sobre-reimpresion-de-decreto-de-indulto-en-venezuela-que-modifica-lista-de-algunos-beneficiarios/"
+    },
+    {
+     "nombre": "Efecto Cocuyo",
+     "enlace": "https://efectococuyo.com/la-humanidad/presos-de-yare-ii-y-yare-iii-se-suman-a-huelga-de-hambre-para-exigir-inclusion-en-indultos/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "El FBI investiga ciberataque a Google que comprometió código de modelos Gemini",
+   "resumen": "Alphabet confirmó una brecha de seguridad que permitió a piratas informáticos sustraer código fuente de sus desarrollos de inteligencia artificial. El incidente está siendo investigado activamente por agencias federales estadounidenses.",
+   "etiquetas": [
+    "Google",
+    "Ciberseguridad",
+    "Gemini"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+    },
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Parques solares ofrecen millonarios ingresos a pequeños municipios con restricciones técnicas",
+   "resumen": "El despliegue de energías renovables en localidades rurales abre la puerta a importantes inyecciones económicas para ayuntamientos con baja población. No obstante, los expertos advierten sobre la letra pequeña en la gestión de estos proyectos.",
+   "etiquetas": [
+    "Energía Solar",
+    "Renovables",
+    "Municipios"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/energia/pueblo-300-habitantes-puede-ingresar-dos-millones-euros-gracias-a-parque-solar-hay-letra-pequena"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "España postula oficialmente a Tarragona para albergar una gran gigafactoría de IA europea",
+   "resumen": "Un consorcio nacional presentó la propuesta formal para situar en Cataluña una de las mayores instalaciones europeas dedicadas a la inteligencia artificial. La candidatura busca posicionar al país en la vanguardia tecnológica del continente.",
+   "etiquetas": [
+    "España",
+    "Inteligencia Artificial",
+    "Tarragona"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "La FCC modifica normativa de Starmind para beneficiar a SpaceX pese a alertas ambientales",
+   "resumen": "El regulador estadounidense aprobó ajustes en los permisos de la constelación satelital impulsada por Elon Musk. La decisión se tomó desoyendo las demandas de diversos sectores sobre posibles riesgos medioambientales.",
+   "etiquetas": [
+    "SpaceX",
+    "FCC",
+    "Satélites"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/espacio/fcc-modifica-normas-starmind-para-complacer-a-spacex-desoye-protestas-riesgo-ambiental"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "California aprobará el derecho legal de los consumidores a hablar con humanos en atención al cliente",
+   "resumen": "Una nueva legislación en California obligará a las empresas a facilitar la comunicación directa con operadores humanos frente a los sistemas automatizados. La medida busca proteger los derechos de los usuarios ante el avance de los chatbots.",
+   "etiquetas": [
+    "California",
+    "Regulación",
+    "Atención al Cliente"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "enlace": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "SpaceX utilizó tecnología de Anthropic para entrenar su sistema de IA Grok",
+   "resumen": "Informes recientes apuntan a que la compañía aeroespacial colaboró con herramientas de Anthropic en el desarrollo de sus capacidades de inteligencia artificial. Esta integración subraya las sinergias entre los principales actores del sector.",
+   "etiquetas": [
+    "SpaceX",
+    "Anthropic",
+    "Grok"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "enlace": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Balance de ciberseguridad 2026 expone vulnerabilidades críticas en agencias federales e infraestructura",
+   "resumen": "El año que termina dejó importantes incidentes de piratería informática, destacando brechas de datos gubernamentales y ataques a servicios esenciales. Expertos señalan la necesidad de reforzar urgentemente los cortafuegos digitales.",
+   "etiquetas": [
+    "Ciberseguridad",
+    "Tecnología",
+    "Brechas de Datos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch",
+     "enlace": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Las actas de la Reserva Federal anticipan un endurecimiento en las tasas de interés por la inflación",
+   "resumen": "La Reserva Federal publicó los registros de su última reunión, reflejando la disposición de los funcionarios a aplicar mayores subidas de tipos si la presión inflacionaria persiste. Esto generó cautela inmediata en los mercados bursátiles mundiales.",
+   "etiquetas": [
+    "Reserva Federal",
+    "Inflación",
+    "Wall Street"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
+    },
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+    },
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories"
+    },
+    {
+     "nombre": "Yahoo Finance",
+     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQczdydE5nZE5rQTNNNENCcm5fNmhTZWZXSDRTbV95QlRnOWExVGs2dTBUM1IwZTEtS0ExdEVheGpuRF9EejlGWmVYSHJrdDROQzk2MXYteUpSODYwUGd0X01CTU1Jc0JIUXJ6WFc0aFNIekdhLWtZdi0zTlhhZlR2ZG9MMTJtc1ZJQXFfNkZ4ZWd2VnFBMmlIZDN4c01fRWxoRXFkQldzUFg?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Wall Street encadena caídas consecutivas al cierre del año bursátil",
+   "resumen": "Los principales índices neoyorquinos registraron descensos durante las últimas jornadas de negociación de 2026. La incertidumbre sobre la política monetaria y los riesgos geopolíticos presionaron a la baja a los valores tecnológicos.",
+   "etiquetas": [
+    "Wall Street",
+    "Acciones",
+    "S&P 500"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Newser",
+     "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZWY4QWN4bGJucV9feU5VSE00OGlFWFNEN0ZYMFVsR09Bc3BoeHJWbENydkNySU1wbkw2eHdHd3JaT240dkxZSnpkWHRpNEZ5eGFCUWZiYzIweEtNSTNvT1BMTGUtaTNqOTVKaklnLUVrclp1a2VLTk1GT0hnQXRtS0xjaU00X0V1NnlzcFNLeDFaYTRWcFE?oc=5"
+    },
+    {
+     "nombre": "Reuters",
+     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5"
+    },
+    {
+     "nombre": "Idaho State Journal",
+     "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUmVGYzlNWWtqa3BuUXl5NlNBdjJpaUtUcE1CbE9ram5KUURQMVpnTWsyd3FBajllc3Jhd2xzazZ3NnNJZklDVjltekxmWVBOdlIzWkN6UGt0ZFBwZG92Vk10enNaUmg5ZVo2cDg5dmdkNjd2Unk3QnhleHQ1a0VwazNiRmRZd1ZrQVJBVGJfRENzYVBpRDFES2dFVGRvN1pRd1k2bVJnOE5NTXBsd2oydWxzMnVUSlY3bVVrT2hubE00RWNtbFRGWXJkcEh0OEtlcGp4QUZSQ2FBUTBBMzhqUDFwNFVrRXBCYUFSdUFlRQ?oc=5"
+    },
+    {
+     "nombre": "The Killeen Daily Herald",
+     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQnNmZzVZcDFkUUMwVHJNcmxTQ3cyMXEyazNLc3VTOF82MTNaNDIxYmlBdFZMWmJvOTNud010bjFmSHhaeEN6QnI2SThDVjlpbjNoa05Qbm1QaWYySDg5eTdoeTV0M2F4TC11WEVLLW9CZFE5U2dfZ2ZFb0dJdnNPVlVxUURWX29YS1Nia1hsYXhkajVXa2lUVHlGMGVIRkdOMlVpbG0xOHRvMURhdXFyaU9fdXV1bEdxUV92dHJ6QTFZOW5FWWo3VTV1eU0zNkpTcTNrZmdYempqNHcta21Ma3FiOHg5VDdSRm5URk5XY2lJUQ?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Analistas prevén que los ingresos de Palantir en defensa se dupliquen en 2027",
+   "resumen": "El crecimiento de los contratos con el Pentágono para su sistema de gestión militar impulsará fuertemente la facturación de la compañía de software. Las proyecciones sitúan la tasa de ingresos anualizados muy por encima de los niveles actuales.",
+   "etiquetas": [
+    "Palantir",
+    "Defensa",
+    "Acciones"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "El sector de ciberseguridad se perfila con fuertes ganancias bursátiles para 2027",
+   "resumen": "Empresas del sector como Palo Alto y CrowdStrike registran sólidos repuntes en bolsa impulsadas por el aumento de las amenazas digitales. Los analistas consideran que el mercado seguirá al alza ante el incremento de ciberataques.",
+   "etiquetas": [
+    "Ciberseguridad",
+    "Bolsa",
+    "Inversión"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Quiebras en el sector de restaurantes en EE. UU. alcanzan máximos históricos en 2026",
+   "resumen": "El mercado de la restauración estadounidense cerró el año con un récord de casi 800 solicitudes de bancarrota debido a la presión financiera. Los altos costos operativos y la contracción del consumo minorista afectaron severamente a la industria.",
+   "etiquetas": [
+    "Restaurantes",
+    "Bancarrota",
+    "Economía EE.UU."
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "El rendimiento del bono del Tesoro a 10 años supera umbrales clave al cierre de 2026",
+   "resumen": "Los títulos de deuda soberana estadounidense a largo plazo experimentaron una prolongada racha de incremento en sus rendimientos. Este comportamiento refleja las expectativas de los inversores frente a los tipos de interés a futuro.",
+   "etiquetas": [
+    "Bonos del Tesoro",
+    "Deuda",
+    "Mercados"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories"
+    }
+   ]
+  }
+ ],
+ "uso": {
+  "modelo": "gemini-3.5-flash-lite",
+  "entrada": 9477,
+  "salida": 3741
+ }
+}
