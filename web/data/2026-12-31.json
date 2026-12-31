@@ -1,0 +1,322 @@
+{
+ "fecha": "2026-12-31",
+ "generado": "2026-12-31T13:44-05:00",
+ "panorama": "Los mercados financieros globales cierran el año con cautela ante la preocupación por las tasas de interés y los nuevos aranceles de Estados Unidos, mientras las tensiones geopolíticas persisten en Europa del Este y América Latina. En el ámbito tecnológico, el sector energético presiona los centros de datos de IA y se definen nuevas inversiones industriales.",
+ "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "Trump impone aranceles al cobre y Rusia y Ucrania realizan nuevo canje",
+   "resumen": "Estados Unidos fijó un arancel del 15% a las importaciones de cobre a partir de 2027 por razones de seguridad nacional. Paralelamente, Rusia y Ucrania completaron un canje de prisioneros en el marco de una tregua temporal.",
+   "etiquetas": [
+    "Estados Unidos",
+    "Rusia",
+    "Ucrania",
+    "Cobre"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/trump-anuncia-arancel-del-15-a-las-importaciones-de-cobre/a-80324952?maca=spa-rss-sp-all-1122-rdf"
+    },
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/pese-a-violar-la-tregua-rusia-y-ucrania-intercambian-350-prisioneros/a-80325268?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "António Guterres concluye su mandato al frente de la ONU",
+   "resumen": "El secretario general deja la organización internacional en medio de graves crisis geopolíticas, financieras y de prestigio. La institución afronta ahora un periodo de incertidumbre ante la falta de un sucesor definitivo.",
+   "etiquetas": [
+    "ONU",
+    "António Guterres",
+    "Geopolítica"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/​​​​​​​guterres-se-despide-de-la-onu-sin-hacerse-muchas-ilusiones/a-80327681?maca=spa-rss-sp-all-1122-rdf"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261231-qu%C3%A9-desaf%C3%ADos-enfrenta-la-onu-tras-la-salida-de-guterres"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "La FINUL finaliza su mandato tras casi 50 años en el Líbano",
+   "resumen": "La Fuerza Provisional de las Naciones Unidas en el Líbano suspendió sus operaciones y comenzó su retirada definitiva. Su presencia en la región expira oficialmente a finales de diciembre.",
+   "etiquetas": [
+    "FINUL",
+    "Líbano",
+    "ONU"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20261231-la-finul-pone-fin-a-casi-50-a%C3%B1os-de-presencia-en-el-l%C3%ADbano"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Camboya detiene a norcoreano vinculado a robo de criptomonedas",
+   "resumen": "Las autoridades camboyanas arrestaron a un ciudadano de Corea del Norte acusado de sustraer más de mil millones en activos virtuales. El caso se suma a los informes de inteligencia sobre masivos robos de criptomonedas por parte de Pionyang.",
+   "etiquetas": [
+    "Corea del Norte",
+    "Camboya",
+    "Criptomonedas"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2026-12-31/camboya-detiene-a-un-ciudadano-norcoreano-acusado-de-robar-1100-millones-en-criptomonedas.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Condenan a 10 años de cárcel al expresidente panameño Martinelli",
+   "resumen": "La justicia panameña sentenció al exmandatario Ricardo Martinelli y a varios exministros por blanqueo de capitales en el caso Odebrecht. La defensa del ex presidente sostiene su inocencia ante el fallo judicial.",
+   "etiquetas": [
+    "Panamá",
+    "Ricardo Martinelli",
+    "Odebrecht"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Euronews.com",
+     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUDA3ZE4tMlVGXzFzTmh2dTNEX1J3MzY3SnhyLTktcXFYY3VfMFNLd1RPZHVMZVNiOTdwT18zQ3M0TU5QSlpiSTF0NXBHU1F3R2s5ZFVlRFdKeGVQWGU5MS1kS2JCSUhvZk9jNkJPYjctejVaa2hlRm9fYllYT19KZ01Vam9aQVBzUWdHM0hnU1VZbHI5UDk4SVB6aDBEelpma3BJcUY2R1Z1VEppZS1qTzVtU01RdUVSRXJTUG4tbFE2QUE?oc=5"
+    },
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/judicial/caso-odebrecht-argumentos-baloisa-marquinez-condenar-cuatro-exministros_1_2277678.html"
+    },
+    {
+     "nombre": "AlbertoNews",
+     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWmIyZzYwSHpKeFczR3RUS01EZlFjYVYzLWlndU1EdHhaTWtnZGZWd3cyNEJjaHNwTUtjdUF6bFR0TTNCVVJsbWFPNGVDd18xajkxbnlKVDFoTEJMby1XVkE4M1RMNkFscnFET01ZelhHbEZzSVNFMjhGX0ZxeFFJMmdfa01QdkZablZjbkFIZ1JNZFpSSGNMaXZTM1hhUE1uYm9zTXBOTEVmQURZc295d3dxalNtUldKdUdTOG05NA?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Panamá conmemora 27 años de administración del Canal",
+   "resumen": "El país celebró más de dos décadas y media de gestión soberana de la vía acuática destacando sus millonarios aportes económicos al Estado. La infraestructura sigue siendo clave para el comercio y el desarrollo nacional.",
+   "etiquetas": [
+    "Panamá",
+    "Canal de Panamá",
+    "Economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "PortalPortuario",
+     "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSFBvRzFxSWtZNEt3OVdya3ItdnRsNHRGZzlJSlY4dE1aZmhpdHR3OGNnMEpSb3Z4U3BLZVZXNnlhajI3ZTdseDdTTEprdm1QU18zckVEOTFEbFdUdDIyU2kzUXhKbzFSblFBMnJZcWZ5UWtxejlCSGsyV0kwSmd4RzI2NTBHT1pyT2pVYnNJMHNhZw?oc=5"
+    },
+    {
+     "nombre": "Infobae",
+     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaWFiaTUxVjNtQkV0TFhMNEtKRk85MjB2OXhaMjJWT0VQQzJBRk5iTEFKZkNORTN0X1FjRDhxWEhxWHI3aGJYOHJpbkhBaG5IdEFQUDlhc1JfQ3B4R1NrZmxPWkNVWV91Z3FER3pSUGtObkNGOHRIbTNqR2VFeXFNUkpaV1A3d3R1aVFvVU5IenYwYXZEUHJhYnYtc1pBZzQtYjdOY3BjbkZGZVJkNEM5QXdnYUZHSWRnLW9GREppUXh1SElNNC02cEZWMnBoc000VlFyajBZSdIB8gFBVV95cUxPVlhGV0R0LXdKRjJFallYUFVOZzNjbkFtSGo5c1lkaVVsNU1BUTJSbGk5c0E4YWdFYVVIWTNxOVdsLW9IZnhnRWQ1ajJBRUZ4aEhWN2V6S3BKdjhIT3BUMkJvVXAzUVBUVXdCMldQMC05WVJoU1g0cURsZnlUZEM2azFvQUI5cU05UmZ6LU9wN0xVSTNGS0pJLTFIY1JZaTZfb3RFLTBBNUNWUEd4RzNkSjVJUDlqZVZMMVpNVEhXMlA2SVZCS0dLZXhuVk95TUhkNWZjRURpSzRkZHZNQ05FSW1VU1lfTm5lV2VNQXQxdjN4Zw?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Transición política y liberación de presos en Venezuela",
+   "resumen": "El año 2026 marca un punto de inflexión en la estructura de poder venezolana tras la salida de Maduro, con miles de presos políticos liberados y expectativas de futuros procesos democráticos. Washington y diplomáticos evalúan escenarios de cambio en el país.",
+   "etiquetas": [
+    "Venezuela",
+    "Política",
+    "Derechos Humanos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Instagram",
+     "enlace": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hZFlUM0t3ajFybEJjRlhnT0hXYUhpbnVXbENXWXVPdVJxVm4tbGZNUzJQd3pGUEpIUENxekx2LWtMQ0VnY0VUN1EtQlkyUjVwV3VGeU5B?oc=5"
+    },
+    {
+     "nombre": "AlbertoNews",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRjVKY2hWOU1qdXh5eEpwcGFGLTYyNFQ4eDhJSjVtajRreHRoejdBQlRmVmJ1UDdVNzgwQ29yT2tzSlFkRl9taE5WLWRSQU1pV3ZuY0hHU2V1RUpDRTNGNGFGU1ZjcjdIOGp0MXZYclJqTnIxbXRBYkl3S21CTk9BMGw4Q0RqazZydXZ6VXZHT0M1c3haR1EwcG1VMWVuOTlkdUlpdHlqaG1Zcm5ta0trV2pKNXVPWjN5TTNR?oc=5"
+    },
+    {
+     "nombre": "El Nacional",
+     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON21ibFZpWXpQOUZXQUdkdEVoNVRuejRvcHIwRDVkVDM5b3VZR3h3aWxraGF3cEtUcFpBM05KeE1hLS1qdzJUd01FQTIySlRQblMwVHBGSjRmcEQwNk03Tk9FT0JOZUN1MjBLa1JhMVJKeFBHVkRyTEQ5aExnWjRZcU5SVU0waXVQekNJSjUtcw?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Argentina ofrece ciudadanía a cambio de millonarias inversiones",
+   "resumen": "El gobierno de Javier Milei implementó una medida para otorgar la ciudadanía argentina a extranjeros que realicen inversiones financieras relevantes. La iniciativa busca atraer capitales extranjeros y posicionar al país en la región.",
+   "etiquetas": [
+    "Argentina",
+    "Javier Milei",
+    "Inversión"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/argentina/2026-12-31/medio-millon-de-dolares-para-ser-ciudadano-argentino.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Aranceles de EE. UU. al cobre impactan la economía latinoamericana",
+   "resumen": "La imposición de gravámenes a las importaciones de cobre por parte de Estados Unidos sacude el mercado global del metal. Países exportadores de la región como Chile y Perú figuran entre los principales afectados.",
+   "etiquetas": [
+    "Estados Unidos",
+    "Chile",
+    "Perú",
+    "Cobre"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/economia/2026-12-31/trump-impone-aranceles-del-15-al-cobre-y-sacude-el-mercado-mundial-del-metal.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Gobierno cubano libera al líder opositor Manuel Cuesta Morúa",
+   "resumen": "El opositor fue excarcelado tras haber sido detenido en el contexto de las recientes operaciones militares estadounidenses en la isla. Organizaciones de derechos humanos confirmaron su liberación junto a la de otros activistas.",
+   "etiquetas": [
+    "Cuba",
+    "Manuel Cuesta Morúa",
+    "Oposición"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/mundo/caribe/gobierno-cubano-libera-lider-opositor-manuel-cueta-morua-ataque-estados-unidos_1_2277665.html"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Mustafa Suleyman publica predicciones sobre inteligencia artificial para 2027",
+   "resumen": "El máximo responsable de Microsoft AI señaló que la industria avanza hacia una etapa sin precedentes calificada como inteligencia alienígena. Las declaraciones subrayan el vertiginoso desarrollo tecnológico previsto para el próximo año.",
+   "etiquetas": [
+    "Microsoft",
+    "Inteligencia Artificial",
+    "Mustafa Suleyman"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/robotica-e-ia/mustafa-suleyman-ceo-microsoft-ia-tiene-15-predicciones-para-2027-estamos-viviendo-llegada-inteligencia-alienigena"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "La electricidad en Europa alcanza su mayor precio desde la crisis energética",
+   "resumen": "El coste de la energía en el continente cerró 2026 en máximos no vistos desde 2022 debido al incremento en el precio del gas y a las condiciones meteorológicas. Esto impacta directamente en la competitividad industrial europea.",
+   "etiquetas": [
+    "Europa",
+    "Energía",
+    "Electricidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/energia/electricidad-europa-cierra-2026-su-nivel-caro-crisis-energetica"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Sungrow invertirá en un gran complejo de baterías en Castellón",
+   "resumen": "La multinacional china destinará 150 millones de euros para la construcción de tres plantas de almacenamiento energético en España. El proyecto busca dotar de mayor estabilidad a la red eléctrica con autonomía renovable.",
+   "etiquetas": [
+    "España",
+    "Baterías",
+    "Energía Solar"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/energia/150-millones-euros-tres-plantas-cuatro-horas-autonomia-asi-gran-complejo-baterias-que-sungrow-prepara-castellon"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Wall Street cierra el año a la baja en medio de subidas de materias primas",
+   "resumen": "Los principales índices bursátiles estadounidenses retrocedieron en la última sesión de 2026 arrastrados por la cautela inversora y el encarecimiento de materias primas como el petróleo y el cobre. El mercado despide un periodo marcado por la volatilidad.",
+   "etiquetas": [
+    "Wall Street",
+    "Bolsa",
+    "Acciones"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Seeking Alpha",
+     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZWRSTUhzLWJFSENtcUo4UWRJaUtjSnhrZENZY3pkS0owYU5nWGp2d1lqRnFEMXM1VlhWWE5NTHk0QWh4WlhLd2lHQWVMOFlUWnJoclZHanZzVjRacC0zVmh4UXZUUEdCd3VjZnZyTFBtZW1oWkFXWnJQdU9wOVdnYUFGRGo0Tlp1c3VrZFgxM2FvclFYRFNKRmtfdzhHQQ?oc=5"
+    },
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/investingclub/2026/12/31/stocks-drop-on-final-day-of-2026-plus-how-our-portfolio-may-change-in-2027.html"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "El mercado de bonos advierte sobre riesgos para las acciones en 2027",
+   "resumen": "Analistas económicos señalan que los rendimientos de la deuda pública plantean presiones significativas para las valoraciones bursátiles de cara al nuevo año. Wall Street afronta un escenario de menor crecimiento tras los ajustes de tasas.",
+   "etiquetas": [
+    "Bonos",
+    "Economía",
+    "Reserva Federal"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories"
+    },
+    {
+     "nombre": "Yahoo Finance",
+     "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSDJlWWFFX19ta2tYOUZJM1pwbzJwVGtfWGE3aXMybi13ejFsYlA1S1JoeTJGY0d6RkFodWpNM05nRThmZUs3cVkwMzRrRWFhNUVzTEw0cG9VUE15cUtWcUN3dHAxUUNYLUMzUjVhZEl2cnpMck55VVBxanYzcnNaU3h2d3Z4dXk4Tk81UDk0R2pma2JwZDJFXw?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Juez federal frena operaciones de futuros de acciones en plataformas cripto",
+   "resumen": "Un tribunal de Nueva York suspendió temporalmente las aprobaciones de derivados financieros de acciones individuales en mercados como Coinbase y Kalshi. La decisión judicial frena uno de los productos de mayor crecimiento en el sector cripto.",
+   "etiquetas": [
+    "Criptomonedas",
+    "Regulación",
+    "Wall Street"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "El sector farmacéutico afronta retos clave ante la presión de patentes y nuevos fármacos",
+   "resumen": "Las acciones farmacéuticas entran a 2027 con valoraciones elevadas y grandes desafíos comerciales por la llegada de medicamentos genéricos para la obesidad. Asimismo, el sector dependerá de los resultados de ensayos oncológicos para mantener su crecimiento.",
+   "etiquetas": [
+    "Farmacéuticas",
+    "Salud",
+    "Mercados"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html"
+    }
+   ]
+  }
+ ],
+ "uso": {
+  "modelo": "gemini-3.5-flash-lite",
+  "entrada": 9932,
+  "salida": 2468
+ }
+}
