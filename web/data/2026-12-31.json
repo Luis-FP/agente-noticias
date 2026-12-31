@@ -1,8 +1,54 @@
 {
  "fecha": "2026-12-31",
- "generado": "2026-12-31T13:44-05:00",
+ "generado": "2026-12-31T15:41-05:00",
  "panorama": "Los mercados financieros globales cierran el año con cautela ante la preocupación por las tasas de interés y los nuevos aranceles de Estados Unidos, mientras las tensiones geopolíticas persisten en Europa del Este y América Latina. En el ámbito tecnológico, el sector energético presiona los centros de datos de IA y se definen nuevas inversiones industriales.",
  "noticias": [
+  {
+   "categoria": "latam",
+   "titulo": "Trump impone un arancel del 15% a las importaciones de cobre",
+   "resumen": "El presidente estadounidense Donald Trump fijó un arancel del 15% a la importación de cobre refinado a partir del 1 de enero. La medida disparó los precios del metal en los mercados internacionales.",
+   "etiquetas": [
+    "aranceles",
+    "cobre",
+    "economia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/mundo/norteamerica/trump-anuncia-arancel-15-importaciones_1_2277746.html"
+    },
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+    }
+   ],
+   "ultima_hora": "15:41"
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Wall Street cierra a la baja por tensiones con Irán",
+   "resumen": "Los mercados bursátiles de Estados Unidos finalizaron la última sesión del año con caídas generalizadas. El avance del petróleo y el aumento de los rendimientos del Tesoro reflejaron el temor de los inversores ante un posible ataque a Irán.",
+   "etiquetas": [
+    "Wall Street",
+    "petroleo",
+    "mercados"
+   ],
+   "fuentes": [
+    {
+     "nombre": "WSJ",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5"
+    },
+    {
+     "nombre": "Eurasia Business News",
+     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbG1YMk5zRTZBTkFXeUljNVUwdlBIWGxNeU85dWdhS1hDQmh0UDZHOUYzRElSV0JMMDRueXNtYUtabUczeVJybW1FOHkzMmFiTkgzWkR3Wmg5Zkp1NW9BUmM1SEd5ZGVJQVJvTkRyMlpYaE9aQl95alBFYWlYV3lrQVNxbFZvNU90cnlZY1U1RlYtRDNXd0ZWUjlqMjlFMHBOOFpFN2FFUGdhRVJacWY2dzBwT3Zoak9zUEd5M1R0b0NlN1J0YWtyNHhFbVhQa1VSSHc?oc=5"
+    },
+    {
+     "nombre": "Boston Herald",
+     "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tNEVmV1JjODZ3cHh6VUVXUlB4dWJUN2RBZGFPSzhvYVdsV2d1QTV6RklrcEVOUEVGcmxTdGJuRXJTUkttSHBvX0FuSi0zUDYwVEJTVHBMM1hxaWl0V1AxeEFOTi1OdVo5VDJmLVczbXpKVkt0RG55ZkRmV2tuQQ?oc=5"
+    }
+   ],
+   "ultima_hora": "15:41"
+  },
   {
    "categoria": "mundo",
    "titulo": "Trump impone aranceles al cobre y Rusia y Ucrania realizan nuevo canje",
@@ -316,7 +362,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 9932,
-  "salida": 2468
+  "entrada": 5546,
+  "salida": 285
  }
 }
