@@ -1,8 +1,33 @@
 {
  "fecha": "2026-12-30",
- "generado": "2026-12-30T18:16-05:00",
+ "generado": "2026-12-30T22:02-05:00",
  "panorama": "Los mercados de Wall Street prolongan sus caídas hacia el cierre del año afectados por la incertidumbre geopolítica, mientras las actas de la Reserva Federal muestran posturas más agresivas ante una inflación persistente. En el plano internacional, la tensión entre Estados Unidos y Cuba continúa acaparando la atención regional tras el ataque militar, generando reacciones encontradas en América Latina y divisiones diplomáticas.",
  "noticias": [
+  {
+   "categoria": "latam",
+   "titulo": "CAF aprueba financiación millonaria para Venezuela tras pago de deuda",
+   "resumen": "La corporación financiera aprobó un financiamiento de hasta 2.400 millones de dólares para Venezuela. La decisión llega luego de que el país sudamericano saldara sus compromisos con el organismo internacional.",
+   "etiquetas": [
+    "Venezuela",
+    "CAF",
+    "Economía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW.com",
+     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWUxjTVFPMWdkSm1PUzM0eTRRMW1mNldrVzBTQ1c2YzVqek9TRVlzekszdnBUeUh6YTZ4U1JhVHdxV1ZZQ1BzQkkyeVJVc0c4OTVnVWdkM3BUY0J1SHFIdmVYb0xwR3hWazdkekV0ZnVFZ1hQMmhQM3lGZDZxV1VlUFYyQzRCc0lWVVhiU3JMc1NTNzVwRTAyOXhqa1RXMzJLb0HSAaIBQVVfeXFMTkY3NU9mRzVKZE9wY1ZCclhrdWFUOGo0WHVIYkVhOEhHamE4Y3c3Y2k0ZVN5NkhCemtETmJFNG5SanpTWWw3TmRQSno2WmpET2o3X1hCbUM4V2RuZEJzZHRjdWN1V3lXSWIyRWxuMzRsZUVxaGZEemRsa21nVGo1V01rRGlWMUJBRTNObjVqMTNGeHFpZy1wTjBPZnI4UHBsTENR?oc=5"
+    },
+    {
+     "nombre": "América Económica",
+     "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRl9sSVBnSktIdkxRRDVUTUVYcWMxMHNYdEMzRHh4UzRTMFZkeGE2dDM1c2pxMWlTMVlDVVI0dEhSNHhraUVsdFBMbU9EV3ZqLXFEUVNrNDVQVDYyNi0zdUdWMjZVV3dadXdGYmRPcGszekhtTWk1LUFEVWpCU2xISHFPUG9lS3dCTUhSUUllRnJQWE5PVW82NTZaTmZQOTRvLVNLV1F6a012OU9kZjRzVFVqZGRxOGQtY0VwQnZkdkZGN0Q5eXZXMXhWSlVCbzhGQ3kxNmtVZ001cUF4U1dmZGpfQkJta0NUd0HSAe8BQVVfeXFMUF81bHNHRWdFR0ZYci1iN3dCSFlmRmF0Qjh5UUNOamdfVUlMRFdwS2kzOVhjdE05a195SXp1VU43cUIxdGk5OFhybk1VbmZPQXNKMGdXZGI2RnRXMjAtUXlWU0JKSGFBdDE3TndfOEI0QnFJWU43dFE1OXdFTVlTUy1oT25FdUk5SG5HSHMxU0FRWWI5c254MnN5QmlGa0VBeWliVnFweXlicnFBNDIyZFhNNDdpaXpfZ3F4U2daYVpmTF9EcGR1VFlqZ1dTWTNYb3o2a2QzN1BiVWk1SlBkYVVaQ1ltNHQ4Z0dUR2NWQ1k?oc=5"
+    },
+    {
+     "nombre": "Resumen Latinoamericano -",
+     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOXzR6SFI1eXpXZEtEZjY0dHc0MzlCOXlpUWgydzhPeU9JclVwdUNLQ3Y1SVdGaVh3WmI2SEtlazFVcU15ZVlSUHZ6Nm1tYUhsakZuRy1PNGRfd1hNS0tnblJhYlUzYTJVeXdRWlF4RW1KUzJXUUpOLUF6VTFsbmVwSVBGOFhGUWtWSTNpdkhSWVNvWGFYZEJLWHg2WXZPbDBFZnFjTHhXQUIxZHk1aFZadXAtVHBlTG1xV1dDdXQtWFAwNW9mQ3ZmMThtWVY3Z0t4X2J5U1Fud202dW8?oc=5"
+    }
+   ],
+   "ultima_hora": "22:02"
+  },
   {
    "categoria": "mundo",
    "titulo": "Rusia y Ucrania inician tregua temporal de 48 horas en medio de intercambios de prisioneros",
@@ -486,7 +511,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 9477,
-  "salida": 3741
+  "entrada": 5275,
+  "salida": 135
  }
 }
