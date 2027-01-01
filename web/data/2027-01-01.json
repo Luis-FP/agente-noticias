@@ -1,0 +1,308 @@
+{
+ "fecha": "2027-01-01",
+ "generado": "2027-01-01T13:52-05:00",
+ "panorama": "El año 2027 arranca con alta tensión geopolítica y económica tras los recientes ataques estadounidenses en Cuba y las advertencias sobre Irán, lo que impulsa al alza los precios del petróleo. En América Latina destacan las reacciones políticas en Venezuela y Panamá, mientras que en los mercados financieros de EE.UU. la atención se centra en la entrada en vigor de nuevas normativas para la inteligencia artificial y la evolución de las materias primas.",
+ "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "Cuba vive una tensa calma y incertidumbre tras el bombardeo de EE.UU.",
+   "resumen": "La Habana registra una tensa calma con presencia militar tras el reciente ataque militar estadounidense en la isla. Los ciudadanos conmemoran el aniversario de la Revolución entre el miedo, el hartazgo y las amenazas de nuevas acciones de Washington.",
+   "etiquetas": [
+    "Cuba",
+    "Estados Unidos",
+    "La Habana"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html"
+    },
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/la-habana-tensa-calma-tras-el-ataque-de-estados-unidos/a-80331665?maca=spa-rss-sp-all-1122-rdf"
+    },
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/ck5yypej3jyqo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Nuevos ataques israelíes en Gaza dejan decenas de muertos en el inicio de 2027",
+   "resumen": "Una serie de bombardeos israelíes causaron la muerte de al menos veinte palestinos en la Franja de Gaza durante el primer día del año. Este balance diario representa el nivel más alto de víctimas bajo el mandato del actual primer ministro.",
+   "etiquetas": [
+    "Gaza",
+    "Israel",
+    "Conflicto"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20270101-ataques-israel%C3%ADes-dejan-al-menos-18-muertos-en-gaza-en-el-primer-d%C3%ADa-de-2027"
+    },
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/13-muertos-en-gaza-tras-ataques-israelíes-en-primeras-horas-de-2027/a-80331760?maca=spa-rss-sp-all-1122-rdf"
+    },
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2027-01-01/al-menos-nueve-gazaties-entre-ellos-un-nino-mueren-en-un-bombardeo-israeli.html"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Trump advierte que Irán se porta mal y descarta acciones inminentes",
+   "resumen": "El presidente de Estados Unidos afirmó que el régimen iraní se está comportando mal, aunque aseguró que no hay nada inminente contra el país persa. Por su parte, Teherán respondió que está totalmente preparado para la guerra si es amenazado.",
+   "etiquetas": [
+    "Estados Unidos",
+    "Iran",
+    "Donald Trump"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2027-01-01/trump-asegura-que-no-hay-nada-inminente-contra-iran-pero-que-se-estan-portando-mal.html"
+    },
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/donald-trump-cree-que-el-régimen-cubano-se-acabará-yendo/a-80330261?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "La tormenta Éric deja sin luz a miles de hogares en Francia",
+   "resumen": "El paso de la tormenta Éric por territorio francés durante el inicio del año dejó a unos 400.000 hogares sin suministro eléctrico. Las autoridades locales activaron alertas y pidieron extrema prudencia debido a fuertes ráfagas de viento y precipitaciones.",
+   "etiquetas": [
+    "Francia",
+    "Clima",
+    "Tormenta Éric"
+   ],
+   "fuentes": [
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/francia/20270101-la-tormenta-%C3%A9ric-deja-a-400-000-hogares-sin-electricidad-en-francia-y-provoca-alteraciones-en-el-transporte"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Presidente taiwanés rechaza las declaraciones de Donald Trump",
+   "resumen": "El mandatario de Taiwán, Lai Ching-te, respondió a las afirmaciones de su homólogo estadounidense calificándolas de ajenas a la realidad. Subrayó firmemente que Taiwán opera de manera independiente respecto a Pekín.",
+   "etiquetas": [
+    "Taiwan",
+    "China",
+    "Estados Unidos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2027-01-01/el-presidente-taiwanes-responde-a-trump-taiwan-es-taiwan-y-china-es-china.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "María Corina Machado convoca a protestas y califica 2027 como el año de la liberación",
+   "resumen": "La líder opositora venezolana anunció nuevas movilizaciones ciudadanas para el 23 de enero en reclamo de procesos electorales. Aseguró que este año marcará el punto de inflexión para lograr un cambio político en el país sudamericano.",
+   "etiquetas": [
+    "Venezuela",
+    "Maria Corina Machado",
+    "Protestas"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Efecto Cocuyo",
+     "enlace": "https://efectococuyo.com/politica/machado-asegura-que-2027-sera-la-liberacion-y-convoca-marchas-para-el-23-de-enero/"
+    },
+    {
+     "nombre": "El Nuevo Herald",
+     "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU1ZBMThFeURiX2tfbU9kUjVGc1RUQ01FWF9HWWVNY2FGNXE4ajFzX20zWGpKVTdTbFdkNHJQOHlSM0ZnTTNRcEhtZlp5TS1TcUxyRldxSGVmbVRBQ1dlWnRZQWhsY2g5ZGFZWnp4UzJUQ2pqS3VqTDBUbWdRNm1PTFFocFlTa3NJWFh0S2VTTVVPQdIBkgFBVV95cUxNa3BlUE5md2x3eE5qbElyVi16aURjOG8xRHVUMmNCSjd4MWFsRlBDV2tpZkdiNHJTcF9jeWVuLTViMjRFVURwS3hYQkZyNU1KNXBaUXl2VkQwYUJSWTRDRDNpRFdhcjVJcFlBS3BEZEpJalFuaEpCV0M5ZE9naHd0TGx2UFE1Q3RFNW5wdDN3Ym5TUQ?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Condenan a 10 años de cárcel al expresidente panameño Ricardo Martinelli",
+   "resumen": "Un tribunal panameño dictó una sentencia de diez años de prisión contra el exmandatario Ricardo Martinelli por el caso de corrupción Odebrecht. La decisión judicial representa un hito en las investigaciones por blanqueo de capitales en la región.",
+   "etiquetas": [
+    "Panama",
+    "Ricardo Martinelli",
+    "Corrupcion"
+   ],
+   "fuentes": [
+    {
+     "nombre": "LaRepublica.co",
+     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLU5mMjJrMDB4a29qSXJTYXhnVmxtdi1pMjBTSzFuQTVZUHA4QzhkWlJJeENYb2NkWjRnM1luUzd6eEpEVExtcDFQZXRlREFXV2NBRkUzY0otU2FfbFRNbHBLR2I2d0szT0FwTzdzZ0l6YVpDbzlTQm5rVTdSVHZQOVdRSWxUNVRYbjVaQUZnemI5X2RPeXVHYmhrWUViV3lGblZ3NVBueG5icjhkOHhCMUhJT3FPVG40THVYcDk3WlloZFXSAcMBQVVfeXFMUHdLR3pCVV9aZE8wdThwZlZ0Y21Tc1ZtUmZiRnVaOTd3QngxMnVFVFFlRVB0eVJKWmdvTDdIRFMxQlpxUGtaa0VQN2ZtZWtXTnRjQlNYQnZ3SzdzLTgxRFdpYU1CN0FTeTliNTEtQ3JxX3hBNXBRVEVrQ0JkcFgxZG54YzhXZG1keDNDR3lqX19CUldFQ2RXaHlLQld3WmtMR2tLa0dLSmptdjU5X1I3V3U4N25veXFRR052UjBKeDduY1JN?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Un atentado con carro bomba deja civiles muertos en Colombia",
+   "resumen": "Al menos dos civiles perdieron la vida tras la detonación de un vehículo cargado con explosivos atribuida al grupo guerrillero ELN. Las autoridades militares confirmaron el ataque en el inicio de un año marcado por persistentes desafíos de seguridad.",
+   "etiquetas": [
+    "Colombia",
+    "ELN",
+    "Seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/rina-centro-comercial-deja-ocho-aprehension-tres-menores-de-edad_1_2277800.html"
+    },
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/america-colombia/2027-01-01/una-nina-y-una-anciana-mueren-en-el-primer-atentado-de-2027-en-colombia.html"
+    },
+    {
+     "nombre": "Efecto Cocuyo",
+     "enlace": "https://efectococuyo.com/internacionales/al-menos-dos-civiles-muertos-en-el-primer-atentado-del-ano-en-colombia/"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Cuba admite la fabricación de drones militares defensivos en base bombardeada",
+   "resumen": "El gobierno cubano reconoció que el complejo militar atacado por fuerzas estadounidenses albergaba la producción de aparatos aéreos no tripulados. Las autoridades locales precisaron que dichos equipos tenían un fin exclusivamente defensivo.",
+   "etiquetas": [
+    "Cuba",
+    "Drones",
+    "Fuerzas Armadas"
+   ],
+   "fuentes": [
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/america/2027-01-01/cuba-admite-que-fabricaba-drones-en-la-base-atacada-por-ee-uu-pero-solo-de-caracter-defensivo.html"
+    },
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/mundo/cuba-reconoce-fabricaba-drones-defensivos-instalacion-bombardeada-estados-unidos_1_2277796.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Edmundo González Urrutia confía en que Venezuela defina su futuro político en 2027",
+   "resumen": "El opositor venezolano señaló que el país tiene por delante una gran responsabilidad para decidir quién ejerce el poder este año. Destacó que la oposición mantiene su hoja de ruta democrática pese al complejo escenario político.",
+   "etiquetas": [
+    "Venezuela",
+    "Edmundo Gonzalez",
+    "Politica"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Efecto Cocuyo",
+     "enlace": "https://efectococuyo.com/politica/gonzalez-urrutia-espera-que-en-2027-venezuela-tenga-posibilidad-de-decidir/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Anthropic admite haber enviado datos de usuarios a una plataforma externa",
+   "resumen": "La compañía tecnológica Anthropic reconoció que compartió sin intención títulos de chats y datos de ubicación con una empresa externa de prevención de fraude. La transferencia de información se mantuvo durante más de dos años.",
+   "etiquetas": [
+    "Anthropic",
+    "Ciberseguridad",
+    "Privacidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Google incrementa el precio de su gama de teléfonos Pixel 11",
+   "resumen": "Google implementó una subida de precios de hasta 350 dólares en varios modelos de su nueva familia de dispositivos Pixel 11. El ajuste tarifario afecta especialmente a las versiones con mayor capacidad de almacenamiento interno.",
+   "etiquetas": [
+    "Google",
+    "Pixel 11",
+    "Dispositivos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Entran en vigor nuevas leyes para regular la inteligencia artificial y redes sociales",
+   "resumen": "Varios estados implementaron este año normativas más estrictas destinadas a limitar riesgos de salud mental y deepfakes de IA. Las medidas buscan controlar el impacto de las plataformas digitales en los usuarios.",
+   "etiquetas": [
+    "Inteligencia Artificial",
+    "Regulacion",
+    "Tecnologia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Los precios del petróleo registran su mayor repunte anual en cinco años",
+   "resumen": "Los futuros del crudo Brent y WTI aumentaron con fuerza en los mercados tras reportarse posibles nuevas acciones militares de EE. UU. contra Irán. Esta escalada geopolítica impulsó al alza los costos energéticos al cierre del ejercicio.",
+   "etiquetas": [
+    "Petroleo",
+    "Mercados",
+    "Iran"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Entra en vigor la ley de regulación de inteligencia artificial en Nueva York",
+   "resumen": "La normativa conocida como RAISE Act comenzó a aplicarse para supervisar a los principales laboratorios de inteligencia artificial. Las empresas del sector ahora enfrentan requisitos más rigurosos en la notificación de incidentes de seguridad.",
+   "etiquetas": [
+    "Wall Street",
+    "Inteligencia Artificial",
+    "Regulacion"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Wall Street cierra el año con descensos generalizados en las operaciones bursátiles",
+   "resumen": "Los principales índices de Wall Street sufrieron caídas consecutivas para concluir un ejercicio complejo en los mercados financieros globales. La persistencia de tensiones internacionales pesó en el ánimo de los inversionistas.",
+   "etiquetas": [
+    "Wall Street",
+    "Bolsa",
+    "Acciones"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Reuters",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5"
+    },
+    {
+     "nombre": "thebusinessjournal.com",
+     "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kOFhyd1Boc2ktSUVVYS1ic1VwRGpqNTJEdXV5NDNURkx2UktUWTh1WWJnazJjNUlIR01Lenl0aTJwNnQ0QWtIZVlHRjFsRXdrUE5IdkVLSnBvT1ZJc3lPcDh4eTNLM3lycFR5OFR4QQ?oc=5"
+    }
+   ]
+  }
+ ],
+ "uso": {
+  "modelo": "gemini-3.5-flash-lite",
+  "entrada": 9447,
+  "salida": 2362
+ }
+}
