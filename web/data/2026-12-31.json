@@ -1,8 +1,54 @@
 {
  "fecha": "2026-12-31",
- "generado": "2026-12-31T15:41-05:00",
+ "generado": "2026-12-31T22:11-05:00",
  "panorama": "Los mercados financieros globales cierran el año con cautela ante la preocupación por las tasas de interés y los nuevos aranceles de Estados Unidos, mientras las tensiones geopolíticas persisten en Europa del Este y América Latina. En el ámbito tecnológico, el sector energético presiona los centros de datos de IA y se definen nuevas inversiones industriales.",
  "noticias": [
+  {
+   "categoria": "bolsa",
+   "titulo": "EE.UU. eleva aranceles a automóviles de Canadá al 35%",
+   "resumen": "La administración de Estados Unidos aumentó del 25% al 35% los aranceles adicionales sobre los automóviles procedentes de Canadá. La medida responde a supuestas acciones canadienses que socavan la seguridad nacional estadounidense y generará represalias.",
+   "etiquetas": [
+    "aranceles",
+    "Canadá",
+    "comercio"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/ee-uu-subirá-a-35-aranceles-adicionales-a-automóviles-de-canadá/a-80328728?maca=spa-rss-sp-all-1122-rdf"
+    },
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/mundo/norteamerica/aranceles-adicionales-eeuu-automoviles-canadienses_1_2277762.html"
+    },
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+    }
+   ],
+   "ultima_hora": "22:11"
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "Trump firma ley que prohíbe la venta de autos chinos en EE.UU. hasta 2042",
+   "resumen": "Estados Unidos promulgó una nueva legislación que veta la entrada de automóviles de fabricantes chinos al mercado estadounidense hasta el año 2042. Pekín expresó su firme oposición a esta medida proteccionista.",
+   "etiquetas": [
+    "autos chinos",
+    "aranceles",
+    "Estados Unidos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/c6wyyql0yl4ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/mundo/trump-firma-ley-prohibe-venta-autos-chinos-2042_1_2277772.html"
+    }
+   ],
+   "ultima_hora": "22:11"
+  },
   {
    "categoria": "latam",
    "titulo": "Trump impone un arancel del 15% a las importaciones de cobre",
@@ -362,7 +408,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 5546,
-  "salida": 285
+  "entrada": 5560,
+  "salida": 313
  }
 }
