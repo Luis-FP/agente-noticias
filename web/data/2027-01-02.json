@@ -1,8 +1,58 @@
 {
  "fecha": "2027-01-02",
- "generado": "2027-01-02T12:25-05:00",
+ "generado": "2027-01-02T14:06-05:00",
  "panorama": "La escalada bélica en Oriente Medio domina la agenda global tras una nueva oleada de bombardeos conjuntos de Estados Unidos e Israel contra Irán, lo que ha provocado un repunte temporal en el precio del petróleo y tensión en los mercados financieros. En América Latina, se conmemora un año de la situación política en Venezuela bajo la tutela internacional y sin fecha electoral clara, mientras que en el ámbito tecnológico destacan nuevas alertas sobre vulnerabilidades en hardware y la evolución de los modelos de lenguaje.",
  "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "Trump afirma que el líder supremo de Irán murió en ataques",
+   "resumen": "Donald Trump aseguró que el líder supremo iraní, Mojtaba Jameneí, falleció durante los bombardeos de Estados Unidos e Israel. Por su parte, Teherán aún no ha confirmado ni desmentido la información sobre su muerte.",
+   "etiquetas": [
+    "Irán",
+    "Mojtaba Jamenei",
+    "Estados Unidos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/cmx22xzz2x4no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2027-01-02/mojtaba-jamenei-el-hijo-del-lider-supremo-irani-que-la-guerra-situo-en-el-poder-y-en-la-diana.html"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/medio-oriente/20270102-en-directo-israel-confirma-que-atac%C3%B3-al-l%C3%ADder-supremo-iran%C3%AD-y-busca-determinar-si-muri%C3%B3"
+    },
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2027-01-02/el-lider-supremo-irani-mojtaba-jamenei-era-el-objetivo-del-nuevo-ataque-de-ee-uu-contra-iran.html"
+    },
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/internacional/2027-01-02/ultima-hora-del-ataque-de-ee-uu-e-israel-contra-iran-en-directo.html"
+    }
+   ],
+   "ultima_hora": "14:06"
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Nuevos ataques en Irán complican la inflación y la Reserva Federal",
+   "resumen": "Los recientes bombardeos en Oriente Medio provocan una apertura al alza en los precios globales de la energía. Esto dificulta el trabajo de la Reserva Federal para controlar la inflación al inicio del año.",
+   "etiquetas": [
+    "Reserva Federal",
+    "inflación",
+    "petróleo"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/america-already-had-an-inflation-problem-the-new-strikes-on-iran-make-it-harder-for-the-fed-to-solve-ec7c0b78?mod=mw_rss_topstories"
+    }
+   ],
+   "ultima_hora": "14:06"
+  },
   {
    "categoria": "mundo",
    "titulo": "EE.UU. e Israel lanzan masiva ofensiva contra Irán con bombardeos y cruce de misiles",
@@ -242,7 +292,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 9043,
-  "salida": 1906
+  "entrada": 4859,
+  "salida": 302
  }
 }
