@@ -1,0 +1,248 @@
+{
+ "fecha": "2027-01-02",
+ "generado": "2027-01-02T12:25-05:00",
+ "panorama": "La escalada bélica en Oriente Medio domina la agenda global tras una nueva oleada de bombardeos conjuntos de Estados Unidos e Israel contra Irán, lo que ha provocado un repunte temporal en el precio del petróleo y tensión en los mercados financieros. En América Latina, se conmemora un año de la situación política en Venezuela bajo la tutela internacional y sin fecha electoral clara, mientras que en el ámbito tecnológico destacan nuevas alertas sobre vulnerabilidades en hardware y la evolución de los modelos de lenguaje.",
+ "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "EE.UU. e Israel lanzan masiva ofensiva contra Irán con bombardeos y cruce de misiles",
+   "resumen": "Estados Unidos e Israel ejecutaron ataques aéreos masivos contra múltiples objetivos en Irán, incluyendo el uso de la bomba GBU-43/B. Teherán respondió con una oleada de misiles que impactó en países de la región y dejó decenas de víctimas.",
+   "etiquetas": [
+    "Irán",
+    "Estados Unidos",
+    "Israel"
+   ],
+   "fuentes": [
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/medio-oriente/20270102-en-directo-israel-confirma-que-atac%C3%B3-al-l%C3%ADder-supremo-iran%C3%AD-y-busca-determinar-si-muri%C3%B3"
+    },
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/nueva-escalada-bélica-en-irán-muertos-destrucción-y-amenazas/a-80335364?maca=spa-rss-sp-all-1122-rdf"
+    },
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/us/2027-01-02/trump-incendia-oriente-proximo-con-su-nueva-ofensiva-contra-iran.html"
+    },
+    {
+     "nombre": "El País",
+     "enlace": "https://elpais.com/internacional/2027-01-02/decenas-de-muertos-y-heridos-en-los-paises-de-la-region-atrapados-por-el-intercambio-de-misiles-entre-estados-unidos-israel-e-iran.html"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20270102-ee-uu-e-israel-intentan-determinar-si-mojtaba-jamenei-muri%C3%B3-en-los-ataques-contra-ir%C3%A1n"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20270102-por-qu%C3%A9-estados-unidos-vuelve-a-actuar-junto-a-israel-contra-ir%C3%A1n"
+    }
+   ]
+  },
+  {
+   "categoria": "mundo",
+   "titulo": "La borrasca 'Eric' golpea a Europa con un muerto y miles de hogares sin luz",
+   "resumen": "El temporal causó estragos en varios países europeos, registrando una víctima mortal en Austria y daños significativos en Francia y el sur de Alemania. La infraestructura eléctrica y el transporte sufrieron graves interrupciones.",
+   "etiquetas": [
+    "Europa",
+    "Clima",
+    "Francia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/temporal-golpea-europa-un-muerto-heridos-y-miles-de-hogares-sin-luz/a-80335348?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Venezuela cumple un año sin Nicolás Maduro bajo tutela y sin fecha electoral",
+   "resumen": "Se cumple un año desde la salida de Nicolás Maduro del poder en Venezuela, un periodo marcado por el control del petróleo y la liberación de algunos presos políticos. Sin embargo, persisten las estructuras represivas y aún no se ha fijado una fecha para elecciones.",
+   "etiquetas": [
+    "Venezuela",
+    "Política",
+    "Petróleo"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Telemundo",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTzJZWWJkaFFUWVpCZUkzN2tQY2hOZWsxaWEzOEJEZUFMSGozU1loZ1Q3eXdWbU1jV0lscWNsOEwxb3BYRk5GMkxqeGtTU0tEbnhfaTh3aGFIdU8wZjZVZXB4c2hFcmVFaG5tVXozMlRfS3dnMVBiSWhSSk5JYUFZeGRwR3FIMm45SXVEOF9sRUF2ckpFZmZKc2FwajBXVmJYRGNCeHM2ZEVITUJMY1RrYmdVc1VObXZBUEF2UFRtNl9ZX3VKWk1RMGxnWUsySkhKang5NGJNZFhhTDQxdEpISjFuZw?oc=5"
+    },
+    {
+     "nombre": "Telemundo",
+     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWFZqbGtMckpUWlJsU3Q1Zm5xM0dZTUZUR0VzRjJKVUI5ZllnR0J3VFVaUFdZZ3dxLWlKeVFWbnZQN2RsNnBfME14bXg3UDhPdW1IX01UbE9ZcDdCSG1EbmZCUTdVdzFNUWhvTTBVS2Y4WG5ucnFmWVpxMjRob2ZzYVJXVTRNTVNvc0RRREF6UWJkLVdUNWFJWHc2M0N3RE53Q3JFemtaZjV5aXBId0FQN3BMUWdwTVQzNm1USE1lSDlpa0NTd0tqWTJSZmtCZlBPWTZOTkJJY016SHF6VEZNbjlB?oc=5"
+    },
+    {
+     "nombre": "LaPatilla.com",
+     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcERQOHpwQXhDbGdBNDVReWtXVUJ6NERFTC1oc1VLT2xnWFhqMmdCUkM1bkhhVU1qNi1XM1NIUjVSblFVZ2FYdHlsYU5GNTdsbkI4a29LazRPRzBPeVR0V2pCQjBZbXU2RXpzSXBjdFpQYlZ0QWRJb3R0OVVJWGNZaHpwS1VBWGxsYl9lemlubVNVdlFnaWJlWTlVak5faUEyRWh3NUhPRk5qTXNRc281c1NB?oc=5"
+    },
+    {
+     "nombre": "LatinUS",
+     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa05oOEdGN0dMUzNUY2dxNVM4WXFkbXBaRndUS0NqX21MZzJIS0JteHNqV2t3N0pNMVFPR3QxSC0tN0F0Q3VsMk0xckZqMGJiNVR4bGhDVHJITzlMenBLX1BTVnJIa280SGFlODMyaUtTVU02NlJWOWJDVUxGNTl6YUFBcmt6THdBc0ZacEc4Wjl4SDJHMDlSTkNBNFJIYkRrQ0FGYkFGYkdjVURMQmVQX0ZfNHBzS090QkplZG9wVy1iSkUyd0xReUlELWhXVERZaC1qTUJWSEo?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "El expresidente panameño Ricardo Martinelli es condenado a 10 años de prisión",
+   "resumen": "La justicia panameña ratificó la condena contra el exmandatario Ricardo Martinelli por lavado de activos en el caso Odebrecht. La medida marca un hito judicial de gran repercusión en la política del país.",
+   "etiquetas": [
+    "Panamá",
+    "Ricardo Martinelli",
+    "Justicia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Diario La Libertad",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWTZmM0t1cGxDQzlxcldSa19wQ2dlWnFaMEJpTENPUVFpYi11QTZxeGxRWkVqYmNkOHQxZHNaMzB0bzlTYTYzSkt0YXk0M3d4S0NBZnFQWU83QjhFdTl6UmlZU2o2Sk1qUzh0VE9wZ3EtSzByUXNwMEJQeFFYd2E1SFNvYklMb3ZmY29WbWVTNkEyeGxBXzlyWU5ib1BoaW9pNmdZRGt4alZiTjIxTExtVmFJS2Z6LTdfN1pwSGVOZjQtY2QzMVJrQ1JGMmdfSXJyVW16ZUVuVGZ1enZuSFlqcW9kUEE?oc=5"
+    },
+    {
+     "nombre": "ElCapitalFinanciero.com",
+     "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcGQzNHpWTDJuUnBsa0xOZkl2aF9mZWVpNVRQckZSWmg1ZU5nV3FiazlXVzc2aVFoVGhtQ3pMRFpLbGo4SFFzNm9WaUs5cHl3ejNXZGxpdmFmYkJPOEJDeHZxdkRBNFo3bWdnNVl5enI4Z1dZZzItazdFTFFOMW5lc0lYQnVmTzR4Q29n?oc=5"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Mulino evalúa el futuro de la mina y proyectos de infraestructura en Panamá",
+   "resumen": "El mandatario panameño aseguró que asumirá la decisión final sobre el futuro de la mina y condicionó la viabilidad del tren Panamá-David a su análisis financiero. Paralelamente, el gobierno impulsa la apertura de nuevas tiendas institucionales.",
+   "etiquetas": [
+    "Panamá",
+    "Economía",
+    "Gobierno"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/jose-raul-mulino-informe-gestion-recuperacion-economica-no-llega-a-todos-los-hogares-prioridades-recorte-presupuesto-universidades-mina-donoso-constituyente_1_2277894.html"
+    },
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/nacionales/naviferias-ima-nilo-murillo-confirma-febrero-encuesta-futuro-nuevas-tiendas_1_2277880.html"
+    }
+   ]
+  },
+  {
+   "categoria": "latam",
+   "titulo": "Trágico naufragio en el Pacífico de Panamá deja dos muertos y un desaparecido",
+   "resumen": "Una embarcación procedente de isla Contadora naufragó en aguas panameñas durante las celebraciones de Año Nuevo. Los equipos de rescate lograron poner a salvo a decenas de pasajeros, mientras continúan las labores de búsqueda.",
+   "etiquetas": [
+    "Panamá",
+    "Accidente",
+    "Seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Infobae",
+     "enlace": "https://www.infobae.com/panama/2027/01/02/naufragio-en-panama-deja-dos-muertos-un-desaparecido-y-36-rescatados-durante-las-celebraciones-de-ano-nuevo/"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Plaud advierte sobre un acceso no autorizado a grabaciones de voz y resúmenes de IA",
+   "resumen": "La empresa de grabadoras con inteligencia artificial Plaud informó que un atacante pudo haber accedido a conversaciones, transcripciones y resúmenes privados de los usuarios. La compañía ya investiga el alcance de esta brecha de seguridad.",
+   "etiquetas": [
+    "Ciberseguridad",
+    "Inteligencia Artificial",
+    "Privacidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge",
+     "enlace": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Estudiantes hackean una antena de Starlink y SpaceX los premia con 100.000 dólares",
+   "resumen": "Dos universitarios en Austria lograron vulnerar la seguridad de una terminal de Starlink utilizando únicamente un cable de red sin manipulación física. SpaceX reconoció el hallazgo y recompensó económicamente a los investigadores.",
+   "etiquetas": [
+    "Starlink",
+    "SpaceX",
+    "Ciberseguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/espacio/dos-estudiantes-han-conseguido-hackear-antena-starlink-spacex-ha-recompensado-100-000-dolares-contarlo"
+    }
+   ]
+  },
+  {
+   "categoria": "tecnologia",
+   "titulo": "Anthropic admite haber compartido títulos de chats y datos con una firma antifraude",
+   "resumen": "Se reveló que el laboratorio de inteligencia artificial Anthropic envió durante años metadatos de las conversaciones de sus usuarios a una empresa externa de gestión de riesgos. La práctica ha generado cuestionamientos sobre la confidencialidad de la plataforma.",
+   "etiquetas": [
+    "Anthropic",
+    "Inteligencia Artificial",
+    "Privacidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka",
+     "enlace": "https://www.xataka.com/robotica-e-ia/durante-dos-anos-anthropic-envio-titulos-chats-claude-a-empresa-deteccion-fraude"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "El precio del petróleo supera brevemente los 100 dólares por tensiones en el Golfo",
+   "resumen": "Los precios del crudo registraron fuertes alzas en las operaciones de fin de semana debido a las amenazas iraníes contra terminales petroleras en la región. El repunte se produce en medio de la escalada militar con Estados Unidos e Israel.",
+   "etiquetas": [
+    "Petróleo",
+    "Mercados",
+    "Economía Global"
+   ],
+   "fuentes": [
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Tesla reporta entregas de 511.000 vehículos en el cuarto trimestre y 1,84 millones en 2026",
+   "resumen": "La compañía automotriz cerró el año con cifras de ventas que reflejan un mercado cada vez más competitivo a nivel internacional, especialmente frente a rivales en China. La acción afronta presiones tras su primer descenso anual desde 2022.",
+   "etiquetas": [
+    "Tesla",
+    "Automoción",
+    "Wall Street"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html"
+    }
+   ]
+  },
+  {
+   "categoria": "bolsa",
+   "titulo": "Berkshire Hathaway supera el rendimiento del S&P 500 en el primer año de Greg Abel",
+   "resumen": "Las acciones clase A del conglomerado liderado por Greg Abel registraron un desempeño superior al índice S&P 500 durante 2026. Este resultado marca la mayor diferencia positiva frente al mercado general en los últimos cuatro años.",
+   "etiquetas": [
+    "Berkshire Hathaway",
+    "Wall Street",
+    "Acciones"
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html"
+    }
+   ]
+  }
+ ],
+ "uso": {
+  "modelo": "gemini-3.5-flash-lite",
+  "entrada": 9043,
+  "salida": 1906
+ }
+}
