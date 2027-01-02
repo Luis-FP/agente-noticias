@@ -1,8 +1,61 @@
 {
  "fecha": "2027-01-01",
- "generado": "2027-01-01T15:59-05:00",
+ "generado": "2027-01-01T21:54-05:00",
  "panorama": "El año 2027 arranca con alta tensión geopolítica y económica tras los recientes ataques estadounidenses en Cuba y las advertencias sobre Irán, lo que impulsa al alza los precios del petróleo. En América Latina destacan las reacciones políticas en Venezuela y Panamá, mientras que en los mercados financieros de EE.UU. la atención se centra en la entrada en vigor de nuevas normativas para la inteligencia artificial y la evolución de las materias primas.",
  "noticias": [
+  {
+   "categoria": "mundo",
+   "titulo": "EE. UU. e Israel lanzan masiva ofensiva militar contra Irán",
+   "resumen": "Estados Unidos e Israel iniciaron una ofensiva aérea masiva contra Irán y objetivos vinculados a su liderazgo. Teherán respondió con disparos de misiles hacia Israel, provocando un fuerte repunte en los precios del petróleo.",
+   "etiquetas": [
+    "Medio Oriente",
+    "Irán",
+    "Petróleo"
+   ],
+   "fuentes": [
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/eeuu-usó-su-mayor-bomba-convencional-en-nuevos-ataques-a-irán-medios/a-80334294?maca=spa-rss-sp-all-1122-rdf"
+    },
+    {
+     "nombre": "BBC Mundo",
+     "enlace": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "nombre": "DW",
+     "enlace": "https://www.dw.com/es/estados-unidos-e-israel-reanudan-bombardeos-a-gran-escala-contra-irán/a-80333194?maca=spa-rss-sp-all-1122-rdf"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/video/20270102-ee-uu-e-israel-atacan-ir%C3%A1n-hasta-d%C3%B3nde-llegar%C3%A1-la-ofensiva"
+    },
+    {
+     "nombre": "France 24",
+     "enlace": "https://www.france24.com/es/medio-oriente/20270101-se-escuchan-explosiones-en-ir%C3%A1n-defensas-a%C3%A9reas-activadas-bajo-la-sospecha-de-un-ataque-conjunto-de-israel-y-ee-uu"
+    },
+    {
+     "nombre": "El País América",
+     "enlace": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html"
+    },
+    {
+     "nombre": "Efecto Cocuyo",
+     "enlace": "https://efectococuyo.com/internacionales/trump-confirmo-que-eeuu-lanzo-ofensiva-militar-contra-iran-y-advirtio-de-mayores-consecuencias/"
+    },
+    {
+     "nombre": "TVN Panamá",
+     "enlace": "https://www.tvn-2.com/mundo/estados-unidos-e-israel-lanzan-ataques-militares-iran_1_2277834.html"
+    },
+    {
+     "nombre": "MarketWatch",
+     "enlace": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories"
+    },
+    {
+     "nombre": "CNBC",
+     "enlace": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+    }
+   ],
+   "ultima_hora": "21:54"
+  },
   {
    "categoria": "latam",
    "titulo": "Canadá rechaza y evalúa represalias tras nuevos aranceles de Trump",
@@ -340,7 +393,7 @@
  ],
  "uso": {
   "modelo": "gemini-3.5-flash-lite",
-  "entrada": 4498,
-  "salida": 198
+  "entrada": 5435,
+  "salida": 207
  }
 }
